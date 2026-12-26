@@ -9667,7 +9667,7 @@ const QUIZZES = {
     "fb": "Rawlsen lehen printzipioa askatasunena da: oinarrizko askatasun berdinen sistema bat, guztien askatasunarekin bateragarria."
    },
    {
-    "q": "Greziarren sailkapenean, gobernu-forma zuzen bakoitzak bere bertsio ustela du. Demokraziari dagokiona hau da...",
+    "q": "Eskuliburuetan, Aristotelesen errepublikaren (politeia) forma okerrari honela deitu ohi zaio...",
     "o": [
      "tirania",
      "oligarkia",
@@ -9675,7 +9675,7 @@ const QUIZZES = {
      "aristokrazia"
     ],
     "a": 2,
-    "fb": "Greziarrek forma zuzen bakoitza bere endekapenarekin parekatzen zuten: demokraziari (askoren gobernua) demagogia dagokio."
+    "fb": "Eskuliburuek demagogia deitzen diote; Aristotelesek «demokrazia» deitzen dio: pobreen interesa baino bilatzen ez duen askoren gobernua."
    },
    {
     "q": "Teoriaren arabera, ideologia bat hau da...",

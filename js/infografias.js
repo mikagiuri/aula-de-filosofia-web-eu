@@ -104,7 +104,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t2": {
   "subject": "fil",
@@ -205,7 +205,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t3": {
   "subject": "fil",
@@ -306,7 +306,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-posverdad": {
   "subject": "fil",
@@ -391,7 +391,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-ramas": {
   "subject": "fil",
@@ -479,7 +479,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-mito-logos": {
   "subject": "fil",
@@ -566,7 +566,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-natur-cultura": {
   "subject": "fil",
@@ -645,7 +645,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-cuerpo-mente": {
   "subject": "fil",
@@ -736,7 +736,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t4": {
   "subject": "fil",
@@ -864,7 +864,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t5": {
   "subject": "fil",
@@ -997,7 +997,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t6": {
   "subject": "fil",
@@ -1125,7 +1125,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-t7": {
   "subject": "fil",
@@ -1266,7 +1266,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-metafisica": {
   "subject": "fil",
@@ -1394,7 +1394,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  },
  "fil-conocer": {
   "subject": "fil",
@@ -1478,9 +1478,9 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "Kanten sintesia",
     "big": "Zentzumenik gabe, hutsa; arrazoirik gabe, itsua",
-    "text": "Kantek bi iturriak batu zituen: ezagutzak <b>zentzumenen datuak</b> eta <b>arrazoimenaren formak</b> behar ditu. «Intuiziorik gabeko kontzeptuak hutsak dira; kontzepturik gabeko intuizioak, itsuak.»"
+    "text": "Kantek bi iturriak batu zituen: ezagutzak <b>zentzumenen datuak</b> eta <b>arrazoimenaren formak</b> behar ditu. «Edukirik gabeko pentsamenduak hutsak dira; kontzepturik gabeko intuizioak, itsuak.»"
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Filosofia 1. Batxilergoa"
+  "foot": "FILOSOFIA GELA · Filosofia 1. Batxilergoa"
  }
 };
