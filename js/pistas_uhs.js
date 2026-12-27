@@ -1159,7 +1159,7 @@ const PISTAS = [
    "titulo": "Badakizu zer den emozio bat",
    "parrafos": [
     "Emozio batek gorputza, bizipena, balioespena eta jarduteko joera batzen ditu. Jamesek gorputzean jartzen du; estoikoek eta Nussbaumek, judizio batean. Judizio bat badu, hezi egin daiteke, Aristotelesek uste zuen bezala.",
-    "2. gaiko <a href=\"#teoria/fil-t2/4\">«Gorputza eta gogoa»</a> atalean duzu garatuta, «Emozioak: balioesten duen gorputza» azpiatalean. Jarraitzeko: «Natura ala kultura gara?»."
+    "2. gaiko <a href=\"#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">«Gorputza eta gogoa»</a> atalean duzu garatuta, «Emozioak: balioesten duen gorputza» azpiatalean. Jarraitzeko: «Natura ala kultura gara?»."
    ],
    "siguiente": "fil-naturaleza-cultura"
   }
@@ -1457,7 +1457,7 @@ const PISTAS = [
    "parrafos": [
     "Naturak gaitasunak ematen dizkigu eta kulturak garatzen ditu: besteekiko harremanik gabe, Aveyrongo Victorri gertatu zitzaion bezala, gaitasun horiek ez dira gauzatzera iristen.",
     "Eta senak bizimodu bakar bat finkatzen ez digunez, egiten goaz: Picok duintasuna deitu zion, eta Ortegak, historia. Jarraitzeko: «Askeak gara ala dena dago determinatuta?».",
-    "Elkarbizitzaren bost ereduak 2. gaiko <a href=\"#teoria/fil-t2/3\">«Kultura, identitatea eta aniztasuna»</a> atalean dituzu."
+    "Elkarbizitzaren bost ereduak 2. gaiko <a href=\"#teoria/fil-t2/cultura-identidad-y-diversidad\">«Kultura, identitatea eta aniztasuna»</a> atalean dituzu."
    ],
    "siguiente": "fil-libertad"
   }

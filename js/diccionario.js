@@ -38,7 +38,10 @@ const DICCIONARIO = [
   "et": "Grezierazko λόγος (*lógos*): «hitza, arrazoia, diskurtsoa» eta baita «kontua, kalkulua» ere, λέγειν (*légein*) aditzetik, «esan, bildu». Hortik *logika* eta *-logia* amaiera duten hitz guztiak.",
   "area": "Metodoa",
   "tema": "Filosofia · 1. gaia",
-  "def": "Grezieraz, «hitza» eta «arrazoia». Azalpen arrazionala izendatzen du: kausa naturaletan eta argudioetan oinarritua eta kritikari irekia."
+  "def": "Grezieraz, «hitza» eta «arrazoia». Azalpen arrazionala izendatzen du: kausa naturaletan eta argudioetan oinarritua eta kritikari irekia.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -443,6 +446,558 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Alienazioa",
+  "id": "g-fil-alienacion",
+  "et": "Latinezko *alienatio* hitzetik, *alienus*, «arrotza, bestearena». Alemanezko *Entfremdung* itzultzen du, *fremd*, «arrotza», hitzetik.",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxen arabera, egiten duguna gurea izateari uzten dionean gertatzen dena: langileak ez du bere burua ikusten bere lanean, eta azkenean merkantzia bat bezala tratatzen dute.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Burgesia",
+  "id": "g-fil-burguesia",
+  "et": "*Burgo* hitzetik, latin berantiarreko *burgus*, «leku gotortua, herria»: burgesa hiriko biztanlea zen.",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxen arabera, fabriken eta makinen jabeen gizarte-klasea; soldata bat ordaintzen diete haientzat lan egiten dutenei.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Betebeharra",
+  "id": "g-fil-deber",
+  "et": "Latinezko *debere* (*de-* + *habere*, «eduki»): besteren batengandik zerbait jaso eta itzultzera behartuta egotea.",
+  "area": "Etika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Zuzena delako egin behar duguna, gogorik izan ez arren. Kanten ustez, ez digu kanpoko norbaitek agintzen, gure arrazoimenak berak baizik.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Zalantza metodikoa",
+  "id": "g-fil-duda-metodica",
+  "et": "*Zalantza* (gaztelaniazko «duda»), latinezko *dubitare*, «zalantza egin, kolokan egon». *Metodikoa*, grezierazko μέθοδος (*méthodos*), «zerbaitera iristeko bidea», ὁδός (*hodós*), «bidea», hitzetik.",
+  "area": "Metodoa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Descartesen metodoa: ahal den guztia nahita zalantzan jartzea, zalantzan jarri ezin den zerbait aurkitu arte. Egia seguru bat bilatzen du.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Existentzialismoa",
+  "id": "g-fil-existencialismo",
+  "et": "*Existentzia* hitzetik, latinezko *exsistere* (*ex-* «kanpora» + *sistere* «jarri»): «irten, sortu».",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "XX. mendeko korronte filosofikoa. Sartreren eta Beauvoirren ustez, inor ez da jaiotzen izateko modu bat aurrez finkatuta duela: bakoitzak aukeratzean erabakitzen du zer den.",
+  "biografia": [
+   "sartre",
+   "beauvoir"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Homo viator",
+  "id": "g-fil-homo-viator",
+  "et": "Latinezko *homo*, «gizakia», eta *viator*, «ibiltaria, bidaiaria», *via*, «bidea», hitzetik.",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizakia ibiltari gisa ulertzen duen ideia kristaua: bizitza hau bide bat eta proba bat da, eta helmuga beste bizitzan dago, Jainkoaren ondoan."
+ },
+ {
+  "subject": "fil",
+  "t": "Inkontzientea",
+  "id": "g-fil-inconsciente",
+  "et": "Latinezko *in-*, «ez», eta *conscius*, «dakiena, konturatzen dena». Alemanezko *das Unbewusste* itzultzen du, Freuden terminoa.",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Freuden arabera, gogoaren zatirik handiena: ditugunik ez dakigun desirak eta oroitzapenak, pentsatzen, sentitzen eta egiten dugunean eragina dutenak.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Nihilismoa",
+  "id": "g-fil-nihilismo",
+  "et": "Latinezko *nihil*: «ezer ez».",
+  "area": "Etika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Ezerk zentzurik eta baliorik ez duela pentsatzea. Nietzscheren arabera, Jainkoarengan sinesteari uzten zaionean eta betiko balioak erortzen direnean etor daiteke.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Proletalgoa",
+  "id": "g-fil-proletariado",
+  "et": "Latinezko *proletarius* hitzetik, *proles*, «ondorengoak»: Erroman, Estatuari bere seme-alabak baino ematen ez zizkion hiritar pobrea.",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxen arabera, fabriken eta makinen jabe ez direnen gizarte-klasea: bizitzeko, beren lana saldu behar dute soldata baten truke.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Errebelazioa",
+  "id": "g-fil-revelacion",
+  "et": "Latinezko *revelatio* hitzetik, *revelare*, «beloa kendu» (*velum*, «beloa»). Grezieraz, ἀποκάλυψις (*apokálypsis*), «agerian jartzea».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainko sortzaile bat duten erlijioetako sinestunen arabera, Jainkoak gizakiei ezagutarazi diena. Fedearen bidez onartzen da."
+ },
+ {
+  "subject": "fil",
+  "t": "Soziologia",
+  "id": "g-fil-sociologia",
+  "et": "Latinezko *socius*, «laguna, kidea», eta grezierazko λόγος (*lógos*), «azterketa».",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizartea aztertzen duen zientzia: nola antolatzen den eta nola aldatzen den. Comtek, haren sortzaileak, legeak bilatzea nahi zuen, naturaren zientziek egiten duten bezala.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Substantzia",
+  "id": "g-fil-sustancia",
+  "et": "Latinezko *substantia* hitzetik, *sub* «azpian» + *stare* «egon»: «azpian dagoena». Formaz, grezierazko ὑπόστασις (*hypóstasis*) kopiatzen du; οὐσία (*ousía*) itzultzeko ere erabili zen, Aristotelesek darabilen hitza.",
+  "area": "Metafisika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Bere kabuz existitzen dena, beste ezertan oinarritu gabe. Descartesen ustez, gogoa eta gorputza bi substantzia dira: bakoitza bestea gabe existi daiteke."
+ },
+ {
+  "subject": "fil",
+  "t": "Aldakortasuna",
+  "id": "g-fil-variacion",
+  "et": "Gaztelaniazko «variación», latinezko *variatio* hitzetik, *varius*, «askotarikoa, desberdina».",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Espezie bereko banakoen artean dauden aldeak. Darwinen arabera, batzuek bizirauten laguntzen dute, eta kumeei pasa dakizkieke.",
+  "biografia": [
+   "darwin"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Arima",
+  "id": "g-fil-alma",
+  "et": "Latinezko *anima* hitzetik, «arnasa, bizi-hatsa». Grezierazko ψυχή (*psykhé*) itzultzen du, «arima, gogoa».",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Aristotelesen ustez, gorputzari bizia ematen diona, hura gabe existitzen ez dena. Platonen eta kristautasunaren ustez, hiltzen ez den gure zatia. Descartesen ustez, gogoa."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropozentrismoa",
+  "id": "g-fil-antropocentrismo",
+  "et": "Grezierazko ἄνθρωπος (*ánthropos*), «gizakia», eta κέντρον (*kéntron*), «erdigunea».",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizakia erdigunean jartzen duen pentsamoldea. Errenazimentuan, erdigunea ez da jada Jainkoa, nahiz eta harengan sinesten jarraitzen den."
+ },
+ {
+  "subject": "fil",
+  "t": "Ateismoa",
+  "id": "g-fil-ateismo",
+  "et": "Grezierazko ἄθεος (*átheos*), «jainkorik gabea»: ἀ- (*a-*), «gabe», eta θεός (*theós*), «jainkoa».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainkoa ez dela existitzen dioen jarrera. Ez da ateoa galdera erantzun gabe uzten duena, egiaztatu ezin dela uste duelako."
+ },
+ {
+  "subject": "fil",
+  "t": "Kapitalismoa",
+  "id": "g-fil-capitalismo",
+  "et": "*Kapitala*, latinezko *capitalis* hitzetik, *caput*, «burua»: zor baten edo ondasun batzuen zati nagusia.",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Sistema ekonomiko bat: fabrikek eta makinek jabe pribatuak dituzte, irabaziak bilatzen dituztenak, eta beste pertsona batzuek haientzat lan egiten dute soldata baten truke."
+ },
+ {
+  "subject": "fil",
+  "t": "Kreazioa",
+  "id": "g-fil-creacion",
+  "et": "Latinezko *creatio* hitzetik, *creare*, «sortu, sorrarazi».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainko sortzaile bat duten erlijioetan, mundua eta gizakia existiarazten dituen Jainkoaren ekintza. Sinestun guztiek ez dute berdin ulertzen."
+ },
+ {
+  "subject": "fil",
+  "t": "Estoizismoa",
+  "id": "g-fil-estoicismo",
+  "et": "Grezierazko στοά (*stoá*), «ataria»: Atenasko atari batean irakasten zuen Zenon Zitiokoak.",
+  "area": "Etika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "K.a. 300. urte inguruan Atenasen sortu zen eskola filosofikoa; Erroman ere izan zituen jarraitzaileak. Arrazoiaren arabera bizitzen eta gure esku dagoenaz bakarrik kezkatzen irakasten du.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Esperimentua",
+  "id": "g-fil-experimento",
+  "et": "Latinezko *experimentum* hitzetik, «proba, saiakuntza», *experiri*, «probatu, saiatu».",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Azalpen bat zuzena den egiaztatzeko prestatzen den proba: zerbait gertarazten da, eragina izan dezakeena kontrolatzen da eta zer gertatzen den behatzen da."
+ },
+ {
+  "subject": "fil",
+  "t": "Humanismoa",
+  "id": "g-fil-humanismo",
+  "et": "Latinezko *humanus* hitzetik, «gizatiarra, gizakiarena».",
+  "area": "Historia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Errenazimentuko mugimendua: greziar eta erromatar egileak berriro irakurtzen ditu, eta gizakia jartzen du erdigunean: haren balioa, haren askatasuna eta sor dezakeena."
+ },
+ {
+  "subject": "fil",
+  "t": "Hiru estadioen legea",
+  "id": "g-fil-ley-de-los-tres-estadios",
+  "et": "*Estadioa*, latinezko *stadium* hitzetik, eta hori grezierazko στάδιον (*stádion*) hitzetik, «lasterketa-pista»: hemen, ibilbide baten etapa bakoitza. Comtek frantsesez *état* zioen, «egoera»: horregatik «hiru egoeren legea» ere deitzen zaio.",
+  "area": "Epistemologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Comteren arabera, gizateriak mundua azaltzeko bata bestearen atzetik izan dituen hiru etapak: estadio teologikoa (jainkoen bidez), metafisikoa (ideia abstraktuen bidez) eta positiboa (gertaeren eta legeen bidez).",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Materialismo historikoa",
+  "id": "g-fil-materialismo-historico",
+  "et": "*Materialismoa*, latinezko *materia* hitzetik, «materia, zura». *Historikoa*, grezierazko ἱστορία (*historía*) hitzetik, «ikerketa».",
+  "area": "Historia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxen teoria: lehenik jendea nola bizi den eta nola lan egiten duen dago, eta hortik ateratzen dira haren ideiak, haren legeak eta historiaren aldaketak.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Giza natura",
+  "id": "g-fil-naturaleza-humana",
+  "et": "*Natura*, latinezko *natura* hitzetik, *nasci*, «jaio». Grezierazko φύσις (*phýsis*) itzultzen du.",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizaki guztiok komunean duguna, garen bezalakoak egiten gaituena. Humek Jainkorik gabe azaltzen du; Marxek eta Sartrek ukatu egiten dute aurrez finkatuta dagoenik.",
+  "biografia": [
+   "hume",
+   "marx",
+   "sartre"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Pasioa",
+  "id": "g-fil-pasion",
+  "et": "Latinezko *passio* hitzetik, *pati*, «jasan, sufritu». Grezierazko πάθος (*páthos*) itzultzen du.",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Ekitera bultzatzen gaituen desira edo sentimendua. Estoikoen ustez, gauzak gaizki epaitzetik sortzen da; Humeren ustez, pasioak erabakitzen du zer nahi dugun, ez arrazoiak.",
+  "biografia": [
+   "hume"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Positibismoa",
+  "id": "g-fil-positivismo",
+  "et": "*Positiboa*, latinezko *positivus* hitzetik, *ponere*, «jarri»: jarrita dagoena, emandako gertaera.",
+  "area": "Epistemologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Comtek sortutako korrontea. Haren arabera, zientziak bakarrik ematen du ezagutza: gertaerak behatzen ditu, eta haiek lotzen dituzten legeak bilatzen ditu. Alde batera uzten du egiaztatu ezin dena.",
+  "biografia": [
+   "comte"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Psikoanalisia",
+  "id": "g-fil-psicoanalisis",
+  "et": "Grezierazko ψυχή (*psykhé*), «arima, gogoa», eta ἀνάλυσις (*análysis*), «osagaietan banatzea».",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Freudek sortutako gogoaren teoria eta tratamendua. Esaten eta amesten duguna aztertzen du, gu konturatu gabe mugitzen gaituzten desirak eta oroitzapenak aurkitzeko.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Erredentzioa",
+  "id": "g-fil-redencion",
+  "et": "Latinezko *redemptio* hitzetik, *redimere*, «berriro erosi, erreskatatu».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kristautasunean, Kristok bere heriotzarekin eta berpizkundearekin dakarren salbazioa: gizakia bekatutik askatzen du, bakarrik ezin baita hartatik atera."
+ },
+ {
+  "subject": "fil",
+  "t": "Sola fide",
+  "id": "g-fil-sola-fide",
+  "et": "Latinez: «fedeaz bakarrik».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "«Fedea bakarrik»: Luteroren ideia; haren arabera, pertsona bakoitza bere fedeak salbatzen du, ez obra onek, ezta Elizak ere.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Teozentrismoa",
+  "id": "g-fil-teocentrismo",
+  "et": "Grezierazko θεός (*theós*), «jainkoa», eta κέντρον (*kéntron*), «erdigunea».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Mundua ulertzeko modu bat, Jainkoa erdigunean jartzen duena: dena, gizakia ere bai, Jainkoarengandik abiatuta azaltzen da. Erdi Aro kristauaren ezaugarria da."
+ },
+ {
+  "subject": "fil",
+  "t": "Apatheia",
+  "id": "g-fil-apatheia",
+  "et": "Grezierazko ἀπάθεια (*apátheia*): ἀ- (*a-*) «gabe» + πάθος (*páthos*) «pasioa, jasaten dena».",
+  "area": "Etika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Estoikoen ustez, gauzak patxadaz epaitzen dituenaren eta emozio bizien mende erortzen ez denaren lasaitasuna. Ez da interesik eza, ezta sentitzeari uztea ere.",
+  "biografia": [
+   "seneca",
+   "epicteto",
+   "marco_aurelio"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Caritas",
+  "id": "g-fil-caritas",
+  "et": "Latinezko *caritas* hitzetik, «estimua, maitasuna», *carus*, «maitea»: hortik *karitatea*. Grezierazko ἀγάπη (*agápe*) itzultzen du.",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kristautasunean, Jainkoarekiko eta pertsona guztiekiko maitasuna, baita etsaiarekikoa ere. Kristauaren bizitzan garrantzitsuena da."
+ },
+ {
+  "subject": "fil",
+  "t": "Kreatura",
+  "id": "g-fil-criatura",
+  "et": "Latinezko *creatura* hitzetik, *creare*, «sortu».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainko sortzaile bat duten erlijioetan, Jainkoak sortu duelako existitzen den izaki oro. Kristautasunaren ustez, gizakia «Jainkoaren irudira» egindako kreatura da."
+ },
+ {
+  "subject": "fil",
+  "t": "Jainkoaren grazia",
+  "id": "g-fil-gracia",
+  "et": "Latinezko *gratia* hitzetik, «mesedea», *gratus*, «atsegina, esker onekoa». Grezierazko χάρις (*kháris*) itzultzen du.",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kristautasunean, Jainkoak gizakiari doan ematen dion laguntza, gizakiak irabazi gabe, bekatutik atera eta salba dadin."
+ },
+ {
+  "subject": "fil",
+  "t": "Ilusioa",
+  "id": "g-fil-ilusion",
+  "et": "Latinezko *illusio* hitzetik, «iseka, engainua», *illudere* (*in-* + *ludere* «jolastu»).",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Freuden ustez, desira batetik sortzen den sinesmena. Ez da akatsaren gauza bera: hitzak sinesmena nondik ateratzen den esaten du, ez egiazkoa edo faltsua den.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Mekanizismoa",
+  "id": "g-fil-mecanicismo",
+  "et": "Grezierazko μηχανή (*mekhané*), «makina», latinezko *mechanicus* hitzaren bidez.",
+  "area": "Metafisika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gorputzek makinek bezala funtzionatzen dutela dioen ideia: haietan dena mugitzen diren eta elkar bultzatzen duten materia-zatien bidez azaltzen da. Descartesek giza gorputzari ere aplikatzen dio.",
+  "biografia": [
+   "descartes"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Neoplatonismoa",
+  "id": "g-fil-neoplatonismo",
+  "et": "Grezierazko νέος (*néos*), «berria», eta Platonen izena: «platonismo berria».",
+  "area": "Historia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Platonen ideiak berreskuratu eta berritzen dituen korrontea. III. mendean sortzen da, Plotinorekin, eta XV. mendeko Florentzian itzultzen da, Ficinorekin eta Pico della Mirandolarekin.",
+  "biografia": [
+   "pico"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Jatorrizko bekatua",
+  "id": "g-fil-pecado-original",
+  "et": "*Bekatua*, latinezko *peccatum* hitzetik, «hutsa, akatsa»; *jatorrizkoa* (gaztelaniazko «original»), latinezko *origo*, «jatorria».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kristautasunean, lehen bekatua: Adamek eta Evak ez diote Jainkoari obeditzen. Harrezkero, guztiak bekatu horrek markatuta jaiotzen dira, eta Jainkoak salbatzea behar dute."
+ },
+ {
+  "subject": "fil",
+  "t": "Postulatua",
+  "id": "g-fil-postulado",
+  "et": "Latinezko *postulatum* hitzetik, «eskatzen dena», *postulare*, «eskatu, exijitu».",
+  "area": "Etika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kanten ustez, frogatu ezin dena, baina moralak suposatzeko eskatzen diguna. Hiru dira: askeak garela, arima ez dela hiltzen eta Jainkoa existitzen dela.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Pultsioa",
+  "id": "g-fil-pulsion",
+  "et": "Latinezko *pellere* hitzetik, «bultzatu» (partizipioa, *pulsus*). Alemanezko *Trieb* itzultzen du, «bulkada», Freuden hitza.",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Freuden ustez, gorputzetik sortzen den eta baretuko duen zerbait bilatzera bultzatzen gaituen indarra. Ez da sena: modu desberdinetan bare daiteke.",
+  "biografia": [
+   "freud"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Erreforma protestantea",
+  "id": "g-fil-reforma",
+  "et": "Latinezko *reformare* hitzetik, «berriro forma eman»: *re-* «berriro» + *formare* «forma eman».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "XVI. mendeko mugimendu erlijiosoa, Luterok hasia, Erromako Elizarekin hausten duena. Hartatik eliza kristau berriak sortzen dira, protestante deituak.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Gaingizakia",
+  "id": "g-fil-superhombre",
+  "et": "Alemanezko *Übermensch* itzultzen du: *über* «gainetik, haratago» + *Mensch* «gizakia».",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Nietzscheren ustez, gaur garenaz haratago doana: bere burua gainditzen du, bizitzari baietz esaten dio eta bere balioak sortzen ditu, heredatutakoei obeditu beharrean.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Botere-nahia",
+  "id": "g-fil-voluntad-de-poder",
+  "et": "Alemanezko *Wille zur Macht* itzultzen du: *Wille* «nahia, borondatea» + *Macht* «boterea».",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Nietzscheren ustez, bizi den guztiak hazteko, indartsuago egiteko eta bere burua gainditzeko duen bulkada. Ez da besteen gainean agintzeko desira bakarrik.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Ekoizpen-modua",
+  "id": "g-fil-modo-de-produccion",
+  "area": "Politika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxengan, gizarte batek lana antolatzeko eta ekoizten duena banatzeko duen modua: nork egiten duen lan, zer bitartekorekin eta nor geratzen den emaitzarekin.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Esplotazioa",
+  "id": "g-fil-explotacion",
+  "area": "Politika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxengan, gutxi batzuk gehiengoaren lanetik bizi diren eta hark ekoizten duenaren zati batekin geratzen diren egoera.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Ideologia",
+  "id": "g-fil-ideologia",
+  "area": "Politika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Marxengan, gizartearen banaketa bidegabe bat natural eta saihestezin gisa aurkezten duen ideia-multzoa, eztabaidatu gabe onar dadin.",
+  "biografia": [
+   "marx"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Betiereko itzulera",
+  "id": "g-fil-eterno-retorno",
+  "area": "Metafisika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Nietzscherengan, bizi izandako guztia berdin errepikatuko dela, behin eta berriz, dioen ideia. Proba gisa erabiltzen du: bere bizitza maite duenak errepikatu nahiko luke.",
+  "biografia": [
+   "nietzsche"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Conatus",
+  "id": "g-fil-conatus",
+  "et": "Latinezko *conatus* hitzetik, «ahalegina, saiakera».",
+  "area": "Metafisika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Spinozarengan, gauza bakoitzak existitzen jarraitzeko egiten duen ahalegina. Gizakiak desira gisa bizi du, eta hortik sortzen dira pasioak.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Panteismoa",
+  "id": "g-fil-panteismo",
+  "et": "Grezierazko πᾶν (*pan*), «dena», eta θεός (*theós*), «jainkoa».",
+  "area": "Erlijioa",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainkoa eta natura gauza bera direla dioen jarrera: Jainkoa ez da mundutik aparte dagoen norbait, mundua sortu eta gobernatzen duena.",
+  "biografia": [
+   "spinoza"
+  ]
+ },
+ {
+  "subject": "fil",
+  "t": "Borondate askea",
+  "id": "g-fil-libre-albedrio",
+  "et": "Latinezko *liberum arbitrium* hitzetik, «judizio askea».",
+  "area": "Metafisika",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Norberak gauza bat egitea ala ez egitea aukeratzeko duen gaitasuna, aukera hori aurreko kausek aldez aurretik finkatuta egon gabe."
+ },
+ {
+  "subject": "fil",
   "t": "Ezagutza",
   "id": "g-fil-conocimiento",
   "et": "Latinezko *cognoscere*, «jakitera iritsi», grezierazko γνῶσις (*gnôsis*), «ezagutza», hitzarekin ahaidetua.",
@@ -506,6 +1061,9 @@ const DICCIONARIO = [
   "biografia": [
    "locke",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -518,6 +1076,9 @@ const DICCIONARIO = [
   "def": "Batez ere arrazoian konfiantza duen korrontea, ezagutzaren iturri gisa (Descartes).",
   "biografia": [
    "descartes"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -560,7 +1121,10 @@ const DICCIONARIO = [
   "et": "Grezierazko σκέψις (*sképsis*), «azterketa, ikerketa», σκέπτεσθαι (*sképtesthai*) aditzetik, «arretaz begiratu».",
   "area": "Epistemologia",
   "tema": "Filosofia · 3. gaia",
-  "def": "Ezagutza segurua lortzeko aukera ukatzen edo zalantzan jartzen duen jarrera."
+  "def": "Ezagutza segurua lortzeko aukera ukatzen edo zalantzan jartzen duen jarrera.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -578,7 +1142,10 @@ const DICCIONARIO = [
   "et": "Latinezko *perceptio*, *percipere* aditzetik (*per-* + *capere* «hartu»): «atzeman». Aurrekari grekoa αἴσθησις (*aísthesis*) da, «sentsazioa, pertzepzioa»: hortik *estetika*.",
   "area": "Epistemologia",
   "tema": "Filosofia · 3. gaia",
-  "def": "Zentzumenek ematen diguten berehalako ezagutza."
+  "def": "Zentzumenek ematen diguten berehalako ezagutza.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -653,7 +1220,10 @@ const DICCIONARIO = [
   "et": "Latinezko *mos, moris*: «ohitura». Zizeronek *moralis* sortu zuen grezierazko ἠθικός (*ethikós*) itzultzeko, ἦθος (*êthos*)-tik, «izaera, ohitura».",
   "area": "Etika",
   "tema": "Filosofia · 5. gaia",
-  "def": "Pertsona edo gizarte batek zuzenak jotzen dituen arauen, balioen eta ohituren multzoa."
+  "def": "Pertsona edo gizarte batek zuzenak jotzen dituen arauen, balioen eta ohituren multzoa.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -662,7 +1232,10 @@ const DICCIONARIO = [
   "et": "Grezierazko αὐτός (*autós*) «norbera» + νόμος (*nómos*) «legea»: «norberak bere buruari legea ematea».",
   "area": "Etika",
   "tema": "Filosofia · 5. gaia",
-  "def": "Norberak arrazionalki ematen dion legearen arabera jokatzea, kanpoko inposiziorik gabe."
+  "def": "Norberak arrazionalki ematen dion legearen arabera jokatzea, kanpoko inposiziorik gabe.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -732,7 +1305,10 @@ const DICCIONARIO = [
   "et": "Latinezko *libertas*, *liber* hitzetik, «librea». Grezierazko ἐλευθερία (*eleuthería*) itzultzen du; hautatzeko askatasunari dagokionez, greziarrek τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*) erabiltzen zuten, «gure esku dagoena».",
   "area": "Etika",
   "tema": "Filosofia · 5. gaia",
-  "def": "Norberak aukeratzeko eta jokatzeko gaitasuna; erantzukizun moralaren baldintza."
+  "def": "Norberak aukeratzeko eta jokatzeko gaitasuna; erantzukizun moralaren baldintza.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -741,7 +1317,10 @@ const DICCIONARIO = [
   "et": "Latinezko *respondere*, «erantzun»: norberak egiten duenaren erantzuna eman behar izatea. Aurrekari grekoa τὸ ἐφ᾽ ἡμῖν (*tò eph’ hemîn*) da, «gure esku dagoena»: Aristotelesek borondatez egiten dena soilik laudatzen edo gaitzesten du.",
   "area": "Etika",
   "tema": "Filosofia · 5. gaia",
-  "def": "Norberaren ekintzen ondorioen erantzule izatea."
+  "def": "Norberaren ekintzen ondorioen erantzule izatea.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -774,6 +1353,9 @@ const DICCIONARIO = [
   "def": "Aristotelesengan, bi muturren arteko erdibidea aukeratzeko ohitura; izaeraren bikaintasuna.",
   "biografia": [
    "aristoteles"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -935,7 +1517,10 @@ const DICCIONARIO = [
   "et": "Latinezko *argumentum*, *arguere* aditzetik, «argitu, frogatu». Grezieraz, λόγος (*lógos*); argudio dialektikoari ἐπιχείρημα (*epikheírema*) deitzen zitzaion.",
   "area": "Logika",
   "tema": "Filosofia · 4. gaia",
-  "def": "Ondorio bat babesteko ematen diren arrazoien (premisen) multzoa."
+  "def": "Ondorio bat babesteko ematen diren arrazoien (premisen) multzoa.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1313,7 +1898,10 @@ const DICCIONARIO = [
   "et": "Latinezko *essentia*, *esse* aditzetik, «izan»: gauza bat dena. Grezierazko οὐσία (*ousía*) itzultzeko sortu zen; Aristotelesek τὸ τί ἦν εἶναι (*tò tí ên eînai*) ere esaten du, gauza bakoitzaren «izatea zena».",
   "area": "Metafisika",
   "tema": "Filosofia · M",
-  "def": "Gauza bat dena, «zer da?» galderari erantzuten diona: izateari utzi gabe gal ezin dezakeena."
+  "def": "Gauza bat dena, «zer da?» galderari erantzuten diona: izateari utzi gabe gal ezin dezakeena.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1371,7 +1959,10 @@ const DICCIONARIO = [
   "et": "Latinezko *determinare*, «mugak finkatu», *terminus* hitzetik, «mugarria». Aurrekari grekoa da estoikoen εἱμαρμένη (*heimarméne*): kausen kate beharrezkoa.",
   "area": "Metafisika",
   "tema": "Filosofia · M",
-  "def": "Tesi honen arabera, gertatzen den guztia aurrekoaren eta naturaren legeen ondorio beharrezkoa da: une bateko munduaren egoera emanda, etorkizun posible bakarra dago."
+  "def": "Tesi honen arabera, gertatzen den guztia aurrekoaren eta naturaren legeen ondorio beharrezkoa da: une bateko munduaren egoera emanda, etorkizun posible bakarra dago.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
