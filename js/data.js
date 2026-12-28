@@ -261,7 +261,7 @@ const DECKS = {
    ],
    [
     "🌍",
-    "Etnzentrismoa",
+    "Etnozentrismoa",
     "Beste kulturak norberarenetik epaitzea, hura bakarra balioduntzat hartuz."
    ],
    [
@@ -5039,7 +5039,7 @@ const QUIZZES = {
    {
     "q": "Turista batek dio beste herrialde bateko jendeak «basatien moduan jaten duela», bere herrian bezala mahai-tresnak erabiltzen ez dituelako. Zer jarrera erakusten du?",
     "o": [
-     "Etnzentrismoa",
+     "Etnozentrismoa",
      "Erlatibismo kulturala",
      "Kulturartekotasuna",
      "Nortasun kolektiboa"
@@ -5050,7 +5050,7 @@ const QUIZZES = {
    {
     "q": "Jatorri askotako ikasleak dituen institutu batean, ohiturak partekatzeko aste bat antolatzen da, eta adosten da ezein tradiziok ez duela inor umiliatzea justifikatzen. Zer jarrera da?",
     "o": [
-     "Etnzentrismoa",
+     "Etnozentrismoa",
      "Erlatibismo kulturala",
      "Anbientalismoa",
      "Kulturartekotasuna"

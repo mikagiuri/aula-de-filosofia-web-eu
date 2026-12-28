@@ -435,7 +435,7 @@ const RESUMENES_FIL = [
       "d": "pertsonala (ni neu egiten nauena) eta kolektiboa (nire taldearekin partekatzen dudana); kulturak berdin eta desberdin egiten gaitu"
      },
      {
-      "t": "Etnzentrismoa",
+      "t": "Etnozentrismoa",
       "d": "gainerako kulturak norberarenetik epaitzea, eredu goren bakartzat hartuta; aurreiritzien, arrazakeriaren eta xenofobiaren erroa"
      },
      {

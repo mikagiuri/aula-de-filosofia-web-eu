@@ -272,7 +272,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Etnzentrismoa",
+  "t": "Etnozentrismoa",
   "id": "g-fil-etnocentrismo",
   "et": "Grezierazko ἔθνος (*éthnos*): «herria».",
   "area": "Antropologia",
@@ -998,6 +998,430 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Biologia ebolutiboa",
+  "id": "g-fil-biologia-evolutiva",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Espezieak denborarekin nola aldatzen diren aztertzen duen zientzia. Fosilak, gorputzak eta geneak alderatzen ditu."
+ },
+ {
+  "subject": "fil",
+  "t": "Genetika",
+  "id": "g-fil-genetica",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Herentzia aztertzen duen zientzia: zer pasatzen den gurasoengandik seme-alabengana eta horrek nola eragiten duen. DNArekin lan egiten du."
+ },
+ {
+  "subject": "fil",
+  "t": "Paleoantropologia",
+  "id": "g-fil-paleoantropologia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Antropologia fisikoaren zati bat: gure arbasoak eta gure adarreko espezie desagertuak aztertzen ditu, haien fosilen bidez."
+ },
+ {
+  "subject": "fil",
+  "t": "Arkeologia",
+  "id": "g-fil-arqueologia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Iraganeko taldeak nola bizi ziren aztertzen duen zientzia, utzi zituzten aztarnen bidez: tresnak, suen arrastoak, hilobiak eta herrixkak."
+ },
+ {
+  "subject": "fil",
+  "t": "Primatologia",
+  "id": "g-fil-primatologia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Primateak aztertzen dituen zientzia. Gurekin alderatzean, haiekin zer partekatzen dugun jakiten laguntzen du."
+ },
+ {
+  "subject": "fil",
+  "t": "Psikologia",
+  "id": "g-fil-psicologia",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gogoa eta jokabidea esperimentuen, behaketaren eta proben bidez aztertzen dituen zientzia."
+ },
+ {
+  "subject": "fil",
+  "t": "Hizkuntzalaritza",
+  "id": "g-fil-linguistica",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Hizkuntza-gaitasuna eta hizkuntzak aztertzen dituen zientzia: nolakoak diren, nola erabiltzen diren eta nola aldatzen diren."
+ },
+ {
+  "subject": "fil",
+  "t": "Fixismoa",
+  "id": "g-fil-fijismo",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Espezieak aldatzen ez direla dioen ideia: beti izan dira orain diren bezalakoak."
+ },
+ {
+  "subject": "fil",
+  "t": "Kreazionismoa",
+  "id": "g-fil-creacionismo",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Jainkoak espezie bakoitza bereiz eta orain den bezala sortu zuela dioen ideia."
+ },
+ {
+  "subject": "fil",
+  "t": "Transformismoa",
+  "id": "g-fil-transformismo",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Lamarcken teoria: espezie batzuk beste batzuk bihurtzen dira denborarekin. Aldaketa gorputzaren erabileraren eta irabazitakoaren herentziaren bidez azaltzen zuen."
+ },
+ {
+  "subject": "fil",
+  "t": "Fosila",
+  "id": "g-fil-fosil",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Iraganeko izaki bizidun baten hondarra edo aztarna, lurrean edo arrokan gordea."
+ },
+ {
+  "subject": "fil",
+  "t": "Genea",
+  "id": "g-fil-gen",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Heredatzen den DNA zati bat, gorputza nolakoa den eta nola funtzionatzen duen horretan eragina duena."
+ },
+ {
+  "subject": "fil",
+  "t": "Mutazioa",
+  "id": "g-fil-mutacion",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "DNAren aldaketa bat. Ausaz gertatzen da, eta, kumeei pasatzen bazaie, heredatu egiten da."
+ },
+ {
+  "subject": "fil",
+  "t": "Teoria sintetikoa",
+  "id": "g-fil-teoria-sintetica",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Darwinen hautespen naturala eta genetika elkartzen dituen teoria, XX. mendean egina. Neodarwinismo ere deitzen zaio."
+ },
+ {
+  "subject": "fil",
+  "t": "Oreka puntuatua",
+  "id": "g-fil-equilibrio-puntuado",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Teoria honen arabera, espezie askok denbora luzeak ematen dituzte ia aldatu gabe, eta epe laburretan aldatzen dira, Lurraren adinarekin alderatuta."
+ },
+ {
+  "subject": "fil",
+  "t": "Sinbiogenesia",
+  "id": "g-fil-simbiogenesis",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Eboluzioan zerbait berria agertzea, azkenean bakarra osatzen duten izaki bizidun desberdinak elkartzean."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropologia fisikoa",
+  "id": "g-fil-antropologia-fisica",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizakia izaki bizidun gisa aztertzen duen zientzia: haren gorputza, jatorria eta eboluzioa. Antropologia biologiko ere deitzen zaio."
+ },
+ {
+  "subject": "fil",
+  "t": "Primatea",
+  "id": "g-fil-primate",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gu ere barne hartzen gaituen taldeko ugaztuna, tximinoekin eta tximino handiekin batera."
+ },
+ {
+  "subject": "fil",
+  "t": "Hominidoa",
+  "id": "g-fil-hominido",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Hemen, gure adarreko espezie bakoitza, txinpantzeen adarretik bereizi zenetik. Gaur egun, zientzialari askok «hominino» deitzen diote, eta «hominido» hitza tximino handientzat ere erabiltzen dute."
+ },
+ {
+  "subject": "fil",
+  "t": "Bipedismoa",
+  "id": "g-fil-bipedestacion",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Zutik ibiltzea, bi hanken gainean, ohiko moduan."
+ },
+ {
+  "subject": "fil",
+  "t": "Erpuru kontrajarria",
+  "id": "g-fil-pulgar-oponible",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Beste hatzen aurrean jar daitekeen erpurua, heltzeko balio duena."
+ },
+ {
+  "subject": "fil",
+  "t": "Entzefalizazioa",
+  "id": "g-fil-encefalizacion",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Garunaren tamaina handitzea, gorputzarenarekin alderatuta, eboluzioan zehar."
+ },
+ {
+  "subject": "fil",
+  "t": "Neandertala",
+  "id": "g-fil-neandertal",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Desagertutako gizakia, Europan eta Asian bizi izan zena duela 40.000 urte ingurura arte, eta gure espeziearekin seme-alabak izan zituena. Beste espezie batekotzat hartu ohi da."
+ },
+ {
+  "subject": "fil",
+  "t": "Homo sapiens",
+  "id": "g-fil-homo-sapiens",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gure espeziearen izen zientifikoa. Afrikan agertzen da, duela 300.000 urte inguru."
+ },
+ {
+  "subject": "fil",
+  "t": "Gaitasun teknikoa",
+  "id": "g-fil-capacidad-tecnica",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Tresnak egiteko, erabiltzeko eta hobetzeko gaitasuna."
+ },
+ {
+  "subject": "fil",
+  "t": "Sedentarismoa",
+  "id": "g-fil-sedentarismo",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Leku finko batean bizitzeko modua, janaria aurkitzeko leku batetik bestera ibili gabe."
+ },
+ {
+  "subject": "fil",
+  "t": "Eboluzio kulturala",
+  "id": "g-fil-evolucion-cultural",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kulturak denborarekin izaten duen aldaketa: belaunaldi bakoitzak aurrekoa jasotzen du, aldatu egiten du eta transmititu egiten du. Ez da geneen bidez heredatzen: ikasi egiten da."
+ },
+ {
+  "subject": "fil",
+  "t": "Gaitasun sinbolikoa",
+  "id": "g-fil-capacidad-simbolica",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gauza bat beste baten ordez erabiltzeko eta esan nahi duena ulertzeko gaitasuna."
+ },
+ {
+  "subject": "fil",
+  "t": "Sinboloa",
+  "id": "g-fil-simbolo",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Pertsona talde batentzat beste zerbait irudikatzen duen gauza, keinua, irudia edo hitza."
+ },
+ {
+  "subject": "fil",
+  "t": "Hizkuntza artikulatua",
+  "id": "g-fil-lenguaje-articulado",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Giza hizkuntza: esanahirik gabeko unitateak elkartzen ditu hitzak osatzeko, eta hitzak elkartzen ditu esaldiak mugarik gabe osatzeko."
+ },
+ {
+  "subject": "fil",
+  "t": "Mundu irekia",
+  "id": "g-fil-mundo-abierto",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Schelerren ideia, Gehlenek jasotzen duena: gizakia ez dago bere senaren bidez ingurune bati lotuta, eta nola bizi erabaki behar du."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropologia kulturala",
+  "id": "g-fil-antropologia-cultural",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kulturak aztertzen dituen zientzia: gizarteak nola bizi diren, nola pentsatzen duten eta nola antolatzen diren. Haiekin biziz egiten du lan."
+ },
+ {
+  "subject": "fil",
+  "t": "Instituzioa",
+  "id": "g-fil-institucion",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Elkarrekin bizitzearen alderdi bat antolatzeko modu egonkorra, bere arauekin eta eginkizunekin."
+ },
+ {
+  "subject": "fil",
+  "t": "Sozializazio-agentea",
+  "id": "g-fil-agente-de-socializacion",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizartean bizitzen irakasten digun pertsona, taldea edo hedabidea."
+ },
+ {
+  "subject": "fil",
+  "t": "Estatusa",
+  "id": "g-fil-estatus",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Pertsona batek talde batean edo gizartean duen lekua."
+ },
+ {
+  "subject": "fil",
+  "t": "Rola",
+  "id": "g-fil-rol",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Pertsona batengandik besteek espero duten jokabidea, talde batean duen lekuagatik."
+ },
+ {
+  "subject": "fil",
+  "t": "Nortasuna",
+  "id": "g-fil-personalidad",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Pertsona bakoitzak sentitzeko, pentsatzeko eta jokatzeko duen berezko modua, denboran nahiko egonkorra."
+ },
+ {
+  "subject": "fil",
+  "t": "Sexua",
+  "id": "g-fil-sexo",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Ugalketarekin lotutako ezaugarri biologikoen multzoa: kromosomak, hormonak eta organoak."
+ },
+ {
+  "subject": "fil",
+  "t": "Generoa",
+  "id": "g-fil-genero",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Gizarte bakoitzak gizon edo emakume izateari lotzen dizkion eginkizunak, arauak eta jokabideak. Gizartearen eta garaiaren arabera aldatzen dira."
+ },
+ {
+  "subject": "fil",
+  "t": "Unibertsal kulturala",
+  "id": "g-fil-universal-cultural",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Ezagutzen diren gizarte guztietan agertzen den ezaugarria, nahiz eta bakoitzak bere erara bizi."
+ },
+ {
+  "subject": "fil",
+  "t": "Arrazakeria",
+  "id": "g-fil-racismo",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Pertsona batzuk beste batzuen azpitik jartzen dituen tratua edo ideia, egozten zaien arrazagatik."
+ },
+ {
+  "subject": "fil",
+  "t": "Etnia",
+  "id": "g-fil-etnia",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Kultura, historia edo hizkuntza partekatzen duen eta bere burua taldetzat duen pertsona taldea. Ez da arraza bat."
+ },
+ {
+  "subject": "fil",
+  "t": "Sortzetikoa",
+  "id": "g-fil-innato",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Herentzia biologikoz daukaguna, ikasi gabe. Jaiotzean edo geroago ager daiteke. Kontrakoa eskuratua da: ikasitakoa edo inguruneak eragindakoa."
+ },
+ {
+  "subject": "fil",
+  "t": "Etologia",
+  "id": "g-fil-etologia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Animalien jokabidea, baita gizakiarena ere, eta haren eboluzioa aztertzen dituen zientzia. Batez ere behatuz egiten du lan."
+ },
+ {
+  "subject": "fil",
+  "t": "Soziobiologia",
+  "id": "g-fil-sociobiologia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Biologiaren zati bat: animalien gizarte-jokabidea eboluzioaren eta geneen bidez azaltzen du. Gizakiei aplikatzea oso eztabaidatua da."
+ },
+ {
+  "subject": "fil",
+  "t": "Konduktismoa",
+  "id": "g-fil-conductismo",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Psikologiaren korronte bat: ikusten den jokabidea bakarrik aztertzen du, eta ikaskuntzaren bidez azaltzen du."
+ },
+ {
+  "subject": "fil",
+  "t": "Determinismo biologikoa",
+  "id": "g-fil-determinismo-biologico",
+  "area": "Antropologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Geneek, edo biologiak, nolakoak garen eta nola jokatzen dugun beren kabuz erabakitzen dutela dioen ideia."
+ },
+ {
+  "subject": "fil",
+  "t": "Sozialdarwinismoa",
+  "id": "g-fil-darwinismo-social",
+  "area": "Gizartea",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Hautespen naturala erabiltzea pertsona edo talde batzuk beste batzuen gainean nagusitzea justifikatzeko. Ez da Darwinen teoria bat, ezta biologiarena ere."
+ },
+ {
+  "subject": "fil",
+  "t": "Neurozientzia",
+  "id": "g-fil-neurociencia",
+  "area": "Zientzia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Garuna eta nerbio-sistemaren gainerakoa aztertzen dituzten zientzien multzoa. Irudiak, haien jardueraren erregistroak eta lesioen azterketa erabiltzen ditu."
+ },
+ {
+  "subject": "fil",
+  "t": "Emozioa",
+  "id": "g-fil-emocion",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Psikologo askorentzat, gorputzaren eta gogoaren erantzun azkarra, axola zaigun zerbaiten aurrean."
+ },
+ {
+  "subject": "fil",
+  "t": "Sentimendua",
+  "id": "g-fil-sentimiento",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Psikologo askorentzat, emozio batek baino gehiago iraun ohi duen egoera, eta hartaz konturatzen gara."
+ },
+ {
+  "subject": "fil",
+  "t": "Motibazioa",
+  "id": "g-fil-motivacion",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Helburu bat lortzeko ekitera bultzatzen gaituena."
+ },
+ {
+  "subject": "fil",
+  "t": "Bolizioa",
+  "id": "g-fil-volicion",
+  "area": "Psikologia",
+  "tema": "Filosofia · 2. gaia",
+  "def": "Helburu bat aukeratzea eta hura lortzeko ahaleginari eustea."
+ },
+ {
+  "subject": "fil",
   "t": "Ezagutza",
   "id": "g-fil-conocimiento",
   "et": "Latinezko *cognoscere*, «jakitera iritsi», grezierazko γνῶσις (*gnôsis*), «ezagutza», hitzarekin ahaidetua.",
@@ -1278,7 +1702,10 @@ const DICCIONARIO = [
   "id": "g-fil-falacia-naturalista",
   "area": "Etika",
   "tema": "Filosofia · 5. gaia",
-  "def": "Izan behar dena denetik eratortzearen akatsa (izatea/izan beharra): zerbait gertatzeak ez du esan nahi ona denik."
+  "def": "Izan behar dena denetik eratortzearen akatsa (izatea/izan beharra): zerbait gertatzeak ez du esan nahi ona denik.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1993,6 +2420,9 @@ const DICCIONARIO = [
   "biografia": [
    "hobbes",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
@@ -2094,7 +2524,7 @@ const DICCIONARIO_TRAMPAS = {
    "Nortasun kolektiboa"
   ],
   [
-   "Etnzentrismoa",
+   "Etnozentrismoa",
    "Erlatibismo kulturala"
   ],
   [
