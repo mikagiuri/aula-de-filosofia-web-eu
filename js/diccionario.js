@@ -211,7 +211,7 @@ const DICCIONARIO = [
   "et": "*Hautespena* gaztelaniaz *selección* da, latinezko *seligere* (*se-* «aparte» + *legere* «aukeratu»).",
   "area": "Antropologia",
   "tema": "Filosofia · 2. gaia",
-  "def": "Eboluzioaren mekanismoa: ingurunera hobekien egokitutako banakoek gehiago bizirauten eta ugaltzen dute."
+  "def": "Eboluzioaren mekanismoa: ingurunera ondoen egokitzen diren banakoek kume gehiago izaten dituzte, eta kumeek haien ezaugarriak heredatzen dituzte."
  },
  {
   "subject": "fil",
@@ -220,7 +220,7 @@ const DICCIONARIO = [
   "et": "Latinezko *homo, hominis*: «gizakia».",
   "area": "Antropologia",
   "tema": "Filosofia · 2. gaia",
-  "def": "Milioika urtetan zehar lehen primateengandik Homo sapiensera eraman zuen prozesu biologikoa."
+  "def": "Gorputzaren aldaketak, milioika urtetan zehar gure espezieraino eraman dutenak, gure adarra txinpantzeen adarretik bereizi zenetik."
  },
  {
   "subject": "fil",
@@ -229,7 +229,7 @@ const DICCIONARIO = [
   "et": "Latinezko *humanus*. *Homo*, «gizakia», *humus* hitzarekin ahaidetua dago, «lurra».",
   "area": "Antropologia",
   "tema": "Filosofia · 2. gaia",
-  "def": "Kulturaren bidez hominidoa erabat gizaki bilakatzen den prozesu kulturala."
+  "def": "Kulturak dakarren aldaketa: taldean ikasten eta transmititzen dena. Ez da hasten hominizazioa amaitzen denean: biek elkarri eragiten diote."
  },
  {
   "subject": "fil",

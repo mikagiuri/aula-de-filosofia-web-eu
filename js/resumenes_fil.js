@@ -400,7 +400,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Humanizazioa",
-      "d": "kulturaren bidez guztiz gizaki bihurtzea: sua, tresnak, nekazaritza eta abeltzaintza, gizarte-antolaketa; hizkuntzak bi prozesuak lotzen ditu"
+      "d": "kulturak dakarren aldaketa: sua, tresnak, nekazaritza eta abeltzaintza, gizarte-antolaketa; hizkuntzak bi prozesuak lotzen ditu"
      },
      {
       "t": "Izaki gabeziaduna",

@@ -351,7 +351,7 @@ const ESQUEMAS_FIL = {
        "rel": "gizaki egiten gaitu",
        "t": "Humanizazioa",
        "k": true,
-       "d": "Guztiz gizaki izatera iristea suari, tresnei, nekazaritzari eta gizarte-antolaketari esker."
+       "d": "Kulturak dakarren aldaketa: sua, tresnak, nekazaritza eta gizarte-antolaketa."
       },
       {
        "rel": "honen bidez transmititzen da",

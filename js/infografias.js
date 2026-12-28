@@ -594,7 +594,7 @@ const INFOGRAFIAS = {
      {
       "emoji": "🚶",
       "t": "Hominizazioa",
-      "p": "Lehen primateetatik <i>Homo sapiens</i>-era eraman zuen prozesua: <b>ibilera bipedoak</b> eskuak askatu zituen."
+      "p": "Gure adarra txinpantzeen adarretik bereizi zenetik <i>Homo sapiens</i>-era eraman zuen prozesua: <b>ibilera bipedoak</b> eskuak askatu zituen."
      },
      {
       "emoji": "🧭",
