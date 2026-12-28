@@ -5016,7 +5016,7 @@ const PISTAS = [
      "Kokatzeko: ondorioak bakarrik kontatuko balira, bizitzen kontuak zigorraren alde egingo lukeela dirudi. Baina ia guztiok sentitzen dugu epaileak ezin duela hori egin. H. J. McCloskeyk planteatu zuen kasua 1957an.",
      "Arrazoia betebeharraren etiken egituran dago: haien arauak ez dira ahalik eta gehiagotan lortu beharreko <em>helburuak</em>, bakoitzak egin dezakeenaren <em>mugak</em> baizik. «Ez zigortu errugabe bat» ez da gehiago betetzen bat zigortuz beste zigor batzuk saihesteko.",
      "Hortik hiru ezaugarri. Garrantzitsua da kalte bat <em>egitearen</em> eta hura <em>ez saihestearen</em> arteko aldea. Badira <em>baimenak</em> norberaren bizitzaz arduratzeko, guztien ona maximizatu beharrik gabe.",
-     "Eta batzuek <strong>atalase</strong> bat onartzen dute: hondamendi baten aurrean, mugak amore eman lezake. Horrela, betebeharraren etika ez da itsua ondorioekiko: ondorioak dena ez direla dio. 2. mailan garatuta ikusiko duzu, utilitarismoaren aurrean."
+     "Eta batzuek <strong>atalase</strong> bat onartzen dute: hondamendi baten aurrean, mugak amore eman lezake. Horrela, betebeharraren etika ez da itsua ondorioekiko: ondorioak dena ez direla dio. 2. Batxilergoko webgunean garatuta dago, utilitarismoaren aurrean."
     ],
     "comprobacion": {
      "pregunta": "Betebeharraren etika batentzat, zer da «ez zigortu errugabe bat» araua?",

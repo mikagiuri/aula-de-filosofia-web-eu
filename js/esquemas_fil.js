@@ -306,7 +306,7 @@ const ESQUEMAS_FIL = {
      "a": "Etika"
     }
    ],
-   "idea": "Adar bakoitza galdera handi batetik sortzen da. Ikasturtean: antropologia (2. gaia), ezagutza (3), logika (4), etika (5), politika (6) eta estetika (7)."
+   "idea": "Adar bakoitza galdera handi batetik sortzen da. Webgune honetan: antropologia (2. gaia), ezagutza (3), metafisika (M), logika (4), etika (5), politika (6) eta estetika (7)."
   }
  },
  "FIL-T2-01": {
