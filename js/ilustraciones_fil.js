@@ -471,7 +471,7 @@ const ILUSTRACIONES = [
  {
   "f": "media/ilustraciones/fil_descartes.jpg",
   "t": "René Descartes (XVII. mendeko grabatua)",
-  "pie": "Zalantza metodikoa: «pentsatzen dut, beraz banaiz».",
+  "pie": "Zalantza metodikoa: «pentsatzen dut; beraz, banaiz».",
   "tema": "fil-t3",
   "license": "CC0",
   "artist": "Rijksmuseum",

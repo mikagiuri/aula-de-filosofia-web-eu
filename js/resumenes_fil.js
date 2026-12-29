@@ -396,7 +396,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Hominizazioa",
-      "d": "Homo sapiens-era arteko prozesu biologikoa: ibilera bipedoa, entzefalizazioa, hatz lodi aurkagarria duten eskuak eta bizitza soziala; ez gara txinpantzetik jaistzen, arbaso bat partekatzen dugu"
+      "d": "Homo sapiens-era arteko prozesu biologikoa: ibilera bipedoa, entzefalizazioa, erpuru kontrajarria duten eskuak eta bizitza soziala; ez gara txinpantzetik jaistzen, arbaso bat partekatzen dugu"
      },
      {
       "t": "Humanizazioa",
@@ -494,7 +494,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Modernitatea",
-      "d": "nia pentsamenduak definitzen du («Pentsatzen dut, beraz, banaiz»); gero, izaki arrazionala, askea eta autonomoa, helburu bere baitan",
+      "d": "nia pentsamenduak definitzen du («Pentsatzen dut; beraz, banaiz»); gero, izaki arrazionala, askea eta autonomoa, helburu bere baitan",
       "a": "Descartes, Kant"
      },
      {
@@ -639,12 +639,12 @@ const RESUMENES_FIL = [
     "items": [
      {
       "t": "Arrazionalismoa",
-      "d": "zentzumenek engainatu egiten dute; zalantza metodikoa ziurtasun bat aurkitu arte («Pentsatzen dut, beraz, banaiz») eta arrazoiaren jaiotzetiko ideiak",
+      "d": "zentzumenek engainatu egiten dute; zalantza metodikoa ziurtasun bat aurkitu arte («Pentsatzen dut; beraz, banaiz») eta arrazoiaren jaiotzatiko ideiak",
       "a": "Descartes, Spinoza, Leibniz, Malebranche"
      },
      {
       "t": "Enpirismoa",
-      "d": "ez dago jaiotzetiko ideiarik: gogoa tabula rasa da, eta esperientzia da ezagutzaren jatorria eta muga",
+      "d": "ez dago jaiotzatiko ideiarik: gogoa tabula rasa da, eta esperientzia da ezagutzaren jatorria eta muga",
       "a": "Locke, Hume"
      },
      {

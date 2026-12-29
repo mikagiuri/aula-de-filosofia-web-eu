@@ -1122,7 +1122,7 @@ const PISTAS = [
       "definicion": [
        "<strong>Teoria fisiologikoak</strong> (James): emozioa gorputzaren aldaketen pertzepzioa da. Cannonen eragozpena: gorputz antzekoak, emozio desberdinak.",
        "<strong>Judizioaren teoriak</strong> (estoikoak, Nussbaum): emozioa axola zaigunaren balioespen bat da. Eragozpena: badira dakigunari eusten dioten emozioak.",
-       "Jaiotzetikoak ala eraikiak? Paul Ekmanek kultura askotan ezagutzen ziren aurpegiak aurkitu zituen (poza, tristura, beldurra, haserrea, nazka, ustekabea); Lisa Feldman Barrettek dio garunak emozio bakoitza ikasitako kontzeptuekin eraikitzen duela."
+       "Jaiotzatikoak ala eraikiak? Paul Ekmanek kultura askotan ezagutzen ziren aurpegiak aurkitu zituen (poza, tristura, beldurra, haserrea, nazka, ustekabea); Lisa Feldman Barrettek dio garunak emozio bakoitza ikasitako kontzeptuekin eraikitzen duela."
       ],
       "comprobacion": {
        "boton": "Egiaztatuz amaitu",
@@ -1171,7 +1171,7 @@ const PISTAS = [
   "unidad": "fil-t2",
   "materia": "Filosofia 1. · Antropologia",
   "titulo": "Natura ala kultura gara?",
-  "lede": "Jaiotzetikoa eta ikasitakoa, baso batean bakarrik hazi zen haur baten kasuarekin. Eskatu behar dituzun pistak bakarrik.",
+  "lede": "Jaiotzatikoa eta ikasitakoa, baso batean bakarrik hazi zen haur baten kasuarekin. Eskatu behar dituzun pistak bakarrik.",
   "ciclos": [
    {
     "fase": "1. fasea · Berreskuratzea",
@@ -1181,7 +1181,7 @@ const PISTAS = [
      "1800ean, Frantziako Aveyrongo basoetan, bakarrik hazitako hamabi bat urteko mutiko bat agertu zen. Ez zuen hitz egiten, ia lau hankan ibiltzen zen eta ez zion bere izenari erantzuten. Jean Itard medikuak Victor deitu zion eta urteetan hezten saiatu zen. Zer falta zitzaion Victorri?"
     ],
     "pistas": [
-     "Kokatzeko: <em>natura</em> deitzen diogu gure espeziekoak izateagatik jaiotzean dakargunari (jaiotzetikoa), eta <em>kultura</em> besteengandik ikasten dugunari (eskuratua).",
+     "Kokatzeko: <em>natura</em> deitzen diogu gure espeziekoak izateagatik jaiotzean dakargunari (jaiotzatikoa), eta <em>kultura</em> besteengandik ikasten dugunari (eskuratua).",
      "Victorrek giza gorputza eta garuna zituen: natura ez zitzaion falta. Besteengandik bakarrik jasotzen dena falta zitzaion: hizkuntza bat, ohitura batzuk, besteekiko harremana.",
      "Begiratu hizkuntzari: denok jaiotzen gara hitz egiteko gai, baina inor ez da jaiotzen gaztelaniaz edo euskaraz hitz egiten. <em>Gaitasuna</em> naturala da; <em>hizkuntza</em> zehatza, kulturala. Eta gaitasuna, garaiz lantzen ez bada, neurri batean galdu egiten da: Victorrek ez zuen inoiz hitz egitea lortu.",
      "Horregatik ez da «natura <em>ala</em> kultura», biak aldi berean baizik: naturak <strong>gaitasunak</strong> ematen ditu eta kulturak <strong>gauzatzen</strong> ditu. Bata gabe ez dago bestea."
@@ -1199,12 +1199,12 @@ const PISTAS = [
        "Bazen: giza natura osoa zuen. Falta izan zitzaiona bizikidetza izan zen."
       ],
       [
-       "Giza guztia ikasia dela eta ezer ez dela jaiotzetikoa.",
+       "Giza guztia ikasia dela eta ezer ez dela jaiotzatikoa.",
        false,
-       "Hitz egiteko gaitasuna jaiotzetikoa da; ikasitakoa hizkuntza zehatza da."
+       "Hitz egiteko gaitasuna jaiotzatikoa da; ikasitakoa hizkuntza zehatza da."
       ],
       [
-       "Giza guztia jaiotzetikoa dela eta hezkuntzak ez duela balio.",
+       "Giza guztia jaiotzatikoa dela eta hezkuntzak ez duela balio.",
        false,
        "Hezkuntzarik gabe, Victorrek ez zuen hizkuntza garatu: kulturak badu garrantzia."
       ]
@@ -1216,11 +1216,11 @@ const PISTAS = [
      {
       "boton": "Adibideak ikusi behar ditut",
       "etiqueta": "Adibideak",
-      "titulo": "Jaiotzetikoa ala eskuratua?",
+      "titulo": "Jaiotzatikoa ala eskuratua?",
       "definicion": [
-       "Hitz egiten ikasteko gai izatea → <strong>jaiotzetikoa</strong> · Euskaraz hitz egitea → <strong>eskuratua</strong>.",
-       "Gosea sentitzea → <strong>jaiotzetikoa</strong> · Txotxekin edo sardexkarekin jatea → <strong>eskuratua</strong>.",
-       "Zutik ibiltzeko gai izatea → <strong>jaiotzetikoa</strong> · Jota bat dantzatzea → <strong>eskuratua</strong>."
+       "Hitz egiten ikasteko gai izatea → <strong>jaiotzatikoa</strong> · Euskaraz hitz egitea → <strong>eskuratua</strong>.",
+       "Gosea sentitzea → <strong>jaiotzatikoa</strong> · Txotxekin edo sardexkarekin jatea → <strong>eskuratua</strong>.",
+       "Zutik ibiltzeko gai izatea → <strong>jaiotzatikoa</strong> · Jota bat dantzatzea → <strong>eskuratua</strong>."
       ],
       "parrafos": [
        "Erreparatu ereduari: naturak gaitasuna edo beharra jartzen du; kulturak erabakitzen du hartzen duen forma zehatza."
@@ -1258,7 +1258,7 @@ const PISTAS = [
       "etiqueta": "Definizioa eta azalpena",
       "titulo": "Natura eta kultura",
       "definicion": [
-       "<strong>Natura</strong>: gizakiak jaiotzean dakarrena bere espeziekoa izateagatik (jaiotzetikoa, biologikoa).",
+       "<strong>Natura</strong>: gizakiak jaiotzean dakarrena bere espeziekoa izateagatik (jaiotzatikoa, biologikoa).",
        "<strong>Kultura</strong>: gizartean ikasten eta transmititzen den guztia: hizkuntzak, teknikak, ohiturak, arauak, sinesmenak.",
        "Gizakiarengan ezin dira bereizi: naturak gaitasun irekiak ematen ditu eta kulturak forma ematen die."
       ],

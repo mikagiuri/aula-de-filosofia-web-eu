@@ -343,7 +343,7 @@ const DECKS = {
    [
     "🧠",
     "Arrazionalismoa",
-    "Arrazoia da ezagutzaren iturri nagusia; badira jaiotzetiko ideiak (Descartes)."
+    "Arrazoia da ezagutzaren iturri nagusia; badira jaiotzatiko ideiak (Descartes)."
    ],
    [
     "👐",
@@ -362,7 +362,7 @@ const DECKS = {
    ],
    [
     "💡",
-    "Jaiotzetiko ideiak",
+    "Jaiotzatiko ideiak",
     "Arrazoiak jaiotzatik izango lituzkeen ideiak (arrazionalismoa); enpirismoak ukatu egiten ditu."
    ],
    [
@@ -536,7 +536,7 @@ const DECKS = {
    [
     "🧠",
     "Descartes",
-    "«Pentsatzen dut, beraz banaiz»: gizakiaren funtsa pentsatzen duen gauza izatea da (arrazoia)."
+    "«Pentsatzen dut; beraz, banaiz»: gizakiaren funtsa pentsatzen duen gauza izatea da (arrazoia)."
    ],
    [
     "🔨",
@@ -597,7 +597,7 @@ const DECKS = {
    [
     "🌀",
     "Zalantza metodikoa (Descartes)",
-    "Dena zalantzan jarri egia dudaezin bat aurkitzeko: «pentsatzen dut, beraz banaiz»."
+    "Dena zalantzan jarri egia dudaezin bat aurkitzeko: «pentsatzen dut; beraz, banaiz»."
    ],
    [
     "✅",
@@ -2747,18 +2747,18 @@ const QUIZZES = {
     "q": "Arrazionalismoak dio ezagutzaren iturri nagusia hau dela:…",
     "o": [
      "esperientzia sentigarria.",
-     "arrazoia, eta jaiotzetiko ideiak ere badaude.",
+     "arrazoia, eta jaiotzatiko ideiak ere badaude.",
      "tradizioa.",
      "errebelazio erlijiosoa."
     ],
     "a": 1,
-    "fb": "Arrazionalismoa (Descartes): arrazoia da iturri nagusia eta jaiotzetiko ideiak existitzen dira."
+    "fb": "Arrazionalismoa (Descartes): arrazoia da iturri nagusia eta jaiotzatiko ideiak existitzen dira."
    },
    {
     "q": "Enpirismoaren arabera, gogoa jaiotzean hau da:…",
     "o": [
      "«tabula rasa» bat, esperientziak betetzen doana.",
-     "jaiotzetiko ideien biltegi bat.",
+     "jaiotzatiko ideien biltegi bat.",
      "ezer ezagutzeko gai ez dena.",
      "animalienaren berdina."
     ],
@@ -2777,7 +2777,7 @@ const QUIZZES = {
     "fb": "Kant: ezagutzaren materia esperientziatik dator; forma subjektuak jartzen du."
    },
    {
-    "q": "Zer dira «jaiotzetiko ideiak»?",
+    "q": "Zer dira «jaiotzatiko ideiak»?",
     "o": [
      "Eskolan ikasitako ideiak.",
      "Arrazoiak jaiotzatik izango lituzkeen ideiak; enpirismoak ukatu egiten ditu.",
@@ -2785,7 +2785,7 @@ const QUIZZES = {
      "Zentzumenetatik datozen ideiak."
     ],
     "a": 1,
-    "fb": "Jaiotzetiko ideiak: arrazionalismoak defendatuak, enpirismoak ukatuak."
+    "fb": "Jaiotzatiko ideiak: arrazionalismoak defendatuak, enpirismoak ukatuak."
    },
    {
     "q": "Zerk bereizten du «egia-ostea»?",
@@ -4733,7 +4733,7 @@ const QUIZZES = {
     "q": "Hominizazioaren aldaketen artean, zer da entzefalizazioa?",
     "o": [
      "Bi hanken gainean zutik ibiltzera igarotzea",
-     "Eskuan hatz lodi aurkagarria agertzea",
+     "Eskuan erpuru kontrajarria agertzea",
      "Garunaren tamaina eta konexioak handitzea",
      "Familiaren barruan hizkuntza ikastea"
     ],
@@ -5073,16 +5073,16 @@ const QUIZZES = {
    {
     "q": "Zergatik egozten zaio Erdi Aroan gizakiari duintasun berezi bat?",
     "o": [
-     "Jainkoaren irudira eta antzera egindako izakitzat hartzen delako",
+     "Jainkoaren irudira eta antzera egindako kreaturatzat hartzen delako",
      "Guztiaz zalantza egin dezakeen izaki bakarra delako, pentsatzen duela izan ezik",
      "Bere legeak bere buruari ematen dizkion izaki autonomoa delako",
      "Komunitatearen barruan bere lanaren bidez bere burua egiten duelako"
     ],
     "a": 0,
-    "fb": "Erdi Aroko pentsamendua teozentrikoa da: giza duintasuna Jainkoaren irudira eta antzera egindako izakia izatetik dator."
+    "fb": "Erdi Aroko pentsamendua teozentrikoa da: giza duintasuna Jainkoaren irudira eta antzera egindako kreatura izatetik dator."
    },
    {
-    "q": "Zer arazo ebatzi nahi du Descartesek «pentsatzen dut, beraz banaiz» bere filosofiaren oinarri jartzean?",
+    "q": "Zer arazo ebatzi nahi du Descartesek «pentsatzen dut; beraz, banaiz» bere filosofiaren oinarri jartzean?",
     "o": [
      "Gizakia, batez ere, besteen beharra duen animalia soziala dela erakustea",
      "Arima gorputz biziaren forma dela eta hura gabe existitzen ez dela frogatzea",
@@ -5101,7 +5101,7 @@ const QUIZZES = {
    {
     "q": "Bere forma oinarrizkoenean, ezagutzea harreman bat da, honako hauen artean…",
     "o": [
-     "jaiotzetiko ideia bat eta ondorengo esperientzia",
+     "jaiotzatiko ideia bat eta ondorengo esperientzia",
      "ezagutzen duen subjektu bat eta objektu ezagun bat",
      "pertsonaren zentzumenak eta emozioak",
      "iritzi pertsonal bat eta haren onarpen soziala"
@@ -5200,7 +5200,7 @@ const QUIZZES = {
    {
     "q": "Kanten arabera, zer ematen dio iturri bakoitzak ezagutzari?",
     "o": [
-     "Arrazoiak, edukia; zentzumenek, hura ordenatzen duten jaiotzetiko ideiak",
+     "Arrazoiak, edukia; zentzumenek, hura ordenatzen duten jaiotzatiko ideiak",
      "Adimenak, edukia; esperientziak hura berretsi baino ez du egiten",
      "Zentzumenek dena ematen dute; arrazoiak oroimenean gorde baino ez du egiten",
      "Zentzumenek, edukia; adimenak, formak eta kategoriak"
@@ -5233,13 +5233,13 @@ const QUIZZES = {
    {
     "q": "Zertan datoz bat Locke eta Hume, Descartesen aurrean?",
     "o": [
-     "Jaiotzetiko ideiak ukatzean eta dena esperientzian oinarritzean",
+     "Jaiotzatiko ideiak ukatzean eta dena esperientzian oinarritzean",
      "Egia pertsona edo kultura bakoitzaren mende dagoela baieztatzean",
      "Esperientzia eta adimena batzean, fenomenoak ezagutzeko",
      "Arrazoiaz fidatzean, egiaren iturri seguru bakar gisa"
     ],
     "a": 0,
-    "fb": "Biak dira enpiristak: Descartes arrazionalistak defendatzen zituen jaiotzetiko ideiak baztertzen dituzte, eta esperientzia jakintzaren jatorri eta muga bihurtzen dute."
+    "fb": "Biak dira enpiristak: Descartes arrazionalistak defendatzen zituen jaiotzatiko ideiak baztertzen dituzte, eta esperientzia jakintzaren jatorri eta muga bihurtzen dute."
    },
    {
     "q": "Norbaitek dio ezin duela ezertaz hitz egin nolabait ikusi, entzun edo ukitu ez badu: dakien guztia zentzumenen bidez iritsi zaio. Zein korronterekin bat dator?",
@@ -5289,7 +5289,7 @@ const QUIZZES = {
     "q": "Eztabaida batean, norbaitek edozein eztabaida ixten du: «Bakoitzak bere egia du eta guztiek balio bera dute». Zein arazo seinalatuko lioke teoriak?",
     "o": [
      "Zentzumenak iturri fidagarri bakarra direla ahazten duela",
-     "Arrazoiaren jaiotzetiko ideiez gehiegi fidatzen dela",
+     "Arrazoiaren jaiotzatiko ideiez gehiegi fidatzen dela",
      "Bere ezagutzeko gaitasuna ziurtzat ematen duela, aztertu gabe",
      "Horrela ezingo lukeela inolako gezurrik edo bidegabekeriarik kritikatu"
     ],
@@ -5532,7 +5532,7 @@ const QUIZZES = {
     "o": [
      "Sapere aude, ausartu jakitera",
      "Gizakia da gauza guztien neurria",
-     "Pentsatzen dut, beraz banaiz",
+     "Pentsatzen dut; beraz, banaiz",
      "Ezer ez dakidala baino ez dakit"
     ],
     "a": 0,
@@ -7564,7 +7564,7 @@ const QUIZZES = {
     "q": "Gaur egun, zein bi dimentsio batzen ditu osotasun gisa ulertutako pertsonak?",
     "o": [
      "Arrazoia eta senak",
-     "Jaiotzetikoa eta ikasitakoa",
+     "Jaiotzatikoa eta ikasitakoa",
      "Indibiduala eta soziala",
      "Psikikoa eta gorputzezkoa"
     ],
@@ -7929,11 +7929,11 @@ const QUIZZES = {
     "o": [
      "Zentzumenak beti fidagarriak direla",
      "Esperientzia jakintza ororen jatorria dela",
-     "Gogamenak jaiotzetiko ideiak dituela",
+     "Gogamenak jaiotzatiko ideiak dituela",
      "Ezin zuela ukatu pentsatzen ari zela"
     ],
     "a": 3,
-    "fb": "Dena zalantzan jarrita ere, Descartesek ezin zuen zalantzan jarri pentsatzen ari zela, eta ziurtasun horren gainean («pentsatzen dut, beraz, banaiz») eraiki zuen bere filosofia."
+    "fb": "Dena zalantzan jarrita ere, Descartesek ezin zuen zalantzan jarri pentsatzen ari zela, eta ziurtasun horren gainean («pentsatzen dut; beraz, banaiz») eraiki zuen bere filosofia."
    },
    {
     "q": "Elisko Pirron bezalako eszeptikoentzat, zertara darama judizioa etetea?",

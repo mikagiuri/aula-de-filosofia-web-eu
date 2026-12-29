@@ -2148,7 +2148,7 @@ const RAYUELA_FIL = {
     0.9
    ],
    "titulo": "Arrazionalismoa",
-   "texto": "Arrazoian zentzumenetan baino gehiago fidatzen zara: matematikek eta argi pentsatzen denak esperientziak, beti aldakorra denez, eman ezin dituen ziurtasunak ematen dituzte. Platonengandik Descartesenganaino doan lerroa da; Descartesek zalantzan jarri ezin zitekeen egia bat bilatu zuen, eta «pentsatzen dut, beraz banaiz» esaldian aurkitu zuen.",
+   "texto": "Arrazoian zentzumenetan baino gehiago fidatzen zara: matematikek eta argi pentsatzen denak esperientziak, beti aldakorra denez, eman ezin dituen ziurtasunak ematen dituzte. Platonengandik Descartesenganaino doan lerroa da; Descartesek zalantzan jarri ezin zitekeen egia bat bilatu zuen, eta «pentsatzen dut; beraz, banaiz» esaldian aurkitu zuen.",
    "abierto": "Arrazoiak esperientziarik gabe lan egiten badu, nola daki pentsatzen duena mundu errealari dagokiola?",
    "reflexion": "Ezagut dezakegu zerbait erabateko ziurtasunez?",
    "autores": [

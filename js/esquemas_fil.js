@@ -336,7 +336,7 @@ const ESQUEMAS_FIL = {
        "rel": "gure espeziean",
        "t": "Hominizazioa",
        "k": true,
-       "d": "Homo sapiens-era arteko prozesu biologikoa: ibilera bipedoa, entzefalizazioa, hatz lodi aurkagarria duen eskua."
+       "d": "Homo sapiens-era arteko prozesu biologikoa: ibilera bipedoa, entzefalizazioa, erpuru kontrajarria duen eskua."
       }
      ]
     },
@@ -482,7 +482,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Filosofia · 3. gaia",
   "title": "Arrazionalismoa, enpirismoa eta Kant",
-  "mermaid": "flowchart TD\n  con[\"EZAGUTZA\"]:::axis\n  fuente[\"zein da bere iturria?\"]:::key\n  rac[\"Arrazionalismoa\"]:::key\n  r1[\"arrazoia; jaiotzetiko ideiak (Descartes)\"]\n  emp[\"Enpirismoa\"]:::key\n  e1[\"esperientzia; gogoa tabula rasa gisa (Locke, Hume)\"]\n  kant[\"Kant: sintesi kritikoa\"]:::key\n  k1[\"fenomenoak ezagutzen ditugu: esperientzia + a priori formak\"]\n  con --> fuente\n  fuente --> rac --> r1\n  fuente --> emp --> e1\n  rac -->|\"biltzen ditu\"| kant\n  emp -->|\"biltzen ditu\"| kant\n  kant --> k1\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  con[\"EZAGUTZA\"]:::axis\n  fuente[\"zein da bere iturria?\"]:::key\n  rac[\"Arrazionalismoa\"]:::key\n  r1[\"arrazoia; jaiotzatiko ideiak (Descartes)\"]\n  emp[\"Enpirismoa\"]:::key\n  e1[\"esperientzia; gogoa tabula rasa gisa (Locke, Hume)\"]\n  kant[\"Kant: sintesi kritikoa\"]:::key\n  k1[\"fenomenoak ezagutzen ditugu: esperientzia + a priori formak\"]\n  con --> fuente\n  fuente --> rac --> r1\n  fuente --> emp --> e1\n  rac -->|\"biltzen ditu\"| kant\n  emp -->|\"biltzen ditu\"| kant\n  kant --> k1\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Nondik dator gure ezagutza, eta noraino iristen da?",
    "raiz": "EZAGUTZAREN JATORRIA",
@@ -497,7 +497,7 @@ const ESQUEMAS_FIL = {
      "c": [
       {
        "rel": "zeren",
-       "t": "Jaiotzetiko ideiak badaude",
+       "t": "Jaiotzatiko ideiak badaude",
        "d": "Gogoak jaiotzetik dakartza zentzumenetatik ez datozen ideiak."
       },
       {
@@ -521,7 +521,7 @@ const ESQUEMAS_FIL = {
       {
        "rel": "zeren",
        "t": "Gogoa orri zuri bat da",
-       "d": "Ez dago jaiotzetiko ideiarik: dakigun guztia zentzumenetatik sartu da."
+       "d": "Ez dago jaiotzatiko ideiarik: dakigun guztia zentzumenetatik sartu da."
       },
       {
        "rel": "muga",

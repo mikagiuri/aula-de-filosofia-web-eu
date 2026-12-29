@@ -338,7 +338,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Animalia arrazoiduna",
+  "t": "Animalia arrazionala",
   "id": "g-fil-animal-racional",
   "et": "*Animalia*, latinezko *anima*, «arnasa»: arnasa hartzen duen izakia. Grezierazko ζῷον λόγον ἔχον (*zôon lógon ékhon*) itzultzen du, «lógosa duen animalia».",
   "area": "Antropologia",
@@ -540,7 +540,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Proletalgoa",
+  "t": "Proletariotza",
   "id": "g-fil-proletariado",
   "et": "Latinezko *proletarius* hitzetik, *proles*, «ondorengoak»: Erroman, Estatuari bere seme-alabak baino ematen ez zizkion hiritar pobrea.",
   "area": "Gizartea",
@@ -909,7 +909,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Botere-nahia",
+  "t": "Boterearen nahimena",
   "id": "g-fil-voluntad-de-poder",
   "et": "Alemanezko *Wille zur Macht* itzultzen du: *Wille* «nahia, borondatea» + *Macht* «boterea».",
   "area": "Antropologia",

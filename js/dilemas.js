@@ -77,7 +77,7 @@ const DILEMAS = [
   },
   "preguntas": [
    "Froga oro fabrikatua izan badaiteke, ba al du zentzurik «froga» hitzak? Zerk bereizten du orduan jakitea sinestetik?",
-   "Descartes «pentsatzen dut, beraz banaiz» esaldiarekin salbatzen da. Balio du euskarri horrek gainerako guztia berreskuratzeko, ala pentsatzen duena bakarrik salbatzen du?",
+   "Descartes «pentsatzen dut; beraz, banaiz» esaldiarekin salbatzen da. Balio du euskarri horrek gainerako guztia berreskuratzeko, ala pentsatzen duena bakarrik salbatzen du?",
    "Sortutako irudiz eta albiste faltsuz inguratuta bizi gara. Ontziaren dilema joko filosofiko bat da, ala zure bizitza digitalaren deskribapen bat?"
   ],
   "ysi": "Eta zientzialariak berarengan konfiantza baduzu bakarrik funtzionatzen duen froga bat eskainiko balizu? Konfiantza ezagutzaren hasiera izan daiteke, haren etsaia izan beharrean?",

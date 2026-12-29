@@ -253,7 +253,7 @@ const INFOGRAFIAS = {
       "rows": [
        {
         "t": "Descartes",
-        "p": "Arrazoia eta jaiotzetiko ideiak; a priori ezagutza."
+        "p": "Arrazoia eta jaiotzatiko ideiak; a priori ezagutza."
        },
        {
         "t": "Eredua",
@@ -1446,11 +1446,11 @@ const INFOGRAFIAS = {
        },
        {
         "t": "Arrazoiak agintzen du",
-        "p": "Iturri segurua <b>arrazoia</b> da, <b>jaiotzetiko ideia</b> argi eta nabariekin."
+        "p": "Iturri segurua <b>arrazoia</b> da, <b>jaiotzatiko ideia</b> argi eta nabariekin."
        },
        {
         "t": "Zalantza metodikoa",
-        "p": "Guztiaz zalantza egin ziurtasun batera iritsi arte: «<b>pentsatzen dut, beraz banaiz</b>»."
+        "p": "Guztiaz zalantza egin ziurtasun batera iritsi arte: «<b>pentsatzen dut; beraz, banaiz</b>»."
        }
       ]
      },
@@ -1460,7 +1460,7 @@ const INFOGRAFIAS = {
       "rows": [
        {
         "t": "Locke eta Hume",
-        "p": "<b>Ez dago jaiotzetiko ideiarik</b>: gogoa, jaiotzean, <b>orri zuri</b> bat da (tabula rasa)."
+        "p": "<b>Ez dago jaiotzatiko ideiarik</b>: gogoa, jaiotzean, <b>orri zuri</b> bat da (tabula rasa)."
        },
        {
         "t": "Dena esperientziatik",
