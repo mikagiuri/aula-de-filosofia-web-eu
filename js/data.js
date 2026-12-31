@@ -59,52 +59,62 @@ const DECKS = {
    [
     "😮",
     "Harridura",
-    "Filosofiaren jatorria: begi-bistakoa dirudienaz harritzeko eta «zergatik?» galdetzeko gaitasuna."
+    "Filosofiaren jatorria: begi-bistakoa dirudienaz harritzeko eta «zergatik?» galdetzeko gaitasuna.",
+    "#yk8l"
    ],
    [
     "🌩️",
     "Mitotik logosera",
-    "Mundua jainkoen borondatearen bidez azaltzetik (mitoa) kausa naturalen eta arrazoien bidez azaltzera (logosa) igarotzea."
+    "Mundua jainkoen borondatearen bidez azaltzetik (mitoa) kausa naturalen eta arrazoien bidez azaltzera (logosa) igarotzea.",
+    "#ny76"
    ],
    [
     "🌱",
     "Physis",
-    "Natura osotasun antolatu gisa ulertua (kosmos bat). Filosofiaren lehen objektu handia."
+    "Natura osotasun antolatu gisa ulertua (kosmos bat). Filosofiaren lehen objektu handia.",
+    "#1iut"
    ],
    [
     "🔑",
     "Arkhe",
-    "Gauza guztiak eratortzen diren printzipioa edo jatorria; lehen filosofoek bilatzen zutena."
+    "Gauza guztiak eratortzen diren printzipioa edo jatorria; lehen filosofoek bilatzen zutena.",
+    "#l3wg"
    ],
    [
     "❤️",
     "Filosofia",
-    "«Jakinduriarako maitasuna» (philía + sophía): jakintzaren bilaketa bere baitarako, ez berehalako baliagarritasunagatik."
+    "«Jakinduriarako maitasuna» (philía + sophía): jakintzaren bilaketa bere baitarako, ez berehalako baliagarritasunagatik.",
+    "#9ej1"
    ],
    [
     "❓",
     "Galdera erradikala",
-    "Filosofia errora doa: beste jakintzek jakintzat ematen dituzten oinarriak zalantzan jartzen ditu."
+    "Filosofia errora doa: beste jakintzek jakintzat ematen dituzten oinarriak zalantzan jartzen ditu.",
+    "#rgex"
    ],
    [
     "🧭",
     "Jarrera filosofikoa",
-    "Harridura, zalantza eta espiritu kritikoa: ezer ez onartzea arrazoirik gabe."
+    "Harridura, zalantza eta espiritu kritikoa: ezer ez onartzea arrazoirik gabe.",
+    "#3zje"
    ],
    [
     "🧩",
     "Jakintza arrazional eta kritikoa",
-    "Filosofiak argudiatu, eztabaidatu eta frogan jartzen du; mitoa eztabaidarik gabe onartzen da."
+    "Filosofiak argudiatu, eztabaidatu eta frogan jartzen du; mitoa eztabaidarik gabe onartzen da.",
+    "#aort"
    ],
    [
     "🔬",
     "Filosofia eta zientzia",
-    "Zientziak esparru zehatzak aztertzen ditu metodo esperimentalarekin; filosofiak osotasunaz eta haren aurresuposamenez galdetzen du."
+    "Zientziak esparru zehatzak aztertzen ditu metodo esperimentalarekin; filosofiak osotasunaz eta haren aurresuposamenez galdetzen du.",
+    "#jc8s"
    ],
    [
     "🙏",
     "Filosofia eta erlijioa",
-    "Erlijioa fedean eta errebelazioan oinarritzen da; filosofia, berriz, arrazoian soilik."
+    "Erlijioa fedean eta errebelazioan oinarritzen da; filosofia, berriz, arrazoian soilik.",
+    "#t8nx"
    ]
   ]
  },
@@ -115,37 +125,44 @@ const DECKS = {
    [
     "🌌",
     "Metafisika (ontologia)",
-    "Erreala denaz eta gauzen izateaz galdetzen du."
+    "Erreala denaz eta gauzen izateaz galdetzen du.",
+    "#gbhi"
    ],
    [
     "🧠",
     "Epistemologia (gnoseologia)",
-    "Ezagutza aztertzen du: zer ezagut dezakegun eta nola."
+    "Ezagutza aztertzen du: zer ezagut dezakegun eta nola.",
+    "#gohh"
    ],
    [
     "⚖️",
     "Etika",
-    "Ongiaz, betebeharraz eta nola jokatu behar dugun hausnartzen du."
+    "Ongiaz, betebeharraz eta nola jokatu behar dugun hausnartzen du.",
+    "#g2sr"
    ],
    [
     "🏛️",
     "Filosofia politikoa",
-    "Justizia, boterea eta gizartearen antolaketa pentsatzen ditu."
+    "Justizia, boterea eta gizartearen antolaketa pentsatzen ditu.",
+    "#5u7a"
    ],
    [
     "🎨",
     "Estetika",
-    "Edertasuna eta artea aztertzen ditu."
+    "Edertasuna eta artea aztertzen ditu.",
+    "#txvx"
    ],
    [
     "🔗",
     "Logika",
-    "Arrazoibideen zuzentasuna aztertzen du."
+    "Arrazoibideen zuzentasuna aztertzen du.",
+    "#uu84"
    ],
    [
     "🧍",
     "Antropologia filosofikoa",
-    "Zer den gizakia galdetzen du."
+    "Zer den gizakia galdetzen du.",
+    "#fujn"
    ]
   ]
  },
@@ -156,57 +173,68 @@ const DECKS = {
    [
     "🧬",
     "Natura",
-    "Izaki bizidunak gara, bilakaeraren emaitza: biologia partekatzen dugu gainerako animaliekin."
+    "Izaki bizidunak gara, bilakaeraren emaitza: biologia partekatzen dugu gainerako animaliekin.",
+    "#yx20"
    ],
    [
     "🎭",
     "Kultura",
-    "Sozialki ikasi eta transmititzen den guztia: hizkuntza, arauak, teknika, artea. Geneek bezainbat egiten gaitu gizaki."
+    "Sozialki ikasi eta transmititzen den guztia: hizkuntza, arauak, teknika, artea. Geneek bezainbat egiten gaitu gizaki.",
+    "#olh9"
    ],
    [
     "🐒",
     "Eboluzioa",
-    "Espezieak denboran zehar aldatzen dira hautespen naturalaren bidez (Darwin eta Wallace)."
+    "Espezieak denboran zehar aldatzen dira hautespen naturalaren bidez (Darwin eta Wallace).",
+    "#e1uh"
    ],
    [
     "🌳",
     "Arbaso komuna",
-    "Ez gara «tximinoaren ondorengoak»: gizakiok eta txinpantzeek arbaso komun bat partekatzen dugu, zeinetatik biok bilakatu ginen."
+    "Ez gara «tximinoaren ondorengoak»: gizakiok eta txinpantzeek arbaso komun bat partekatzen dugu, zeinetatik biok bilakatu ginen.",
+    "#kzjq"
    ],
    [
     "🚶",
     "Hominizazioa",
-    "Gaur egungo gizakiraino eraman zuen bilakaera-prozesua: bipedismoa, eskua, garuna, hizkuntza."
+    "Gaur egungo gizakiraino eraman zuen bilakaera-prozesua: bipedismoa, eskua, garuna, hizkuntza.",
+    "#q7d7"
    ],
    [
     "🔄",
     "Natura eta kultura",
-    "Ez gara «geneak soilik» ez «ingurunea soilik»: biologikoa eta kulturala elkarrekin lotzen dira."
+    "Ez gara «geneak soilik» ez «ingurunea soilik»: biologikoa eta kulturala elkarrekin lotzen dira.",
+    "#fs55"
    ],
    [
     "🌍",
     "Etnozentrismoa",
-    "Beste kulturak norberarenetik epaitzea, hura bakarra balioduntzat hartuz."
+    "Beste kulturak norberarenetik epaitzea, hura bakarra balioduntzat hartuz.",
+    "#b8y5"
    ],
    [
     "🤝",
     "Erlatibismo kulturala",
-    "Kultura bakoitza bere testuinguruan ulertzea, hierarkiarik gabe (nahiz eta muga bat planteatzen duen: dena balio du?)."
+    "Kultura bakoitza bere testuinguruan ulertzea, hierarkiarik gabe (nahiz eta muga bat planteatzen duen: dena balio du?).",
+    "#7h84"
    ],
    [
     "⚖️",
     "Dualismoa",
-    "Gizakia bi errealitate desberdin da: gorputza (materiala) eta gogoa edo arima (immateriala). Platon eta Descartes."
+    "Gizakia bi errealitate desberdin da: gorputza (materiala) eta gogoa edo arima (immateriala). Platon eta Descartes.",
+    "#0plr"
    ],
    [
     "🧠",
     "Monismo materialista",
-    "Gorputza baino ez da existitzen: gogoa garunaren jarduera da. Ez dago «arima» bereizirik (Demokrito, Hobbes, La Mettrie)."
+    "Gorputza baino ez da existitzen: gogoa garunaren jarduera da. Ez dago «arima» bereizirik (Demokrito, Hobbes, La Mettrie).",
+    "#4ybx"
    ],
    [
     "🪞",
     "Nortasun pertsonala",
-    "Zerk egiten nau «ni» eta zerk irauten dit aldaketak gorabehera (Teseoren ontzia)."
+    "Zerk egiten nau «ni» eta zerk irauten dit aldaketak gorabehera (Teseoren ontzia).",
+    "#8pe7"
    ]
   ]
  },
@@ -217,122 +245,146 @@ const DECKS = {
    [
     "🌌",
     "Metafisika",
-    "Filosofiaren atala, benetan zer dagoen eta azken batean nolakoa den galdetzen duena; Aristotelesek «lehen filosofia» deitu zion: izatea izate den aldetik aztertzea."
+    "Filosofiaren atala, benetan zer dagoen eta azken batean nolakoa den galdetzen duena; Aristotelesek «lehen filosofia» deitu zion: izatea izate den aldetik aztertzea.",
+    "#l2p1"
    ],
    [
     "🎭",
     "Itxura eta errealitatea",
-    "Gauzek diruditenaren eta benetan direnaren arteko bereizketa. Parmenidesen ustez, aldaketa itxura da; Platonen ustez, Ideiak gauza sentigarriak baino errealagoak dira."
+    "Gauzek diruditenaren eta benetan direnaren arteko bereizketa. Parmenidesen ustez, aldaketa itxura da; Platonen ustez, Ideiak gauza sentigarriak baino errealagoak dira.",
+    "#tzot"
    ],
    [
     "🔢",
     "Monismoa, dualismoa eta pluralismoa",
-    "Zenbat oinarrizko errealitate dauden galderari erantzuten diote: bat (Spinoza: substantzia bakarra, «Jainkoa edo Natura»), bi (Descartes: substantzia pentsatzailea eta hedatua) edo asko (Enpedokles, Leibniz)."
+    "Zenbat oinarrizko errealitate dauden galderari erantzuten diote: bat (Spinoza: substantzia bakarra, «Jainkoa edo Natura»), bi (Descartes: substantzia pentsatzailea eta hedatua) edo asko (Enpedokles, Leibniz).",
+    "#c3g2"
    ],
    [
     "⚛️",
     "Idealismoa eta materialismoa",
-    "Zer errealitate-mota den funtsezkoa galderari erantzuten diote: materia (Demokrito, Hobbes eta gaur fisikalismoa) edo gogoa (Berkeley: «izatea hautemana izatea da»)."
+    "Zer errealitate-mota den funtsezkoa galderari erantzuten diote: materia (Demokrito, Hobbes eta gaur fisikalismoa) edo gogoa (Berkeley: «izatea hautemana izatea da»).",
+    "#cjou"
    ],
    [
     "🐴",
     "Substantzia eta akzidentea",
-    "Substantzia: berez existitzen dena eta bere ezaugarrien euskarria dena (zaldi hau). Akzidentea: substantzia batean baino existitzen ez den eta alda daitekeen ezaugarria (haren kolorea)."
+    "Substantzia: berez existitzen dena eta bere ezaugarrien euskarria dena (zaldi hau). Akzidentea: substantzia batean baino existitzen ez den eta alda daitekeen ezaugarria (haren kolorea).",
+    "#fs4v"
    ],
    [
     "🌳",
     "Ekintza* eta potentzia",
-    "Ekintza: zerbait dagoeneko dena; potentzia: izan daitekeena (ezkurra haritza da potentzian). Aristotelesentzat, aldatzea potentzia bat gauzatzea da."
+    "Ekintza: zerbait dagoeneko dena; potentzia: izan daitekeena (ezkurra haritza da potentzian). Aristotelesentzat, aldatzea potentzia bat gauzatzea da.",
+    "#vgf6"
    ],
    [
     "🐉",
     "Esentzia eta existentzia",
-    "Esentzia: zer den gauza bat; existentzia: gauza hori izatea. Jakin dezakezu zer den herensuge bat, bat bera ere existitzen ez den arren (Avizena, Tomas Akinokoa)."
+    "Esentzia: zer den gauza bat; existentzia: gauza hori izatea. Jakin dezakezu zer den herensuge bat, bat bera ere existitzen ez den arren (Avizena, Tomas Akinokoa).",
+    "#n911"
    ],
    [
     "🧩",
     "Substantzia-dualismoa",
-    "Descartesen ustez, gogoa errealitate ez-fisikoa da, gorputzaz bestelakoa. Haren zailtasun handia elkarreragina da: nola mugitzen du besoa lekurik betetzen ez duen zerbaitek?"
+    "Descartesen ustez, gogoa errealitate ez-fisikoa da, gorputzaz bestelakoa. Haren zailtasun handia elkarreragina da: nola mugitzen du besoa lekurik betetzen ez duen zerbaitek?",
+    "#pkma"
    ],
    [
     "🧠",
     "Identitatearen teoria",
-    "Egoera mentalak garuneko egoerak dira, tximista deskarga elektriko bat den bezala (Place, Smart). Arazoa: olagarro batek, beste nerbio-sistema bat izanik, mina sentitzen duela dirudi."
+    "Egoera mentalak garuneko egoerak dira, tximista deskarga elektriko bat den bezala (Place, Smart). Arazoa: olagarro batek, beste nerbio-sistema bat izanik, mina sentitzen duela dirudi.",
+    "#7x15"
    ],
    [
     "⚙️",
     "Funtzionalismoa",
-    "Egoera mental bat zer egiten duenaren arabera definitzen da, bere funtzioaren arabera, eta ez bere materialaren arabera: gogo bat neuronetan edo, printzipioz, silizioan ibil liteke (Putnam)."
+    "Egoera mental bat zer egiten duenaren arabera definitzen da, bere funtzioaren arabera, eta ez bere materialaren arabera: gogo bat neuronetan edo, printzipioz, silizioan ibil liteke (Putnam).",
+    "#awyu"
    ],
    [
     "💬",
     "Turingen testa",
-    "Turing (1950): idatziz hitz eginez makina bat pertsona batetik bereizten ez badugu, ez genuke arrazoirik izango adimena ukatzeko."
+    "Turing (1950): idatziz hitz eginez makina bat pertsona batetik bereizten ez badugu, ez genuke arrazoirik izango adimena ukatzeko.",
+    "#lphd"
    ],
    [
     "🀄",
     "Gela txinatarra",
-    "Searleren objekzioa (1980) Turingen testari: ikurrak arauen arabera erabiltzea (sintaxia) ez da nahikoa haien esanahia ulertzeko (semantika)."
+    "Searleren objekzioa (1980) Turingen testari: ikurrak arauen arabera erabiltzea (sintaxia) ez da nahikoa haien esanahia ulertzeko (semantika).",
+    "#tqs2"
    ],
    [
     "🔴",
     "Kontzientziaren arazo zaila",
-    "Chalmers (1995): azaltzea zergatik dagoen esperientzia subjektiboa, gorria ikustean sentitzen dena."
+    "Chalmers (1995): azaltzea zergatik dagoen esperientzia subjektiboa, gorria ikustean sentitzen dena.",
+    "#kq0n"
    ],
    [
     "🌊",
     "Heraklito eta Parmenides",
-    "Heraklito: aldaketa da errealitatearen giltza (ibaiaren irudia). Parmenides: izatea bakarra, betierekoa eta higiezina da, eta aldaketa itxura da."
+    "Heraklito: aldaketa da errealitatearen giltza (ibaiaren irudia). Parmenides: izatea bakarra, betierekoa eta higiezina da, eta aldaketa itxura da.",
+    "#4syn"
    ],
    [
     "🐢",
     "Zenonen paradoxak",
-    "Zenon Eleakoak Parmenides defendatu zuen paradoxekin, hala nola Akiles eta dortokarenarekin: korrikalariak ez du inoiz harrapatzen abantailarekin irteten den dortoka."
+    "Zenon Eleakoak Parmenides defendatu zuen paradoxekin, hala nola Akiles eta dortokarenarekin: korrikalariak ez du inoiz harrapatzen abantailarekin irteten den dortoka.",
+    "#twlj"
    ],
    [
     "🎲",
     "Determinismoa",
-    "Gertatzen den guztia aurrekoaren eta naturaren legeen ondorio beharrezkoa da: etorkizun posible bakarra dago («Laplaceren deabrua»)."
+    "Gertatzen den guztia aurrekoaren eta naturaren legeen ondorio beharrezkoa da: etorkizun posible bakarra dago («Laplaceren deabrua»).",
+    "#2nef"
    ],
    [
     "🕊️",
     "Libertarismoa",
-    "Benetan askeak gara: determinismoa faltsua da, gutxienez gure erabakietan (Sartre). Ez da nahastu behar izen bereko ideologia politikoarekin."
+    "Benetan askeak gara: determinismoa faltsua da, gutxienez gure erabakietan (Sartre). Ez da nahastu behar izen bereko ideologia politikoarekin.",
+    "#vxey"
    ],
    [
     "🤝",
     "Konpatibilismoa",
-    "Aske izatea ez da kausarik gabe jokatzea, norberaren nahien eta arrazoien arabera jokatzea baizik, inork behartu gabe (Hobbes, Hume)."
+    "Aske izatea ez da kausarik gabe jokatzea, norberaren nahien eta arrazoien arabera jokatzea baizik, inork behartu gabe (Hobbes, Hume).",
+    "#v26d"
    ],
    [
     "💭",
     "Argudio ontologikoa",
-    "Anselmo: Jainkoa ezer handiagorik pentsa ezin daitekeen hori da; beraz, errealitatean ere existitu behar du. Kant: existentzia ez da kontzeptuaren propietatea."
+    "Anselmo: Jainkoa ezer handiagorik pentsa ezin daitekeen hori da; beraz, errealitatean ere existitu behar du. Kant: existentzia ez da kontzeptuaren propietatea.",
+    "#00h2"
    ],
    [
     "🔗",
     "Argudio kosmologikoa",
-    "Mundutik abiatzen da: kausen katea ezin da amaigabe luzatu, eta lehen motor bat, lehen kausa bat, izaki beharrezko bat eskatzen du (Tomas Akinokoaren bost bideak)."
+    "Mundutik abiatzen da: kausen katea ezin da amaigabe luzatu, eta lehen motor bat, lehen kausa bat, izaki beharrezko bat eskatzen du (Tomas Akinokoaren bost bideak).",
+    "#xqxb"
    ],
    [
     "⌚",
     "Diseinuaren argudioa",
-    "Naturaren ordenak, erloju batenak bezala, diseinatzaile bat eskatzen du (Paley). Humek analogia kritikatu zuen, eta Darwinek hautespen naturalaren bidez azaldu zuen ordena."
+    "Naturaren ordenak, erloju batenak bezala, diseinatzaile bat eskatzen du (Paley). Humek analogia kritikatu zuen, eta Darwinek hautespen naturalaren bidez azaldu zuen ordena.",
+    "#8sxh"
    ],
    [
     "⚖️",
     "Gaizkiaren arazoa",
-    "Jainkoa ahalguztiduna, dena dakiena eta guztiz ona bada, zergatik dago errugabeen sufrimendua? Fededunaren erantzunei teodizea deritze."
+    "Jainkoa ahalguztiduna, dena dakiena eta guztiz ona bada, zergatik dago errugabeen sufrimendua? Fededunaren erantzunei teodizea deritze.",
+    "#ciws"
    ],
    [
     "🎰",
     "Pascalen apustua",
-    "Ez du frogatzen Jainkoa existitzen denik, sinestea komeni dela baizik: existitzen bada, zoriontasun infinitua irabazten da; existitzen ez bada, gutxi galtzen da."
+    "Ez du frogatzen Jainkoa existitzen denik, sinestea komeni dela baizik: existitzen bada, zoriontasun infinitua irabazten da; existitzen ez bada, gutxi galtzen da.",
+    "#lbhp"
    ],
    [
     "❔",
     "Agnostizismoa eta fideismoa",
-    "Agnostizismoa: ezin dugu jakin Jainkoa existitzen den (Huxley). Fideismoa: Jainkoarengana fedearen bidez iristen da, ez arrazoiaren bidez (Kierkegaard aipatu ohi da)."
+    "Agnostizismoa: ezin dugu jakin Jainkoa existitzen den (Huxley). Fideismoa: Jainkoarengana fedearen bidez iristen da, ez arrazoiaren bidez (Kierkegaard aipatu ohi da).",
+    "#vs0w"
    ]
   ]
  },
@@ -343,62 +395,74 @@ const DECKS = {
    [
     "🧠",
     "Arrazionalismoa",
-    "Arrazoia da ezagutzaren iturri nagusia; badira jaiotzatiko ideiak (Descartes)."
+    "Arrazoia da ezagutzaren iturri nagusia; badira jaiotzatiko ideiak (Descartes).",
+    "#dz6o"
    ],
    [
     "👐",
     "Enpirismoa",
-    "Ezagutza oro esperientziatik dator; gogoa «tabula rasa» gisa jaiotzen da (Locke, Hume)."
+    "Ezagutza oro esperientziatik dator; gogoa «tabula rasa» gisa jaiotzen da (Locke, Hume).",
+    "#m2be"
    ],
    [
     "⚖️",
     "Kritizismoa (Kant)",
-    "Sintesia: esperientziaren datuekin (enpirismoa) eta arrazoiaren egiturekin (arrazionalismoa) ezagutzen dugu."
+    "Sintesia: esperientziaren datuekin (enpirismoa) eta arrazoiaren egiturekin (arrazionalismoa) ezagutzen dugu.",
+    "#lczi"
    ],
    [
     "📝",
     "Tabula rasa",
-    "«Ohol zuria»: enpirismoarentzat, gogoak ez du ideiarik jaiotzean; esperientziak betetzen du pixkanaka."
+    "«Ohol zuria»: enpirismoarentzat, gogoak ez du ideiarik jaiotzean; esperientziak betetzen du pixkanaka.",
+    "#g6jh"
    ],
    [
     "💡",
     "Jaiotzatiko ideiak",
-    "Arrazoiak jaiotzatik izango lituzkeen ideiak (arrazionalismoa); enpirismoak ukatu egiten ditu."
+    "Arrazoiak jaiotzatik izango lituzkeen ideiak (arrazionalismoa); enpirismoak ukatu egiten ditu.",
+    "#y82x"
    ],
    [
     "✅",
     "Egia korrespondentzia gisa",
-    "Egiazkoa da errealitatearekin, gertaerekin, bat datorrena."
+    "Egiazkoa da errealitatearekin, gertaerekin, bat datorrena.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Egia koherentzia gisa",
-    "Egiazkoa da dagoeneko dakigunarekin kontraesanik gabe egokitzen dena."
+    "Egiazkoa da dagoeneko dakigunarekin kontraesanik gabe egokitzen dena.",
+    "#gios"
    ],
    [
     "🗣️",
     "Egia-ostea",
-    "Iritzia eratzean emozioek eta sinesmen pertsonalek gertaerek baino gehiago pisatzen duten egoera."
+    "Iritzia eratzean emozioek eta sinesmen pertsonalek gertaerek baino gehiago pisatzen duten egoera.",
+    "#x1mj"
    ],
    [
     "📰",
     "Buloa (fake news)",
-    "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko."
+    "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko.",
+    "#l9fe"
    ],
    [
     "🔬",
     "Zientzia",
-    "Hipotesiak formulatu eta esperientziarekin frogan jartzen dituen ezagutza zorrotza."
+    "Hipotesiak formulatu eta esperientziarekin frogan jartzen dituen ezagutza zorrotza.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hipotesia",
-    "Arazo baten behin-behineko erantzuna, egiaztagarria izan behar duena."
+    "Arazo baten behin-behineko erantzuna, egiaztagarria izan behar duena.",
+    "#ag8l"
    ],
    [
     "❌",
     "Ezeztatzea (Popper)",
-    "Teoria bat zientifikoa da frogan jar badaiteke eta, printzipioz, ezezta badaiteke."
+    "Teoria bat zientifikoa da frogan jar badaiteke eta, printzipioz, ezezta badaiteke.",
+    "#6l5a"
    ]
   ]
  },
@@ -409,52 +473,62 @@ const DECKS = {
    [
     "🧠",
     "Arrazionala",
-    "Azalpenak arrazoiaren eta argudioen bidez bilatzen ditu, ez fedearen, ohituraren edo agintearen bidez."
+    "Azalpenak arrazoiaren eta argudioen bidez bilatzen ditu, ez fedearen, ohituraren edo agintearen bidez.",
+    "#plbk"
    ],
    [
     "🔍",
     "Kritika",
-    "Ez du ezer onartzen tradizioz edo ohituraz: dena aztertzen du eta guztiaren arrazoiak eskatzen ditu."
+    "Ez du ezer onartzen tradizioz edo ohituraz: dena aztertzen du eta guztiaren arrazoiak eskatzen ditu.",
+    "#eq7s"
    ],
    [
     "🌳",
     "Erradikala",
-    "Sustraira jotzen du (radix): beste jakintzek ontzat ematen dituzten oinarriak zalantzan jartzen ditu."
+    "Sustraira jotzen du (radix): beste jakintzek ontzat ematen dituzten oinarriak zalantzan jartzen ditu.",
+    "#i4xp"
    ],
    [
     "🌐",
     "Unibertsala",
-    "Errealitatearen osotasunaz galdetzen du, ez zientziek bezala zati zehatz batez."
+    "Errealitatearen osotasunaz galdetzen du, ez zientziek bezala zati zehatz batez.",
+    "#soay"
    ],
    [
     "🧩",
     "Sistematikoa",
-    "Jakintza ordenatu eta koherentea nahi du, ideiak kontraesanik gabe lotzen direna."
+    "Jakintza ordenatu eta koherentea nahi du, ideiak kontraesanik gabe lotzen direna.",
+    "#4s6w"
    ],
    [
     "🧭",
     "Praktikoa",
-    "Ez da teoria hutsa: nola bizi, nola jokatu eta elkarbizitza nola antolatu erakusten du."
+    "Ez da teoria hutsa: nola bizi, nola jokatu eta elkarbizitza nola antolatu erakusten du.",
+    "#im3g"
    ],
    [
     "🕊️",
     "Autonomoa",
-    "Bere kabuz pentsatzen du, dogmen eta agintarien mende jarri gabe (Kant: «ausart zaitez jakitera»)."
+    "Bere kabuz pentsatzen du, dogmen eta agintarien mende jarri gabe (Kant: «ausart zaitez jakitera»).",
+    "#yocn"
    ],
    [
     "♾️",
     "Irekia",
-    "Bere galderen erantzuna oso gutxitan da behin betikoa: elkarrizketa beti dago irekita."
+    "Bere galderen erantzuna oso gutxitan da behin betikoa: elkarrizketa beti dago irekita.",
+    "#y66h"
    ],
    [
     "😮",
     "Jarrera filosofikoa",
-    "Harridura, zalantza eta jakiteko irrika: ezer begi-bistakoa ez dela jotzen duenaren jarrera."
+    "Harridura, zalantza eta jakiteko irrika: ezer begi-bistakoa ez dela jotzen duenaren jarrera.",
+    "#3zje"
    ],
    [
     "🆚",
     "Mitoaren aurrean",
-    "Mitoa eztabaidatu gabe onartzen da; filosofiak argudiatu egiten du, eztabaidatu eta proban jartzen da."
+    "Mitoa eztabaidatu gabe onartzen da; filosofiak argudiatu egiten du, eztabaidatu eta proban jartzen da.",
+    "#atz9"
    ]
   ]
  },
@@ -465,52 +539,62 @@ const DECKS = {
    [
     "⚖️",
     "Gogamen-gorputz arazoa",
-    "Zer harreman dago fisikoaren (gorputza eta garuna) eta mentalaren (pentsamenduak, kontzientzia) artean?"
+    "Zer harreman dago fisikoaren (gorputza eta garuna) eta mentalaren (pentsamenduak, kontzientzia) artean?",
+    "#d31p"
    ],
    [
     "👤",
     "Dualismoa",
-    "Gorputza eta gogamena bi errealitate dira: bata materiala eta bestea immateriala (Platon, Descartes)."
+    "Gorputza eta gogamena bi errealitate dira: bata materiala eta bestea immateriala (Platon, Descartes).",
+    "#0plr"
    ],
    [
     "🧠",
     "Res cogitans / res extensa",
-    "Descartes: gogamena «pentsatzen duen gauza» da eta gorputza «gauza hedakorra»; guruin pinealean elkartuko lirateke."
+    "Descartes: gogamena «pentsatzen duen gauza» da eta gorputza «gauza hedakorra»; guruin pinealean elkartuko lirateke.",
+    "#odfi"
    ],
    [
     "🧬",
     "Monismo materialista",
-    "Materia baino ez dago: gogamena garunaren jarduera da, arima bereizirik gabe."
+    "Materia baino ez dago: gogamena garunaren jarduera da, arima bereizirik gabe.",
+    "#4ybx"
    ],
    [
     "💭",
     "Monismo idealista",
-    "Mentala edo espirituala baino ez da erreala; materia gogamenaren mende egongo litzateke."
+    "Mentala edo espirituala baino ez da erreala; materia gogamenaren mende egongo litzateke.",
+    "#wdqj"
    ],
    [
     "👻",
     "«Makinako mamua»",
-    "Rylek dualismoari egindako kritika: ez dago gorputza gidatzen duen «ni» immaterialik."
+    "Rylek dualismoari egindako kritika: ez dago gorputza gidatzen duen «ni» immaterialik.",
+    "#tmzo"
    ],
    [
     "🤖",
     "Konduktismoa",
-    "Mentala jokabide behagarrira eta jokatzeko joeretara murrizten da."
+    "Mentala jokabide behagarrira eta jokatzeko joeretara murrizten da.",
+    "#bm27"
    ],
    [
     "💻",
     "Funtzionalismoa",
-    "Gogamena programa bat bezalakoa da: betetzen duen funtzioa da garrantzitsua, ez zerez egina dagoen materiala."
+    "Gogamena programa bat bezalakoa da: betetzen duen funtzioa da garrantzitsua, ez zerez egina dagoen materiala.",
+    "#awyu"
    ],
    [
     "🌊",
     "Emergentismoa",
-    "Kontzientzia garunaren konplexutasunetik «sortzen» da, substantzia bereizia izan gabe."
+    "Kontzientzia garunaren konplexutasunetik «sortzen» da, substantzia bereizia izan gabe.",
+    "#jxby"
    ],
    [
     "🪆",
     "Arima (Platon)",
-    "Printzipio immateriala eta hilezkorra; gorputza bere «kartzela» izango litzateke (dualismo antropologikoa)."
+    "Printzipio immateriala eta hilezkorra; gorputza bere «kartzela» izango litzateke (dualismo antropologikoa).",
+    "#85yh"
    ]
   ]
  },
@@ -521,52 +605,62 @@ const DECKS = {
    [
     "🏛️",
     "Platon",
-    "Dualismoa: arima hilezkorra gorputzean harrapatuta dago, bere «kartzelan»."
+    "Dualismoa: arima hilezkorra gorputzean harrapatuta dago, bere «kartzelan».",
+    "#xwep"
    ],
    [
     "🦉",
     "Aristoteles",
-    "Gizakia «animalia arrazionala» eta «animalia politikoa» da (zoon politikon): komunitatean bizi da."
+    "Gizakia «animalia arrazionala» eta «animalia politikoa» da (zoon politikon): komunitatean bizi da.",
+    "#bjng"
    ],
    [
     "✝️",
     "Kristautasuna",
-    "Jainkoaren irudira sortutako pertsona (imago Dei), arima hilezkorrarekin eta duintasunarekin."
+    "Jainkoaren irudira sortutako pertsona (imago Dei), arima hilezkorrarekin eta duintasunarekin.",
+    "#7uis"
    ],
    [
     "🧠",
     "Descartes",
-    "«Pentsatzen dut; beraz, banaiz»: gizakiaren funtsa pentsatzen duen gauza izatea da (arrazoia)."
+    "«Pentsatzen dut; beraz, banaiz»: gizakiaren funtsa pentsatzen duen gauza izatea da (arrazoia).",
+    "#i5s9"
    ],
    [
     "🔨",
     "Marx",
-    "Lanak eta gizarte-harremanek definitzen gaituzte: gizakia «izaki soziala» da."
+    "Lanak eta gizarte-harremanek definitzen gaituzte: gizakia «izaki soziala» da.",
+    "#svc9"
    ],
    [
     "⚡",
     "Nietzsche",
-    "«Artaldeko» gizona kritikatzen du eta norberaren balioak sortzea proposatzen du (gaingizakia)."
+    "«Artaldeko» gizona kritikatzen du eta norberaren balioak sortzea proposatzen du (gaingizakia).",
+    "#382w"
    ],
    [
     "🎭",
     "Sartre (existentzialismoa)",
-    "«Existentzia esentziaren aurretik doa»: ez dago natura finkorik; aukeratzean egiten gara."
+    "«Existentzia esentziaren aurretik doa»: ez dago natura finkorik; aukeratzean egiten gara.",
+    "#iqzm"
    ],
    [
     "🐒",
     "Naturalismo ebolutiboa",
-    "Gizakia animalia bat gehiago da, eboluzioaren emaitza (Darwin)."
+    "Gizakia animalia bat gehiago da, eboluzioaren emaitza (Darwin).",
+    "#zxz9"
    ],
    [
     "🔣",
     "Animalia sinbolikoa (Cassirer)",
-    "Sinboloen munduan bizi gara: hizkuntza, artea, mitoa, erlijioa."
+    "Sinboloen munduan bizi gara: hizkuntza, artea, mitoa, erlijioa.",
+    "#6scl"
    ],
    [
     "♀️",
     "Beauvoir",
-    "«Ez da emakume jaiotzen, egiten da»: gizatiarra ere kulturalki eraikitzen da."
+    "«Ez da emakume jaiotzen, egiten da»: gizatiarra ere kulturalki eraikitzen da.",
+    "#k412"
    ]
   ]
  },
@@ -577,52 +671,62 @@ const DECKS = {
    [
     "🛑",
     "Dogmatismoa",
-    "Arrazoiak egia ziur eta behin betikoak lor ditzakeela sinesten du."
+    "Arrazoiak egia ziur eta behin betikoak lor ditzakeela sinesten du.",
+    "#kuo9"
    ],
    [
     "🤔",
     "Eszeptizismoa",
-    "Ezagutza seguru eta egiazkoa lor dezakegunaren zalantza du."
+    "Ezagutza seguru eta egiazkoa lor dezakegunaren zalantza du.",
+    "#kuqd"
    ],
    [
     "⚖️",
     "Kritizismoa (Kant)",
-    "Ez erabateko ziurtasunik, ez erabateko zalantzarik: ezagutzen dugu, baina arrazoiaren mugen barruan."
+    "Ez erabateko ziurtasunik, ez erabateko zalantzarik: ezagutzen dugu, baina arrazoiaren mugen barruan.",
+    "#lczi"
    ],
    [
     "🔄",
     "Erlatibismoa",
-    "Ez lirateke egia absoluturik egongo: dena subjektuaren, kulturaren edo testuinguruaren mende egongo litzateke."
+    "Ez lirateke egia absoluturik egongo: dena subjektuaren, kulturaren edo testuinguruaren mende egongo litzateke.",
+    "#qb2q"
    ],
    [
     "🌀",
     "Zalantza metodikoa (Descartes)",
-    "Dena zalantzan jarri egia dudaezin bat aurkitzeko: «pentsatzen dut; beraz, banaiz»."
+    "Dena zalantzan jarri egia dudaezin bat aurkitzeko: «pentsatzen dut; beraz, banaiz».",
+    "#hnaa"
    ],
    [
     "✅",
     "Egia korrespondentzia gisa",
-    "Egia da gertaeretara, errealitatera egokitzen dena."
+    "Egia da gertaeretara, errealitatera egokitzen dena.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Egia koherentzia gisa",
-    "Egiazkoa da dagoeneko dakigunarekin kontraesanik gabe egokitzen dena."
+    "Egiazkoa da dagoeneko dakigunarekin kontraesanik gabe egokitzen dena.",
+    "#gios"
    ],
    [
     "🛠️",
     "Egia pragmatikoa",
-    "Egia da praktikan funtzionatzen duena eta emaitza ona ematen duena (James, Dewey)."
+    "Egia da praktikan funtzionatzen duena eta emaitza ona ematen duena (James, Dewey).",
+    "#ejoi"
    ],
    [
     "🤝",
     "Egia adostasun gisa",
-    "Egia da elkarrizketa arrazionalean adostasuna lortuko genukeena (Habermas)."
+    "Egia da elkarrizketa arrazionalean adostasuna lortuko genukeena (Habermas).",
+    "#d3gx"
    ],
    [
     "🎯",
     "Egia eta ziurtasuna",
-    "Egia: errealitatearekiko harremana. Ziurtasuna: konbentzimendu subjektiboa. Ez datoz beti bat."
+    "Egia: errealitatearekiko harremana. Ziurtasuna: konbentzimendu subjektiboa. Ez datoz beti bat.",
+    "#2dw0"
    ]
   ]
  },
@@ -633,52 +737,62 @@ const DECKS = {
    [
     "🧩",
     "Argudioa",
-    "Ondorio bat babesten duten arrazoien multzoa (premisak)."
+    "Ondorio bat babesten duten arrazoien multzoa (premisak).",
+    "#aabf"
    ],
    [
     "🧱",
     "Premisa",
-    "Argudio baten barruan arrazoi gisa ematen den baieztapen bakoitza."
+    "Argudio baten barruan arrazoi gisa ematen den baieztapen bakoitza.",
+    "#3erk"
    ],
    [
     "🎯",
     "Ondorioa",
-    "Argudioak premisetatik abiatuta justifikatu nahi duen ideia."
+    "Argudioak premisetatik abiatuta justifikatu nahi duen ideia.",
+    "#ex3e"
    ],
    [
     "⬇️",
     "Dedukzioa",
-    "Orokorretik partikularrera: premisak egiazkoak badira, ondorioa beharrezkoa da."
+    "Orokorretik partikularrera: premisak egiazkoak badira, ondorioa beharrezkoa da.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Indukzioa",
-    "Kasu partikularretatik arau orokorrera: ondorioa probablea da, ez ziurra."
+    "Kasu partikularretatik arau orokorrera: ondorioa probablea da, ez ziurra.",
+    "#jbbr"
    ],
    [
     "⚠️",
     "Falazia",
-    "Baliozkoa dirudien baina ez den arrazoibidea: justifikatu gabe konbentzitzen du."
+    "Baliozkoa dirudien baina ez den arrazoibidea: justifikatu gabe konbentzitzen du.",
+    "#fmp6"
    ],
    [
     "💬",
     "Elkarrizketa",
-    "Elkarrekin pentsatzea argudioen bidez egiara hurbiltzeko, ez «irabazteko»."
+    "Elkarrekin pentsatzea argudioen bidez egiara hurbiltzeko, ez «irabazteko».",
+    "#y3uq"
    ],
    [
     "🐝",
     "Maiotika (Sokrates)",
-    "Ideiak «erditzea» galderen bidez: besteak bere kabuz aurki dezala."
+    "Ideiak «erditzea» galderen bidez: besteak bere kabuz aurki dezala.",
+    "#3r3c"
    ],
    [
     "🎭",
     "Ironia sokratikoa",
-    "Ezjakintasuna antzeztea eta galdetzea solaskidearen kontraesanak agerian uzteko."
+    "Ezjakintasuna antzeztea eta galdetzea solaskidearen kontraesanak agerian uzteko.",
+    "#km58"
    ],
    [
     "📖",
     "Testu-iruzkina",
-    "Irakurri, egilearen tesia eta argudioak identifikatu eta norberaren arrazoiekin baloratu."
+    "Irakurri, egilearen tesia eta argudioak identifikatu eta norberaren arrazoiekin baloratu.",
+    "#rrnz"
    ]
   ]
  },
@@ -689,52 +803,62 @@ const DECKS = {
    [
     "🗣️",
     "Eguneroko jakintza",
-    "Sen onaren eta eguneroko esperientziaren jakintza: praktikoa baina gutxi kritikoa."
+    "Sen onaren eta eguneroko esperientziaren jakintza: praktikoa baina gutxi kritikoa.",
+    "#2dwo"
    ],
    [
     "🌩️",
     "Mitoa",
-    "Mundua jainkoen nahiaren bidez azaltzen du; eztabaidatu gabe transmititu eta onartzen da."
+    "Mundua jainkoen nahiaren bidez azaltzen du; eztabaidatu gabe transmititu eta onartzen da.",
+    "#gsvi"
    ],
    [
     "🙏",
     "Erlijioa",
-    "Fedean eta errebelazioan oinarritutako jakintza; zentzua eta bizitza-arauak ematen ditu."
+    "Fedean eta errebelazioan oinarritutako jakintza; zentzua eta bizitza-arauak ematen ditu.",
+    "#mas2"
    ],
    [
     "🎨",
     "Artea",
-    "Edertasunaren eta sorkuntzaren bidezko ezagutza; kontzeptuak esaten ez duena adierazten du."
+    "Edertasunaren eta sorkuntzaren bidezko ezagutza; kontzeptuak esaten ez duena adierazten du.",
+    "#5mjh"
    ],
    [
     "🔧",
     "Teknika",
-    "Egiten jakitea: errealitatea eraldatzea arazo praktikoak konpontzeko."
+    "Egiten jakitea: errealitatea eraldatzea arazo praktikoak konpontzeko.",
+    "#733u"
    ],
    [
     "🔬",
     "Zientzia",
-    "Zati zehatzen ezagutza zorrotza, hipotesien eta esperimentazioaren bidez."
+    "Zati zehatzen ezagutza zorrotza, hipotesien eta esperimentazioaren bidez.",
+    "#dr89"
    ],
    [
     "🦉",
     "Filosofia",
-    "Errealitatearen osotasunari buruzko jakintza arrazionala, kritikoa eta erradikala."
+    "Errealitatearen osotasunari buruzko jakintza arrazionala, kritikoa eta erradikala.",
+    "#9ej1"
    ],
    [
     "📏",
     "Teorikoa vs praktikoa",
-    "Jakintza teorikoa: gauzak nola diren. Jakintza praktikoa: nola jokatu."
+    "Jakintza teorikoa: gauzak nola diren. Jakintza praktikoa: nola jokatu.",
+    "#kpkq"
    ],
    [
     "🧠",
     "Episteme eta doxa",
-    "Platon: episteme (oinarridun jakintza) doxaren aurka (oinarririk gabeko iritzia)."
+    "Platon: episteme (oinarridun jakintza) doxaren aurka (oinarririk gabeko iritzia).",
+    "#bwz4"
    ],
    [
     "🤝",
     "Filosofia eta zientzia",
-    "Zientziak zatiak aztertzen ditu metodo esperimentalarekin; filosofiak osotasunaz eta zentzuaz galdetzen du."
+    "Zientziak zatiak aztertzen ditu metodo esperimentalarekin; filosofiak osotasunaz eta zentzuaz galdetzen du.",
+    "#jc8s"
    ]
   ]
  },
@@ -745,52 +869,62 @@ const DECKS = {
    [
     "🧠",
     "Kontzientzia",
-    "Norberaz eta munduaz ohartzea: «ohartzen dela ohartzea»."
+    "Norberaz eta munduaz ohartzea: «ohartzen dela ohartzea».",
+    "#2cun"
    ],
    [
     "🗨️",
     "Hizkuntza",
-    "Pentsatzeko, komunikatzeko eta kultura eraikitzeko aukera ematen duena; gizakiaren ezaugarri bereizgarria."
+    "Pentsatzeko, komunikatzeko eta kultura eraikitzeko aukera ematen duena; gizakiaren ezaugarri bereizgarria.",
+    "#tfja"
    ],
    [
     "👤",
     "Pertsona",
-    "Izaki arrazionala, askea eta duintasuna duena; bere baitan helburua, ez bitartekoa (Kant)."
+    "Izaki arrazionala, askea eta duintasuna duena; bere baitan helburua, ez bitartekoa (Kant).",
+    "#yhg3"
    ],
    [
     "🪞",
     "Nortasun pertsonala",
-    "«Ni» izatea eta aldaketen gorabehera izaten jarraitzea eragiten didana."
+    "«Ni» izatea eta aldaketen gorabehera izaten jarraitzea eragiten didana.",
+    "#8pe7"
    ],
    [
     "⛵",
     "Teseoren ontzia",
-    "Nire «pieza» guztiak aldatzen badira, berbera izaten jarraitzen al dut? Identitatearen arazoa."
+    "Nire «pieza» guztiak aldatzen badira, berbera izaten jarraitzen al dut? Identitatearen arazoa.",
+    "#aab3"
    ],
    [
     "🧵",
     "Identitatea oroimen gisa (Locke)",
-    "Berbera naiz nire iragana nire gisa gogoratzen dudan bitartean."
+    "Berbera naiz nire iragana nire gisa gogoratzen dudan bitartean.",
+    "#1oqa"
    ],
    [
     "📖",
     "Identitate narratiboa",
-    "Geure buruaz kontatzen dugun istorioa gara."
+    "Geure buruaz kontatzen dugun istorioa gara.",
+    "#9u6f"
    ],
    [
     "🌌",
     "Existentziaren zentzua",
-    "Bizitzaren «zertarakoaz» egindako galdera."
+    "Bizitzaren «zertarakoaz» egindako galdera.",
+    "#ndp4"
    ],
    [
     "🕳️",
     "Nihilismoa",
-    "Bizitzak zentzu edo balio objektiborik ez duela dioen jarrera."
+    "Bizitzak zentzu edo balio objektiborik ez duela dioen jarrera.",
+    "#dld1"
    ],
    [
     "🪨",
     "Absurdua (Camus)",
-    "Gure zentzu-irrikaren eta zentzurik eskaintzen ez duen munduaren arteko talka; hala ere, bizi."
+    "Gure zentzu-irrikaren eta zentzurik eskaintzen ez duen munduaren arteko talka; hala ere, bizi.",
+    "#5jsf"
    ]
   ]
  },
@@ -801,52 +935,62 @@ const DECKS = {
    [
     "🔬",
     "Zientzia",
-    "Hipotesiak formulatzen eta esperientziarekin kontrastatzen dituen ezagutza zorrotza."
+    "Hipotesiak formulatzen eta esperientziarekin kontrastatzen dituen ezagutza zorrotza.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hipotesia",
-    "Arazo baten behin-behineko erantzuna, egiaztagarria izan behar duena."
+    "Arazo baten behin-behineko erantzuna, egiaztagarria izan behar duena.",
+    "#ag8l"
    ],
    [
     "🔁",
     "Metodo zientifikoa",
-    "Behatu, hipotesiak formulatu, esperimentatu eta emaitzak kontrastatu."
+    "Behatu, hipotesiak formulatu, esperimentatu eta emaitzak kontrastatu.",
+    "#m72a"
    ],
    [
     "⬆️",
     "Indukzioa",
-    "Behaketetatik abiatuta orokortzea; metodo esperimental klasikoaren oinarria."
+    "Behaketetatik abiatuta orokortzea; metodo esperimental klasikoaren oinarria.",
+    "#jbbr"
    ],
    [
     "📐",
     "Lege zientifikoa",
-    "Fenomenoen arteko erregulartasun konstantea, askotan forma matematikoan adierazia."
+    "Fenomenoen arteko erregulartasun konstantea, askotan forma matematikoan adierazia.",
+    "#6h2q"
    ],
    [
     "🏗️",
     "Teoria",
-    "Errealitatearen eremu bat azaltzen duten legeen eta hipotesien multzoa."
+    "Errealitatearen eremu bat azaltzen duten legeen eta hipotesien multzoa.",
+    "#kux1"
    ],
    [
     "❌",
     "Ezeztatzea (Popper)",
-    "Teoria bat zientifikoa da frogan jar badaiteke eta, printzipioz, ezezta badaiteke."
+    "Teoria bat zientifikoa da frogan jar badaiteke eta, printzipioz, ezezta badaiteke.",
+    "#6l5a"
    ],
    [
     "🔄",
     "Paradigma (Kuhn)",
-    "Komunitate zientifiko batek partekatzen duen markoa; «iraultza zientifikoetan» aldatzen da."
+    "Komunitate zientifiko batek partekatzen duen markoa; «iraultza zientifikoetan» aldatzen da.",
+    "#xsqc"
    ],
    [
     "🔮",
     "Sasizientzia",
-    "Zientzia gisa aurkezten dena baina probarik edo errefusapenik onartzen ez duena (adibidez, astrologia)."
+    "Zientzia gisa aurkezten dena baina probarik edo errefusapenik onartzen ez duena (adibidez, astrologia).",
+    "#zsqr"
    ],
    [
     "⚖️",
     "Zientzia eta etika",
-    "Boterea ez da betebeharra: teknikoki posible den guztia ez da moralki onargarria."
+    "Boterea ez da betebeharra: teknikoki posible den guztia ez da moralki onargarria.",
+    "#eykm"
    ]
   ]
  },
@@ -857,52 +1001,62 @@ const DECKS = {
    [
     "🗣️",
     "Egia-ostea",
-    "Emozioek eta sinesmenek gertaerek baino gehiago pisatzen duten egoera, iritzia eratzean."
+    "Emozioek eta sinesmenek gertaerek baino gehiago pisatzen duten egoera, iritzia eratzean.",
+    "#x1mj"
    ],
    [
     "📰",
     "Buloa (fake news)",
-    "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko."
+    "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko.",
+    "#l9fe"
    ],
    [
     "🧲",
     "Berrespen-alborapena",
-    "Jada pentsatzen duguna berresten duena bakarrik bilatu eta sinesteko joera."
+    "Jada pentsatzen duguna berresten duena bakarrik bilatu eta sinesteko joera.",
+    "#fu5j"
    ],
    [
     "🫧",
     "Oihartzun-ganbera",
-    "Gurearen berdina den iritzia bakarrik entzuten dugun eta indartzen den ingurunea."
+    "Gurearen berdina den iritzia bakarrik entzuten dugun eta indartzen den ingurunea.",
+    "#0vzo"
    ],
    [
     "🎣",
     "Clickbait-a",
-    "Klik-a bilatzen duen izenburu gehiegizkoa, ez informatzea."
+    "Klik-a bilatzen duen izenburu gehiegizkoa, ez informatzea.",
+    "#otun"
    ],
    [
     "🤖",
     "Botak eta desinformazioa",
-    "Buloak anplifikatzen dituzten kontu automatikoak, babes masiboa simulatzeko."
+    "Buloak anplifikatzen dituzten kontu automatikoak, babes masiboa simulatzeko.",
+    "#1vsl"
    ],
    [
     "✅",
     "Egiaztapena (fact-checking)",
-    "Baieztapen bat iturri fidagarriekin kontrastatu, sinetsi edo partekatu aurretik."
+    "Baieztapen bat iturri fidagarriekin kontrastatu, sinetsi edo partekatu aurretik.",
+    "#n7hp"
    ],
    [
     "🔎",
     "Iturri fidagarria",
-    "Identifika daitekeena, aditua eta kontrastagarria; ez fidatu anonimoaz."
+    "Identifika daitekeena, aditua eta kontrastagarria; ez fidatu anonimoaz.",
+    "#gerp"
    ],
    [
     "🧠",
     "Pentsamendu kritikoa",
-    "Informazioa arrazoiekin aztertu, onartu edo zabaldu aurretik."
+    "Informazioa arrazoiekin aztertu, onartu edo zabaldu aurretik.",
+    "#6wth"
    ],
    [
     "🛑",
     "Partekatu aurretik",
-    "Galde iezaiozu zeure buruari: nork dio, zer froga du eta zer asmorekin?"
+    "Galde iezaiozu zeure buruari: nork dio, zer froga du eta zer asmorekin?",
+    "#1idi"
    ]
   ]
  },
@@ -913,52 +1067,62 @@ const DECKS = {
    [
     "⚖️",
     "Etika eta morala",
-    "Morala komunitate baten benetako arauak dira; etika, berriz, moral horri buruzko hausnarketa filosofikoa da."
+    "Morala komunitate baten benetako arauak dira; etika, berriz, moral horri buruzko hausnarketa filosofikoa da.",
+    "#6ix7"
    ],
    [
     "🎯",
     "Etika materialak",
-    "Zein den bilatu beharreko ongia edo helburua esaten dute (adibidez, zoriontasuna)."
+    "Zein den bilatu beharreko ongia edo helburua esaten dute (adibidez, zoriontasuna).",
+    "#7mct"
    ],
    [
     "📐",
     "Etika formalak",
-    "Ez dute edukia finkatzen, baizik eta betebeharrak izan behar duen forma (Kant)."
+    "Ez dute edukia finkatzen, baizik eta betebeharrak izan behar duen forma (Kant).",
+    "#i8rn"
    ],
    [
     "🌿",
     "Eudaimonismoa",
-    "Aristoteles: helburua zoriontasuna (eudaimonia) da, bertutearen bidez lortua."
+    "Aristoteles: helburua zoriontasuna (eudaimonia) da, bertutearen bidez lortua.",
+    "#m3bv"
    ],
    [
     "😊",
     "Hedonismoa",
-    "Epikuro: ongia plazera da, min eta asalduraren gabezia gisa ulertua."
+    "Epikuro: ongia plazera da, min eta asalduraren gabezia gisa ulertua.",
+    "#y17z"
    ],
    [
     "📊",
     "Utilitarismoa",
-    "Mill: ona da ahalik eta jende gehienari zoriontasun handiena ekartzen diona."
+    "Mill: ona da ahalik eta jende gehienari zoriontasun handiena ekartzen diona.",
+    "#1xtb"
    ],
    [
     "🧭",
     "Deontologia",
-    "Kant: betebeharragatik jokatzea inperatibo kategorikoaren arabera, ez ondorioengatik."
+    "Kant: betebeharragatik jokatzea inperatibo kategorikoaren arabera, ez ondorioengatik.",
+    "#bcyu"
    ],
    [
     "💬",
     "Emotibismoa",
-    "Hume: judizio moralek sentimenduak adierazten dituzte, ez arrazoia soilik."
+    "Hume: judizio moralek sentimenduak adierazten dituzte, ez arrazoia soilik.",
+    "#54pf"
    ],
    [
     "🕊️",
     "Autonomia eta heteronomia",
-    "Autonomia: norberak bere buruari lege morala ematea. Heteronomia: kanpotik jasotzea."
+    "Autonomia: norberak bere buruari lege morala ematea. Heteronomia: kanpotik jasotzea.",
+    "#rhn8"
    ],
    [
     "⭐",
     "Bertutea",
-    "Ohitura ona, bi muturren arteko erdibidea, arrazoiak gidatua (Aristoteles)."
+    "Ohitura ona, bi muturren arteko erdibidea, arrazoiak gidatua (Aristoteles).",
+    "#y5dj"
    ]
   ]
  },
@@ -969,57 +1133,68 @@ const DECKS = {
    [
     "🪜",
     "Kohlberg: hiru maila",
-    "Judizio morala hiru mailatan heltzen da (prekonbentzionala, konbentzionala eta postkonbentzionala); garrantzitsua ez da «bai» ala «ez», ematen den arrazoia baizik."
+    "Judizio morala hiru mailatan heltzen da (prekonbentzionala, konbentzionala eta postkonbentzionala); garrantzitsua ez da «bai» ala «ez», ematen den arrazoia baizik.",
+    "#qskt"
    ],
    [
     "💊",
     "Heinzen dilema",
-    "Lapurtu behar al du emaztea salbatzen duen sendagaia? Kohlbergek ez du erantzuna puntuatzen, hura justifikatzeko arrazoi mota baizik."
+    "Lapurtu behar al du emaztea salbatzen duen sendagaia? Kohlbergek ez du erantzuna puntuatzen, hura justifikatzeko arrazoi mota baizik.",
+    "#2qis"
    ],
    [
     "🗣️",
     "Gilligan: beste ahots bat",
-    "Kohlbergen aurrean, Gilliganek berdin heldua den ahots moral bat deskribatzen du, harremanetatik, erantzukizunetik eta zaintzatik arrazoitzen duena, ez justiziatik soilik."
+    "Kohlbergen aurrean, Gilliganek berdin heldua den ahots moral bat deskribatzen du, harremanetatik, erantzukizunetik eta zaintzatik arrazoitzen duena, ez justiziatik soilik.",
+    "#nb1t"
    ],
    [
     "🤲",
     "Zaintzaren etika",
-    "Nel Noddings eta Joan Tronto: pertsona zaurgarri eta elkarren mendekoetatik abiatzen gara; morala gugandik mendean dagoenaren beharrak artatzen hasten da."
+    "Nel Noddings eta Joan Tronto: pertsona zaurgarri eta elkarren mendekoetatik abiatzen gara; morala gugandik mendean dagoenaren beharrak artatzen hasten da.",
+    "#dmj3"
    ],
    [
     "🩺",
     "Bioetika",
-    "Beauchamp eta Childress: lau printzipio kasu medikoetarako —autonomia, onginahia, ez-gaitzegitea eta justizia."
+    "Beauchamp eta Childress: lau printzipio kasu medikoetarako —autonomia, onginahia, ez-gaitzegitea eta justizia.",
+    "#r6vr"
    ],
    [
     "🐄",
     "Animalien etika",
-    "Benthamentzat galdera ez da animaliek arrazoitzen duten, sufritu dezaketen baizik; «espezismoa» (Richard Ryderren terminoa, 1970, Singerrek zabaldua) espeziearengatik diskriminatzea da."
+    "Benthamentzat galdera ez da animaliek arrazoitzen duten, sufritu dezaketen baizik; «espezismoa» (Richard Ryderren terminoa, 1970, Singerrek zabaldua) espeziearengatik diskriminatzea da.",
+    "#3wap"
    ],
    [
     "🤖",
     "AAren etika",
-    "Algoritmoek beren datuetako alborapenak hereda ditzakete; tranbiaren dilema berragertzen da auto autonomoetan, eta nork erantzuten duen galdera."
+    "Algoritmoek beren datuetako alborapenak hereda ditzakete; tranbiaren dilema berragertzen da auto autonomoetan, eta nork erantzuten duen galdera.",
+    "#fn05"
    ],
    [
     "⚖️",
     "Gutxienekoak eta gehienekoak (Cortina)",
-    "Gutxienekoak: justiziaz guztiei exijigarri zaiena. Gehienekoak: proposatzen diren baina inposatzen ez diren bizitza zoriontsuaren proiektuak."
+    "Gutxienekoak: justiziaz guztiei exijigarri zaiena. Gehienekoak: proposatzen diren baina inposatzen ez diren bizitza zoriontsuaren proiektuak.",
+    "#5bbz"
    ],
    [
     "🏛️",
     "Etika zibikoa",
-    "Gizarte plural baten moral komuna: balio partekatuak (askatasuna, berdintasuna, elkartasuna, errespetua, elkarrizketa) eta giza eskubideak, gauza bera sinestera behartu gabe."
+    "Gizarte plural baten moral komuna: balio partekatuak (askatasuna, berdintasuna, elkartasuna, errespetua, elkarrizketa) eta giza eskubideak, gauza bera sinestera behartu gabe.",
+    "#1lks"
    ],
    [
     "💬",
     "Etika dialogikoa",
-    "Apel eta Habermasekin: arau bat bidezkoa da ukitutako guztiek berdintasunezko elkarrizketa baten ondoren onar balezakete, engainurik eta hertsapenik gabe."
+    "Apel eta Habermasekin: arau bat bidezkoa da ukitutako guztiek berdintasunezko elkarrizketa baten ondoren onar balezakete, engainurik eta hertsapenik gabe.",
+    "#gl14"
    ],
    [
     "🙅",
     "Aporofobia",
-    "Cortinak laurogeita hamarreko hamarkadan asmatu zuen terminoa (ABC Cultural, 1995) eta 2017ko liburuan zabaldu zuena: behartsuarekiko eta babesgabearekiko gaitzespena edo beldurra; sarritan xenofobia dirudiena, funtsean, «ekartzen ez duenaren» gaitzespena da."
+    "Cortinak laurogeita hamarreko hamarkadan asmatu zuen terminoa (ABC Cultural, 1995) eta 2017ko liburuan zabaldu zuena: behartsuarekiko eta babesgabearekiko gaitzespena edo beldurra; sarritan xenofobia dirudiena, funtsean, «ekartzen ez duenaren» gaitzespena da.",
+    "#bg97"
    ]
   ]
  },
@@ -1030,47 +1205,56 @@ const DECKS = {
    [
     "🌸",
     "Edertasuna",
-    "Plazer estetikoa sortzen duena; proportzioan eta harmonian edo subjektuaren begiradan bilatua."
+    "Plazer estetikoa sortzen duena; proportzioan eta harmonian edo subjektuaren begiradan bilatua.",
+    "#zck2"
    ],
    [
     "👁️",
     "Objektibismo estetikoa",
-    "Edertasuna objektuan dago: proportzioa, ordena eta harmonia (klasikoak)."
+    "Edertasuna objektuan dago: proportzioa, ordena eta harmonia (klasikoak).",
+    "#i9o6"
    ],
    [
     "💭",
     "Subjektibismo estetikoa",
-    "Edertasuna subjektuan dago: «gustuei buruz ez dago ezer idatzita»."
+    "Edertasuna subjektuan dago: «gustuei buruz ez dago ezer idatzita».",
+    "#wbfb"
    ],
    [
     "⚖️",
     "Gustu-judizioa (Kant)",
-    "Plazer interesgabea eta kontzepturik gabea, baina baliozkotasun unibertsalaren asmoarekin."
+    "Plazer interesgabea eta kontzepturik gabea, baina baliozkotasun unibertsalaren asmoarekin.",
+    "#uzxc"
    ],
    [
     "🪞",
     "Mimesia",
-    "Artea errealitatearen imitazio gisa (Platon, Aristoteles)."
+    "Artea errealitatearen imitazio gisa (Platon, Aristoteles).",
+    "#a94i"
    ],
    [
     "❤️",
     "Adierazpena",
-    "Arteak emozioak eta aldarteak komunikatu eta adierazten ditu."
+    "Arteak emozioak eta aldarteak komunikatu eta adierazten ditu.",
+    "#yljg"
    ],
    [
     "🔷",
     "Formalismoa",
-    "Garrantzitsua forma da: «artea artearengatik»."
+    "Garrantzitsua forma da: «artea artearengatik».",
+    "#vyci"
    ],
    [
     "🏛️",
     "Teoria instituzionala",
-    "Artea da «artearen munduak» (museoek, kritikariek) halakotzat aitortzen duena."
+    "Artea da «artearen munduak» (museoek, kritikariek) halakotzat aitortzen duena.",
+    "#wt0l"
    ],
    [
     "🖼️",
     "Artearen funtzioak",
-    "Estetikoa, kognitiboa, soziala eta kritikoa."
+    "Estetikoa, kognitiboa, soziala eta kritikoa.",
+    "#gjli"
    ]
   ]
  },
@@ -1081,52 +1265,62 @@ const DECKS = {
    [
     "🧩",
     "Argudioa",
-    "Enuntziatu multzo bat, non batzuk (premisak) beste bat (ondorioa) onartzeko arrazoi gisa eskaintzen diren."
+    "Enuntziatu multzo bat, non batzuk (premisak) beste bat (ondorioa) onartzeko arrazoi gisa eskaintzen diren.",
+    "#aabf"
    ],
    [
     "⬇️",
     "Dedukzioa",
-    "Arrazoiketa bat, non, premisak egiazkoak badira, ondorioak ere egiazkoa izan behar duen: orokorretik partikularrera doa."
+    "Arrazoiketa bat, non, premisak egiazkoak badira, ondorioak ere egiazkoa izan behar duen: orokorretik partikularrera doa.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Indukzioa",
-    "Behatutako kasuetatik abiatuta orokortzen duen arrazoiketa: ondorioa probablea da, inoiz ez segurua."
+    "Behatutako kasuetatik abiatuta orokortzen duen arrazoiketa: ondorioa probablea da, inoiz ez segurua.",
+    "#jbbr"
    ],
    [
     "🔎",
     "Abdukzioa",
-    "Azalpen onenerako arrazoiketa: gertaera batzuetatik haiek hobekien azaltzen dituen hipotesia ondorioztatzen da."
+    "Azalpen onenerako arrazoiketa: gertaera batzuetatik haiek hobekien azaltzen dituen hipotesia ondorioztatzen da.",
+    "#xh03"
    ],
    [
     "🧱",
     "Argudio sendoa",
-    "Argudio baliozkoa eta, gainera, premisa egiazkoak dituena: ondorioa egiazkoa dela ziurtatzeko modu bakarra."
+    "Argudio baliozkoa eta, gainera, premisa egiazkoak dituena: ondorioa egiazkoa dela ziurtatzeko modu bakarra.",
+    "#c0t5"
    ],
    [
     "⚠️",
     "Falazia",
-    "Zuzena dirudien arrazoiketa okerra, eta horregatik konbentzi dezakeena."
+    "Zuzena dirudien arrazoiketa okerra, eta horregatik konbentzi dezakeena.",
+    "#fmp6"
    ],
    [
     "🗣️",
     "Ad hominem",
-    "Argudiatzen duen pertsonari erasotzen dion falazia, haren argudioari erasan beharrean."
+    "Argudiatzen duen pertsonari erasotzen dion falazia, haren argudioari erasan beharrean.",
+    "#6h1l"
    ],
    [
     "🥊",
     "Lastozko gizona",
-    "Bestearen jarrera desitxuratzen duen falazia, errazago gezurtatzeko."
+    "Bestearen jarrera desitxuratzen duen falazia, errazago gezurtatzeko.",
+    "#36eh"
    ],
    [
     "🎢",
     "Aldapa irristakorra",
-    "Froga gabe, lehen urrats batek ondorio hondamendizkoen kate bat ekarriko duela ematen duen falazia."
+    "Froga gabe, lehen urrats batek ondorio hondamendizkoen kate bat ekarriko duela ematen duen falazia.",
+    "#zwnl"
    ],
    [
     "🔁",
     "Printzipio-eskea",
-    "Ondorioa premisetan jadanik suposatuta dagoen falazia: frogatu beharrekoa frogatutzat ematen da."
+    "Ondorioa premisetan jadanik suposatuta dagoen falazia: frogatu beharrekoa frogatutzat ematen da.",
+    "#vdok"
    ]
   ]
  },
@@ -1137,52 +1331,62 @@ const DECKS = {
    [
     "🧠",
     "Intelektualismo morala",
-    "Sokrates: ongia zer den dakienak egiten du; gaizkia ezjakintasunetik sortzen da."
+    "Sokrates: ongia zer den dakienak egiten du; gaizkia ezjakintasunetik sortzen da.",
+    "#2aei"
    ],
    [
     "🌍",
     "Erlatibismo morala",
-    "Sofistak: ona eta zuzena pertsona edo gizarte bakoitzaren araberakoak dira; ez dago guztientzat baliozko araurik."
+    "Sofistak: ona eta zuzena pertsona edo gizarte bakoitzaren araberakoak dira; ez dago guztientzat baliozko araurik.",
+    "#319h"
    ],
    [
     "🤝",
     "Unibertsalismo morala",
-    "Badaude gizaki orotarako baliozkoak diren printzipio moralak, edozein dela ere haren kultura."
+    "Badaude gizaki orotarako baliozkoak diren printzipio moralak, edozein dela ere haren kultura.",
+    "#jnol"
    ],
    [
     "❓",
     "Inperatibo hipotetikoa",
-    "Kant: helburu bati baldintzatutako agindua («gainditu nahi baduzu, ikasi»); ez dio helburu hori nahi ez duenari behartzen."
+    "Kant: helburu bati baldintzatutako agindua («gainditu nahi baduzu, ikasi»); ez dio helburu hori nahi ez duenari behartzen.",
+    "#29bj"
    ],
    [
     "📏",
     "Inperatibo kategorikoa",
-    "Kant: baldintzarik gabeko agindua. «Jardun soilik lege unibertsal bihurtzea nahi dezakezun maximaren arabera»."
+    "Kant: baldintzarik gabeko agindua. «Jardun soilik lege unibertsal bihurtzea nahi dezakezun maximaren arabera».",
+    "#fzwd"
    ],
    [
     "🫶",
     "Zaintzaren etika",
-    "Gilligan: morala harremanetatik, erantzukizunetik eta zaurgarria denari arreta jartzetik ere sortzen da, ez soilik arau abstraktuetatik."
+    "Gilligan: morala harremanetatik, erantzukizunetik eta zaurgarria denari arreta jartzetik ere sortzen da, ez soilik arau abstraktuetatik.",
+    "#dmj3"
    ],
    [
     "💬",
     "Diskurtsoaren etika",
-    "Habermas eta Cortina: arau bat zuzena da eragindako guztiek, elkarrizketa libre baten ondoren, onar baliezaiokete."
+    "Habermas eta Cortina: arau bat zuzena da eragindako guztiek, elkarrizketa libre baten ondoren, onar baliezaiokete.",
+    "#l8am"
    ],
    [
     "🏛️",
     "Estoizismoa",
-    "Epikteto eta Seneka: gure esku dagoena ez dagoenetik bereiztea, eta arrazoiaren arabera bizitzea."
+    "Epikteto eta Seneka: gure esku dagoena ez dagoenetik bereiztea, eta arrazoiaren arabera bizitzea.",
+    "#dlps"
    ],
    [
     "🧭",
     "Zuhurtzia",
-    "Aristoteles: φρόνησις (phrónesis), bertutea egoera zehatz bakoitzari aplikatzeko aukera ematen duen jakinduria praktikoa."
+    "Aristoteles: φρόνησις (phrónesis), bertutea egoera zehatz bakoitzari aplikatzeko aukera ematen duen jakinduria praktikoa.",
+    "#1d5s"
    ],
    [
     "⚖️",
     "Dilema morala",
-    "Bi betebehar edo balio talka egiten duten egoera, biak aldi berean bete ezin direnean."
+    "Bi betebehar edo balio talka egiten duten egoera, biak aldi berean bete ezin direnean.",
+    "#1va8"
    ]
   ]
  },
@@ -1193,52 +1397,62 @@ const DECKS = {
    [
     "💪",
     "Boterea",
-    "Besteen jokabidean eragiteko gaitasuna, haien borondatearen aurka bada ere."
+    "Besteen jokabidean eragiteko gaitasuna, haien borondatearen aurka bada ere.",
+    "#6w57"
    ],
    [
     "🎖️",
     "Autoritatea",
-    "Zilegitzat onartzen den boterea: aitortzen delako betetzen da, ez indarragatik bakarrik."
+    "Zilegitzat onartzen den boterea: aitortzen delako betetzen da, ez indarragatik bakarrik.",
+    "#3ngs"
    ],
    [
     "✅",
     "Legitimitatea",
-    "Weber: boterea tradizioagatik, buruzagi baten karismagatik edo lege arrazionalengatik onartzen da."
+    "Weber: boterea tradizioagatik, buruzagi baten karismagatik edo lege arrazionalengatik onartzen da.",
+    "#jwvw"
    ],
    [
     "👑",
     "Subiranotasuna",
-    "Estatu baten botere gorena, gainetik beste bat ez duena; demokrazian herriarena da."
+    "Estatu baten botere gorena, gainetik beste bat ez duena; demokrazian herriarena da.",
+    "#5qvl"
    ],
    [
     "🪪",
     "Herritartasuna",
-    "Komunitate politiko bateko kide denaren egoera, eskubide eta betebeharrekin eta bertan parte hartzeko aukerarekin."
+    "Komunitate politiko bateko kide denaren egoera, eskubide eta betebeharrekin eta bertan parte hartzeko aukerarekin.",
+    "#db0o"
    ],
    [
     "🏗️",
     "Botere-banaketa",
-    "Montesquieu: botere legegilea, betearazlea eta judiziala bereiztea, boterea boterearekin geldiarazteko."
+    "Montesquieu: botere legegilea, betearazlea eta judiziala bereiztea, boterea boterearekin geldiarazteko.",
+    "#jfq9"
    ],
    [
     "🗽",
     "Liberalismo politikoa",
-    "Banakoaren askatasuna lehenesten duen eta, hura babesteko, Estatuaren boterea mugatzen duen korrontea."
+    "Banakoaren askatasuna lehenesten duen eta, hura babesteko, Estatuaren boterea mugatzen duen korrontea.",
+    "#yo8x"
    ],
    [
     "🔨",
     "Sozialismoa",
-    "Berdintasuna lehenesten duen eta, desberdintasunak murrizteko, gizarteak ekonomia kontrola dezan defendatzen duen korrontea."
+    "Berdintasuna lehenesten duen eta, desberdintasunak murrizteko, gizarteak ekonomia kontrola dezan defendatzen duen korrontea.",
+    "#u5ka"
    ],
    [
     "🏴",
     "Anarkismoa",
-    "Estatua zilegitasunik gabekotzat jotzen duen eta botere hertsatzailerik gabe antolatutako gizarte bat proposatzen duen korrontea."
+    "Estatua zilegitasunik gabekotzat jotzen duen eta botere hertsatzailerik gabe antolatutako gizarte bat proposatzen duen korrontea.",
+    "#cj7f"
    ],
    [
     "✋",
     "Desobedientzia zibila",
-    "Thoreau: lege bidegabe bat publikoki eta modu baketsuan ez betetzea, zigorra onartuz, hura aldatzeko."
+    "Thoreau: lege bidegabe bat publikoki eta modu baketsuan ez betetzea, zigorra onartuz, hura aldatzeko.",
+    "#qu67"
    ]
   ]
  },
@@ -1249,52 +1463,62 @@ const DECKS = {
    [
     "🎭",
     "Katarsia",
-    "Aristoteles: tragediak ikuslearengan sortzen duen emozioen (errukiaren eta beldurraren) arazketa."
+    "Aristoteles: tragediak ikuslearengan sortzen duen emozioen (errukiaren eta beldurraren) arazketa.",
+    "#x52h"
    ],
    [
     "🏔️",
     "Sublimea",
-    "Burke eta Kant: neurrigabearen edo izugarriaren aurreko emozioa (ekaitz bat, itsasoa), gainditzen gaituena eta, aldi berean, erakartzen gaituena."
+    "Burke eta Kant: neurrigabearen edo izugarriaren aurreko emozioa (ekaitz bat, itsasoa), gainditzen gaituena eta, aldi berean, erakartzen gaituena.",
+    "#3ftj"
    ],
    [
     "✨",
     "Jenioa",
-    "Kant: arteari araua ematen dion talentua; eredu diren obra originalak sortzen ditu, eta ezin dira errezeta batekin ikasi."
+    "Kant: arteari araua ematen dion talentua; eredu diren obra originalak sortzen ditu, eta ezin dira errezeta batekin ikasi.",
+    "#sush"
    ],
    [
     "🎨",
     "Gustua",
-    "Ederra epaitzeko gaitasuna; Humek praktikarekin eta konparazioarekin hezten den «gustuaren estandar» bat bilatzen zuen."
+    "Ederra epaitzeko gaitasuna; Humek praktikarekin eta konparazioarekin hezten den «gustuaren estandar» bat bilatzen zuen.",
+    "#jplf"
    ],
    [
     "🖨️",
     "Erreproduzigarritasun teknikoa",
-    "Benjamin: argazkigintzak eta zinemak obra mugarik gabe kopiatzea ahalbidetzen dute, eta obrak pieza bakarraren «aura» galtzen du."
+    "Benjamin: argazkigintzak eta zinemak obra mugarik gabe kopiatzea ahalbidetzen dute, eta obrak pieza bakarraren «aura» galtzen du.",
+    "#g2pw"
    ],
    [
     "🏭",
     "Industria kulturala",
-    "Adorno eta Horkheimer: seriean ekoitzitako kultura salgai gisa, entretenitzen duena baina pentsatzera gonbidatzen ez duena."
+    "Adorno eta Horkheimer: seriean ekoitzitako kultura salgai gisa, entretenitzen duena baina pentsatzera gonbidatzen ez duena.",
+    "#o330"
    ],
    [
     "🚀",
     "Abangoardiak",
-    "XX. mendearen hasierako mugimenduak (kubismoa, dadaismoa, surrealismoa), tradizio artistikoarekin hausten dutenak."
+    "XX. mendearen hasierako mugimenduak (kubismoa, dadaismoa, surrealismoa), tradizio artistikoarekin hausten dutenak.",
+    "#ilj6"
    ],
    [
     "🚽",
     "Ready-made",
-    "Duchamp: artistak aukeratu eta obra gisa erakusten duen objektu arrunta, Iturria (1917) bezala."
+    "Duchamp: artistak aukeratu eta obra gisa erakusten duen objektu arrunta, Iturria (1917) bezala.",
+    "#ehly"
    ],
    [
     "💡",
     "Arte kontzeptuala",
-    "Ideia garrantzitsuena den artea, objektua edo trebetasun teknikoa baino gehiago."
+    "Ideia garrantzitsuena den artea, objektua edo trebetasun teknikoa baino gehiago.",
+    "#dbzl"
    ],
    [
     "🍬",
     "Kitscha",
-    "Artistikoa modu gainkargatu edo sentimentalean imitatzen duena, ezer eskatu gabe atsegin emateko."
+    "Artistikoa modu gainkargatu edo sentimentalean imitatzen duena, ezer eskatu gabe atsegin emateko.",
+    "#lenj"
    ]
   ]
  },
@@ -1305,52 +1529,62 @@ const DECKS = {
    [
     "¬",
     "Ezeztapena (NOT)",
-    "Egia-balioa alderantzikatzen du: ¬V = F, ¬F = V. NOT ate logikoa."
+    "Egia-balioa alderantzikatzen du: ¬V = F, ¬F = V. NOT ate logikoa.",
+    "#oo55"
    ],
    [
     "∧",
     "Konjuntzioa (AND)",
-    "«eta»: egiazkoa bi zatiak egiazkoak badira soilik. AND atea."
+    "«eta»: egiazkoa bi zatiak egiazkoak badira soilik. AND atea.",
+    "#mmax"
    ],
    [
     "∨",
     "Disjuntzioa (OR)",
-    "«edo» inklusiboa: egiazkoa gutxienez zati bat egiazkoa bada. OR atea."
+    "«edo» inklusiboa: egiazkoa gutxienez zati bat egiazkoa bada. OR atea.",
+    "#6ijc"
    ],
    [
     "→",
     "Baldintzazkoa",
-    "«baldin… orduan»: faltsua aurrekaria V eta atzekaria F direnean soilik."
+    "«baldin… orduan»: faltsua aurrekaria V eta atzekaria F direnean soilik.",
+    "#5w5s"
    ],
    [
     "↔",
     "Bibaldintzazkoa",
-    "«baldin eta soilik baldin»: egiazkoa bi zatiek balio bera dutenean."
+    "«baldin eta soilik baldin»: egiazkoa bi zatiek balio bera dutenean.",
+    "#uw0v"
    ],
    [
     "📊",
     "Egia-taula",
-    "Formula baten balioa jasotzen du bere zatien konbinazio bakoitzerako."
+    "Formula baten balioa jasotzen du bere zatien konbinazio bakoitzerako.",
+    "#p980"
    ],
    [
     "✅",
     "Argudio baliozkoa",
-    "Ez dago premisa egiazkoak eta ondorio faltsua dituen lerrorik."
+    "Ez dago premisa egiazkoak eta ondorio faltsua dituen lerrorik.",
+    "#yd1i"
    ],
    [
     "🧮",
     "Tautologia",
-    "Bere egia-taulako lerro guztietan egiazkoa den formula."
+    "Bere egia-taulako lerro guztietan egiazkoa den formula.",
+    "#alqk"
    ],
    [
     "🔢",
     "Booleren aljebra",
-    "Boole (1854): logika aljebra gisa, 1 (egiazkoa) eta 0 (faltsua) erabiliz."
+    "Boole (1854): logika aljebra gisa, 1 (egiazkoa) eta 0 (faltsua) erabiliz.",
+    "#r2bh"
    ],
    [
     "🔌",
     "Ate logikoak",
-    "Shannon (1938): AND, OR eta NOT egiten dituzten zirkuituak. Ordenagailuaren oinarria."
+    "Shannon (1938): AND, OR eta NOT egiten dituzten zirkuituak. Ordenagailuaren oinarria.",
+    "#6fhd"
    ]
   ]
  },
@@ -1361,52 +1595,62 @@ const DECKS = {
    [
     "🏛️",
     "Animalia politikoa",
-    "Aristoteles: gizakia zoon politikon da; polisean (komunitatean) bizi gara eta pertsona bihurtzen gara."
+    "Aristoteles: gizakia zoon politikon da; polisean (komunitatean) bizi gara eta pertsona bihurtzen gara.",
+    "#no4n"
    ],
    [
     "📜",
     "Gizarte-kontratua",
-    "Modernoentzat Estatua ez da naturala, «naturazko egoeratik» ateratzeko ituna baizik."
+    "Modernoentzat Estatua ez da naturala, «naturazko egoeratik» ateratzeko ituna baizik.",
+    "#tk23"
    ],
    [
     "🐉",
     "Hobbes eta Leviatana",
-    "«Guztien guztien aurkako gerraren» aurrean, boterea bakea dakarren subirano absolutu bati ematen diogu."
+    "«Guztien guztien aurkako gerraren» aurrean, boterea bakea dakarren subirano absolutu bati ematen diogu.",
+    "#loic"
    ],
    [
     "⚖️",
     "Locke eta Estatu liberala",
-    "Itun mugatua: eskubide naturalak (bizitza, askatasuna, jabetza), botere-banaketa eta matxinatzeko eskubidea."
+    "Itun mugatua: eskubide naturalak (bizitza, askatasuna, jabetza), botere-banaketa eta matxinatzeko eskubidea.",
+    "#y63i"
    ],
    [
     "🙋",
     "Rousseau eta borondate orokorra",
-    "Herriak bere burua gobernatzen du borondate orokorraren bidez: herri-subiranotasuna, demokraziaren sustraia."
+    "Herriak bere burua gobernatzen du borondate orokorraren bidez: herri-subiranotasuna, demokraziaren sustraia.",
+    "#wky5"
    ],
    [
     "🎯",
     "Justizia (Rawls)",
-    "«Ezjakintasunaren estalkia»: arauak aukeratzea zer leku izango duzun jakin gabe; horrela bakarrik dira guztientzat justuak."
+    "«Ezjakintasunaren estalkia»: arauak aukeratzea zer leku izango duzun jakin gabe; horrela bakarrik dira guztientzat justuak.",
+    "#bfa4"
    ],
    [
     "👑",
     "Gobernu-formak",
-    "Nork agintzen duen: batek (monarkia), gutxik (aristokrazia) edo askok (demokrazia), bakoitza bere endekapenarekin."
+    "Nork agintzen duen: batek (monarkia), gutxik (aristokrazia) edo askok (demokrazia), bakoitza bere endekapenarekin.",
+    "#pzm5"
    ],
    [
     "🗳️",
     "Demokrazia",
-    "Herri-subiranotasuna, askatasunak, legearen aurreko berdintasuna eta botere-banaketa; haren etsaiak: buloak eta desberdintasuna."
+    "Herri-subiranotasuna, askatasunak, legearen aurreko berdintasuna eta botere-banaketa; haren etsaiak: buloak eta desberdintasuna.",
+    "#92wm"
    ],
    [
     "🕊️",
     "Giza eskubideak",
-    "Pertsona orok dituen gutxieneko eskakizunak (1948ko Adierazpena): inongo boterek gainditu ezin duen muga."
+    "Pertsona orok dituen gutxieneko eskakizunak (1948ko Adierazpena): inongo boterek gainditu ezin duen muga.",
+    "#ynn9"
    ],
    [
     "🛡️",
     "Zuzenbide-estatua",
-    "Gobernua ere legearen mende dago; horren aurrean, totalitarismoak (Arendt) askatasuna deuseztatzen du."
+    "Gobernua ere legearen mende dago; horren aurrean, totalitarismoak (Arendt) askatasuna deuseztatzen du.",
+    "#a4w0"
    ]
   ]
  },
@@ -1417,52 +1661,62 @@ const DECKS = {
    [
     "🌅",
     "Mitotik logosera",
-    "Mundua jainkoen bidez (mitoa) azaltzetik haren kausak arrazoiaren bidez (logosa) bilatzera igarotzea: filosofia jaiotzen da."
+    "Mundua jainkoen bidez (mitoa) azaltzetik haren kausak arrazoiaren bidez (logosa) bilatzera igarotzea: filosofia jaiotzen da.",
+    "#ny76"
    ],
    [
     "💧",
     "Arkhea",
-    "Lehen filosofoek arkhea bilatzen dute: dena sortzen den printzipioa edo lehen errealitatea."
+    "Lehen filosofoek arkhea bilatzen dute: dena sortzen den printzipioa edo lehen errealitatea.",
+    "#levb"
    ],
    [
     "🌊",
     "Tales Miletokoa",
-    "Ura da guztiaren printzipioa. Lehen filosofoa: kausa naturala bilatzen du, ez jainkozkoa."
+    "Ura da guztiaren printzipioa. Lehen filosofoa: kausa naturala bilatzen du, ez jainkozkoa.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximandro",
-    "Arkhea apeirona da: mugagabea eta zehaztugabea; handik sortzen dira gauzak eta hara itzultzen dira."
+    "Arkhea apeirona da: mugagabea eta zehaztugabea; handik sortzen dira gauzak eta hara itzultzen dira.",
+    "#durt"
    ],
    [
     "🌬️",
     "Anaximenes",
-    "Airea da printzipioa: kondentsazioaren eta enrarezimenduaren bidez gauza guztiak sortzen ditu."
+    "Airea da printzipioa: kondentsazioaren eta enrarezimenduaren bidez gauza guztiak sortzen ditu.",
+    "#dbee"
    ],
    [
     "🎭",
     "Xenofanes Kolofongoa",
-    "Jainko antropomorfoak kritikatzen ditu: «zaldiek jainkoak izango balituzte, zaldiak lirateke». Jainko bakar baterantz."
+    "Jainko antropomorfoak kritikatzen ditu: «zaldiek jainkoak izango balituzte, zaldiak lirateke». Jainko bakar baterantz.",
+    "#bdol"
    ],
    [
     "🔢",
     "Pitagoras Samoskoa",
-    "Zenbakia da errealitatearen giltza: dena proportzio matematikoen arabera ordenatzen da."
+    "Zenbakia da errealitatearen giltza: dena proportzio matematikoen arabera ordenatzen da.",
+    "#lvuj"
    ],
    [
     "🟢",
     "Parmenides Eleakoa",
-    "Izatea bada, ez-izatea ez da: errealitatea bakarra, betierekoa eta higiezina da; aldaketa zentzumenen ilusioa da."
+    "Izatea bada, ez-izatea ez da: errealitatea bakarra, betierekoa eta higiezina da; aldaketa zentzumenen ilusioa da.",
+    "#nsjv"
    ],
    [
     "🔥",
     "Heraklito Efesokoa",
-    "Dena isurtzen da (panta rhei): logosak gobernatutako etengabeko aldaketa. «Ez zara bi aldiz ibai berean bainatzen»."
+    "Dena isurtzen da (panta rhei): logosak gobernatutako etengabeko aldaketa. «Ez zara bi aldiz ibai berean bainatzen».",
+    "#0as5"
    ],
    [
     "🔬",
     "«Fisikoak»",
-    "Fisiko deitzen zaie physis (natura) aztertzen dutelako, haren printzipioa eta ordena bilatuz."
+    "Fisiko deitzen zaie physis (natura) aztertzen dutelako, haren printzipioa eta ordena bilatuz.",
+    "#tskt"
    ]
   ]
  },
@@ -1473,47 +1727,56 @@ const DECKS = {
    [
     "🎯",
     "Galdera helenistikoa",
-    "Alexandroren ondoren, mundu ezegonkor batean, filosofiak batez ere zoriontasuna eta lasaitasuna nola lortu bilatzen du."
+    "Alexandroren ondoren, mundu ezegonkor batean, filosofiak batez ere zoriontasuna eta lasaitasuna nola lortu bilatzen du.",
+    "#41ld"
    ],
    [
     "🌿",
     "Epikureoak",
-    "Epikuro: zoriontasuna plazer lasaia eta minik eta asaldurarik eza da (ataraxia); desio natural eta beharrezkoak soilik asetzea."
+    "Epikuro: zoriontasuna plazer lasaia eta minik eta asaldurarik eza da (ataraxia); desio natural eta beharrezkoak soilik asetzea.",
+    "#p559"
    ],
    [
     "💊",
     "Tetrafarmakoa",
-    "Epikuroren «sendabide laukoitza»: ez izan beldurrik jainkoei ez heriotzari; plazera erraz lortzen da eta mina jasangarria da."
+    "Epikuroren «sendabide laukoitza»: ez izan beldurrik jainkoei ez heriotzari; plazera erraz lortzen da eta mina jasangarria da.",
+    "#k35d"
    ],
    [
     "🏛️",
     "Estoikoak",
-    "Zenon, Seneka: naturaren eta arrazoiaren arabera bizitzea; gure esku ez dagoena lasai onartzea (apatheia)."
+    "Zenon, Seneka: naturaren eta arrazoiaren arabera bizitzea; gure esku ez dagoena lasai onartzea (apatheia).",
+    "#2kyy"
    ],
    [
     "🪵",
     "Zinikoak",
-    "Diogenes: zoriontasuna autarkia da (norbera bere buruaz aski izatea), naturaren arabera bizita eta luxuak eta konbentzioak gutxietsita."
+    "Diogenes: zoriontasuna autarkia da (norbera bere buruaz aski izatea), naturaren arabera bizita eta luxuak eta konbentzioak gutxietsita.",
+    "#ldyr"
    ],
    [
     "❓",
     "Eszeptikoak",
-    "Pirron: ezertaz ziur egon ezin garenez, judizioa eten behar da (epokhe); horrela lortzen da lasaitasuna."
+    "Pirron: ezertaz ziur egon ezin garenez, judizioa eten behar da (epokhe); horrela lortzen da lasaitasuna.",
+    "#itxn"
    ],
    [
     "😌",
     "Ataraxia",
-    "Helburu komuna: asaldurarik eza, arimaren lasaitasuna. Eskola bakoitzak bide desberdin bat proposatzen du."
+    "Helburu komuna: asaldurarik eza, arimaren lasaitasuna. Eskola bakoitzak bide desberdin bat proposatzen du.",
+    "#q3ao"
    ],
    [
     "🌍",
     "Kosmopolitismoa",
-    "Jada ez da polis bateko hiritar soilik: jakintsuak «munduko hiritar» sentitzen du bere burua (batez ere estoikoek eta zinikoek)."
+    "Jada ez da polis bateko hiritar soilik: jakintsuak «munduko hiritar» sentitzen du bere burua (batez ere estoikoek eta zinikoek).",
+    "#0ibe"
    ],
    [
     "⚖️",
     "Nire esku dagoena",
-    "Estoizismoa: nire esku dagoena (nire judizioak eta egintzak) ez dagoenetik bereiztea, aldatu ezin dudanagatik ez sufritzeko."
+    "Estoizismoa: nire esku dagoena (nire judizioak eta egintzak) ez dagoenetik bereiztea, aldatu ezin dudanagatik ez sufritzeko.",
+    "#yrvv"
    ]
   ]
  }
