@@ -382,7 +382,7 @@ const DECKS = {
    ],
    [
     "📰",
-    "Gezurra (fake news)",
+    "Buloa (fake news)",
     "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko."
    ],
    [
@@ -861,7 +861,7 @@ const DECKS = {
    ],
    [
     "📰",
-    "Gezurra (fake news)",
+    "Buloa (fake news)",
     "Egiazkotzat zabaldutako informazio faltsua, askotan manipulatzeko."
    ],
    [
@@ -2365,7 +2365,7 @@ const QUIZZES = {
    {
     "q": "Zertaz arduratzen da estetika?",
     "o": [
-     "Arte-lanak egiteaz.",
+     "Artelanak egiteaz.",
      "Pintura-teknikak irakasteaz.",
      "Edertasunaz, arteaz eta esperientzia estetikoaz gogoeta egiteaz.",
      "Lanen prezioa tasatzeaz."
@@ -6242,7 +6242,7 @@ const QUIZZES = {
     "q": "Aristiporen hedonismoan, zer esan nahi du carpe diem lemak?",
     "o": [
      "Patuak egunero ekartzen diguna lasai onartzea",
-     "Gutxienekoarekin bizitzea eta soberan dagoen guztiari uko egitea",
+     "Gutxienekoarekin bizitzea eta sobran dagoen guztiari uko egitea",
      "Plazer neurrituak bilatzea gero ez sufritzeko",
      "Orainak eskaintzen duen berehalako plazeraz gozatzea"
     ],
@@ -6351,7 +6351,7 @@ const QUIZZES = {
    {
     "q": "Zergatik baztertzen dituzte zinikoek ondasun materialak eta gizarte-arauak?",
     "o": [
-     "Beharrak eta menpekotasunak sortzen dizkigutelako",
+     "Beharrak eta mendekotasunak sortzen dizkigutelako",
      "Uneko plazerez gozatzea eragozten dutelako",
      "Heriotzaren eta jainkoen beldurra eragiten dutelako",
      "Patuak pobrezia onartzera behartzen gaituelako"

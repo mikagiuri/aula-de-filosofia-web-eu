@@ -70,7 +70,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "XVII. mendea",
    "texto": "«Suposatuko dut, beraz, ez Jainko on-ona, egiaren iturria, baizik eta jenio gaizto bat, guztiz boteretsua eta maltzurra, bere ahalegin guztia ni engainatzen jarri duela.»",
    "fuente": "Descartes, Meditazio metafisikoak, I (1641). «Garuna ontzian» kasu modernoa Hilary Putnamek formulatu zuen 1981ean.",
    "unidad": "fil-t3"
@@ -120,7 +120,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVII",
+   "epoca": "XVII. mendea",
    "texto": "«Giza adimenak, bere izaeraz beraz, gauzetan aurkitzen duena baino ordena eta erregulartasun handiagoa suposatzeko joera du.»",
    "fuente": "Francis Bacon, Novum Organum, 45. aforismoa (1620).",
    "unidad": "fil-t3"
@@ -170,7 +170,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Antigüedad y siglo XVII",
+   "epoca": "Antzinaroa eta XVII. mendea",
    "texto": "«Plutarkok kontatzen du atenastarrek Teseoren ontzia gorde zutela ohol ustelak berriez ordezkatuz, eta, hala, ontzia filosofoentzat adibide bihurtu zela: batzuek bera izaten jarraitzen zuela zioten, beste batzuek ezetz.»",
    "fuente": "Plutarko, Teseoren bizitza, 23. Lockek arazoa birformulatzen du Giza adimenari buruzko saiakera lanean, II, 27 (1690).",
    "unidad": "fil-t2"
@@ -221,7 +221,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII (Ilustración)",
+   "epoca": "XVIII. mendea (Ilustrazioa)",
    "texto": "«Gizakia hezkuntzaren bidez baino ezin da gizaki bihurtu. Hezkuntzak berarekin egiten duena besterik ez da.»",
    "fuente": "Kant, Pedagogia (1803). Benetako kasua Aveyrongo Victorrena da, Itard doktoreak 1800etik aurrera hezia; Truffautek zinemara eraman zuen Basati txikia (1970) filmean.",
    "unidad": "fil-t2"
@@ -273,7 +273,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XX. mendea",
    "texto": "«Zerk axola diezaguke, gure bizitzak barrutik nola sentitzen diren ez ezik?» Nozicken erantzuna: gauza jakin batzuk egitea axola zaigu, era jakin batekoak izatea eta guk fabrikatzen duguna baino errealitate sakonago batekin harremanetan egotea.",
    "fuente": "Robert Nozick, Anarkia, Estatua eta utopia (1974), hedonismoaren eta utilitarismoaren aurka.",
    "unidad": "fil-t5"
@@ -331,7 +331,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XX. mendea",
    "texto": "«Jokatu gizatasuna, bai zure pertsonan bai beste edonorenean, beti helburu gisa eta inoiz ez bitarteko huts gisa tratatzeko moduan.»",
    "fuente": "Kant, Ohituren metafisikaren oinarriak (1785). Dilema Philippa Footek formulatu zuen 1967an; zubiaren aldaera Judith Jarvis Thomsonek planteatu zuen 1976an, eta 1985ean «tranbiaren arazoa» izena eman zion.",
    "unidad": "fil-t5"
@@ -383,7 +383,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos IV-V y XVIII",
+   "epoca": "IV.-V. eta XVIII. mendeak",
    "texto": "«Gezurra engainatzeko borondatez faltsua esatea da. […] Bekatu ez den gezurren bat badagoela uste duenak bere burua engainatzen du modurik okerrenean.»",
    "fuente": "Agustin Hiponakoa, Gezurrari buruz (395). Kantek tesia berriro hartzen du Filantropiaz gezurra esateko ustezko eskubide bati buruz (1797) lanean.",
    "unidad": "fil-t5"
@@ -434,7 +434,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "K.a. IV. mendea",
    "texto": "«Horrelako bi eraztun baleude eta bata justuak jantziko balu eta bestea injustuak, inor ez litzateke hain burdinazkoa izango justizian irauteko. […] Inor ez da justua bere borondatez, behartuta baizik.»",
    "fuente": "Platon, Errepublika, II, 359d-360d.",
    "unidad": "fil-t5"
@@ -484,7 +484,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XX. mendea",
    "texto": "«Justiziaren printzipioak ezjakintasunaren belo baten atzean aukeratzen dira. Horrek ziurtatzen du aukeraketan inor ez dela mesedetua edo kaltetua izango zori naturalaren edo gizarte-kontingentzien ondorioz.»",
    "fuente": "John Rawls, Justiziaren teoria (1971), §3. Nozickek Anarkia, Estatua eta utopia (1974) lanean erantzuten dio.",
    "unidad": "fil-t6"
@@ -536,7 +536,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C.",
+   "epoca": "K.a. IV. mendea",
    "texto": "«Imajinatu itsasontzi bat, zeinaren jabea denak baino handiagoa eta indartsuagoa den, baina gorra, ikusmen laburrekoa eta nabigazioaz gutxi ulertzen duena, eta marinel batzuk lema lortzeko borrokan, nabigatzeko artea inoiz ikasi gabe.»",
    "fuente": "Platon, Errepublika, VI, 488a-489a (itsasontziaren alegoria). Aristotelesek Politika, III, 11 lanean erantzuten du.",
    "unidad": "fil-t6"
@@ -586,7 +586,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XX",
+   "epoca": "XX. mendea",
    "texto": "«Erreprodukziorik lortuenean ere zerbait falta da: artelanaren hemen eta oraina, dagoen lekuan duen existentzia errepikaezina.»",
    "fuente": "Walter Benjamin, Artelana bere erreproduzigarritasun teknikoaren garaian (1936). Benetako kasurik ospetsuena Han van Meegerenena da, 1937 eta 1945 artean «Vermeer» faltsuak saldu zituena.",
    "unidad": "fil-t7"
@@ -636,7 +636,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVII y XX",
+   "epoca": "XVII. eta XX. mendeak",
    "texto": "«[Pertsona] izaki pentsatzaile eta adimendun bat da, arrazoimena eta hausnarketa dituena, eta bere burua bera bezala har dezakeena, pentsatzen duen gauza bera bezala, denbora eta toki desberdinetan.»",
    "fuente": "Locke, Giza adimenari buruzko saioa, II, 27, 9 (2. argitalpena, 1694). Kopia bat uzten duen teleportagailua Derek Parfitek planteatu zuen Arrazoiak eta pertsonak lanean (1984), 10. kapituluan.",
    "unidad": "fil-t2"
@@ -686,7 +686,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglos XVIII y XIX",
+   "epoca": "XVIII. eta XIX. mendeak",
    "texto": "«Gaizki dago, beti, edonon eta edonorentzat, froga nahikorik gabe ezer sinestea.»",
    "fuente": "William K. Clifford, «Sinesmenaren etika» (1877). Norberaren adimena erabiltzeko gonbitea Kantena da: Erantzuna galdera honi: zer da Ilustrazioa? (1784).",
    "unidad": "fil-t3"
@@ -737,7 +737,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo IV a. C. y siglo XVIII",
+   "epoca": "K.a. IV. mendea eta XVIII. mendea",
    "texto": "«“Izan” ez da, argi eta garbi, predikatu erreal bat, hau da, gauza baten kontzeptuari gehi dakiokeen zerbaiten kontzeptua.»",
    "fuente": "Kant, Arrazoimen hutsaren kritika (1781), A 598 / B 626; han dakar ehun taleroen adibidea. Dena modu askotara esaten dela Aristotelesek esana zuen Metafisikan (IV, 2).",
    "unidad": "fil-metafisica"
@@ -788,7 +788,7 @@ const DILEMAS = [
    }
   ],
   "debate": {
-   "epoca": "Siglo XVIII y siglo XX",
+   "epoca": "XVIII. mendea eta XX. mendea",
    "texto": "«Jokatu soilik aldi berean lege unibertsal bihur dadin nahi izan dezakezun maxima haren arabera.»",
    "fuente": "Kant, Ohituren metafisikaren oinarriak (1785). Lawrence Kohlbergek honelako kasu bat, Heinzen dilema, erabili zuen bere doktore-tesitik (1958) nola arrazoitzen dugun aztertzeko; Carol Gilliganek In a Different Voice (1982) lanean erantzun zion.",
    "unidad": "fil-t5"

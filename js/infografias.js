@@ -1401,7 +1401,7 @@ const INFOGRAFIAS = {
   "label": "Zentzumenak eta arrazoia",
   "accent": "#35c0c9",
   "burstInk": "#04232a",
-  "title": "¿CÓMO<br><em>CONOCEMOS?</em>",
+  "title": "NOLA<br><em>EZAGUTZEN DUGU?</em>",
   "kicker": "Filosofia · 1. Batx. · 3. gaia",
   "subtitle": "Ezagutzaren iturriak",
   "tagline": "Zentzumenak ala arrazoia?",

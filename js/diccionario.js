@@ -1909,7 +1909,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Arte-lana",
+  "t": "Artelana",
   "id": "g-fil-obra-de-arte",
   "et": "*Artea*, latinezko *ars, artis*, «trebetasuna, teknika», grezierazko τέχνη (*tékhne*) bezala.",
   "area": "Estetika",
@@ -2068,7 +2068,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Ezjakintasunera jo",
+  "t": "Ezjakintasunari deia",
   "id": "g-fil-apelacion-a-la-ignorancia",
   "et": "Latinez, *ad ignorantiam*: «ezjakintasunari».",
   "area": "Logika",
@@ -2077,7 +2077,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
-  "t": "Gehiengoarengana jo",
+  "t": "Gehiengoari deia",
   "id": "g-fil-apelacion-a-la-mayoria",
   "et": "Latinez, *ad populum*: «herriari».",
   "area": "Logika",
@@ -2569,7 +2569,7 @@ const DICCIONARIO_TRAMPAS = {
   ],
   [
    "Autoritateari deia",
-   "Gehiengoarengana jo"
+   "Gehiengoari deia"
   ],
   [
    "Kausa faltsua",

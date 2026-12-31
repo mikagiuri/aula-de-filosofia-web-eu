@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "Pisa (Italia)",
   "role": "fisikaria eta astronomoa",
   "idea": "Natura hizkuntza matematikoan idatzita dago, eta esperimentazio kontrolatuak eta neurketak soilik ematen dute haren legeak ezagutzeko aukera, ez Aristotelesen agintea.",
-  "bio": "<p>Galileo Galilei Pisan jaio zen, eta matematika-irakaslea izan zen Pisan eta Paduan. 1609an teleskopioa hobetu eta zerura zuzendu zuen: Ilargiko mendiak, Jupiterren sateliteak eta Venusen faseak behatu zituen. Behaketa horiek Kopernikoren sistema babesten zuten. 1633an Inkisizioak kondenatu zuen eta atzera egitera behartu zuen, eta azken urteak etxeko atxiloaldian eman zituen Florentzia ondoan.</p>\n<p>Galileo <strong>iraultza zientifikoaren</strong> funtsezko pertsonaia gisa agertzen da webgune honetan. <strong>Esperimentazioa</strong> eta <strong>matematizazioa</strong> zientziaren oinarri bihurtu zituen, eta haren lanetik abiatuta sistematizatu zen <strong>metodo hipotetiko-deduktiboa</strong>: hipotesiak formulatu, ondorioak dedukitu eta egiaztatu. Haren fisika mekaniko eta kuantitatiboak Aristotelesena eraitsi zuen, eta filosofia berri baten beharra planteatu zuen, Descartesena bezalakoa.</p>",
+  "bio": "<p>Galileo Galilei Pisan jaio zen, eta matematika-irakaslea izan zen Pisan eta Paduan. 1609an teleskopioa hobetu eta zerura zuzendu zuen: Ilargiko mendiak, Jupiterren sateliteak eta, 1610aren amaieran, Venusen faseak behatu zituen. Behaketa horiek Kopernikoren sistema babesten zuten. 1633an Inkisizioak kondenatu zuen eta atzera egitera behartu zuen, eta azken urteak etxeko atxiloaldian eman zituen Florentzia ondoan.</p>\n<p>Galileo <strong>iraultza zientifikoaren</strong> funtsezko pertsonaia gisa agertzen da webgune honetan. <strong>Esperimentazioa</strong> eta <strong>matematizazioa</strong> zientziaren oinarri bihurtu zituen, eta haren lanetik abiatuta sistematizatu zen <strong>metodo hipotetiko-deduktiboa</strong>: hipotesiak formulatu, ondorioak dedukitu eta egiaztatu. Haren fisika mekaniko eta kuantitatiboak Aristotelesena eraitsi zuen, eta filosofia berri baten beharra planteatu zuen, Descartesena bezalakoa.</p>",
   "obras": [
    "Izarren mezularia (1610)",
    "Munduko bi sistema nagusiei buruzko elkarrizketa (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -2930,7 +2942,7 @@ const BIOGRAFIAS = {
   "place": "Breslau (gaur egun Wrocław, Polonia)",
   "role": "teologoa, filosofoa eta itzultzailea",
   "idea": "Erlijioa ez da jakiteko modu bat ezta moral bat ere, finituan infinituaren sentimendua eta intuizioa baizik.",
-  "bio": "<p>Friedrich Schleiermacher Breslaun jaio zen 1768an, kapilau militar protestante baten semea. Moraviako Anaien artean hezi zen, komunitate oso jainkozalea, baina zalantzek Halleko Unibertsitatean ikastera eraman zuten, eta han sakon irakurri zuen Kant. Predikaria izan zen Berlinen, non erromantikoekin harremanetan egon zen, bereziki Friedrich Schlegelekin. Berlingo Unibertsitatea sortzen lagundu zuen, eta bertan Teologia irakatsi zuen, eta Platonen elkarrizketa gehienak alemanera itzuli zituen. Berlinen hil zen 1834an.</p>\n<p>1799an, sinadurarik gabe argitaratu zituen <em>Erlijioari buruzko hitzaldiak, haren mespretxatzaile jantziei</em>. Harentzat erlijioa ez da doktrina-multzo bat, metafisikarentzat bezala, ezta moralaren euskarri bat ere, Kantengan bezala, baizik eta <strong>unibertsoaren sentimendua eta intuizioa</strong>: finituan infinituaren esperientzia. Horregatik eskatu zien irakurleei ohoretu zezaten «Spinoza santu eta baztertua», askok ateotzat zutena. Geroago erlijioa <strong>menpekotasun absolutuaren sentimendu</strong> gisa definitu zuen. <strong>Hermeneutika</strong> modernoaren sortzailea ere bada, testuak interpretatzeko artea.</p>",
+  "bio": "<p>Friedrich Schleiermacher Breslaun jaio zen 1768an, kapilau militar protestante baten semea. Moraviako Anaien artean hezi zen, komunitate oso jainkozalea, baina zalantzek Halleko Unibertsitatean ikastera eraman zuten, eta han sakon irakurri zuen Kant. Predikaria izan zen Berlinen, non erromantikoekin harremanetan egon zen, bereziki Friedrich Schlegelekin. Berlingo Unibertsitatea sortzen lagundu zuen, eta bertan Teologia irakatsi zuen, eta Platonen elkarrizketa gehienak alemanera itzuli zituen. Berlinen hil zen 1834an.</p>\n<p>1799an, sinadurarik gabe argitaratu zituen <em>Erlijioari buruzko hitzaldiak, haren mespretxatzaile jantziei</em>. Harentzat erlijioa ez da doktrina-multzo bat, metafisikarentzat bezala, ezta moralaren euskarri bat ere, Kantengan bezala, baizik eta <strong>unibertsoaren sentimendua eta intuizioa</strong>: finituan infinituaren esperientzia. Horregatik eskatu zien irakurleei ohoretu zezaten «Spinoza santu eta baztertua», askok ateotzat zutena. Geroago erlijioa <strong>mendekotasun absolutuaren sentimendu</strong> gisa definitu zuen. <strong>Hermeneutika</strong> modernoaren sortzailea ere bada, testuak interpretatzeko artea.</p>",
   "obras": [
    "Erlijioari buruzko hitzaldiak, haren mespretxatzaile jantziei (1799)",
    "Bakarrizketak (1800)",
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"
@@ -4514,7 +4534,7 @@ const BIOGRAFIAS = {
    "Sustraiak botatzea (1949)",
    "Jainkoaren zain (1950)"
   ],
-  "anecdota": "<p>1934an, Simone Weilek, filosofiako irakasle bikaina zenak, eszedentzia bat eskatu zuen Parisko fabriketan langile kualifikatu gabe gisa lan egiteko, haien artean Renault-eko batean. Barrutik ezagutu nahi zuen, eta ez liburuetan bakarrik, zer esan nahi zuten nekeak, muntaketa-kateak eta nagusiekiko menpekotasunak. Ia urtebetez lan nekagarri bat jasan zuen eta bizi zuena egunero idatzi zuen koaderno batean, bere «fabrikako egunerokoa». Esperientzia hark betiko markatu zuen zapalkuntza eta lanaren duintasuna pentsatzeko bere modua.</p>",
+  "anecdota": "<p>1934an, Simone Weilek, filosofiako irakasle bikaina zenak, eszedentzia bat eskatu zuen Parisko fabriketan langile kualifikatu gabe gisa lan egiteko, haien artean Renault-eko batean. Barrutik ezagutu nahi zuen, eta ez liburuetan bakarrik, zer esan nahi zuten nekeak, muntaketa-kateak eta nagusiekiko mendekotasunak. Ia urtebetez lan nekagarri bat jasan zuen eta bizi zuena egunero idatzi zuen koaderno batean, bere «fabrikako egunerokoa». Esperientzia hark betiko markatu zuen zapalkuntza eta lanaren duintasuna pentsatzeko bere modua.</p>",
   "fuente": "Simone Pétrement, Simone Weilen bizitza (1973); Simone Weil, Langile-egoera (fabrikako egunerokoa, 1934-1935)",
   "tradicion": false,
   "block": "con",
@@ -4532,8 +4552,8 @@ const BIOGRAFIAS = {
   "died": 1954,
   "place": "Londres",
   "role": "matematikaria eta informatikaren aitzindaria",
-  "idea": "Makina batek gizaki batetik bereizi ezin dugun moduan hitz egin badezake, arrazoiak ditugu pentsatzen duela esateko: hori da Turing-en testaren ideia.",
-  "bio": "<p>Alan Turing Londresen jaio zen 1912an. Cambridgen ikasi zuen matematika, eta 1936an arauei jarraituz edozein kalkulu egiteko gai den makina teoriko bat deskribatu zuen, <strong>Turing-en makina</strong>, informatikaren oinarri kontzeptuala. Bigarren Mundu Gerran Bletchley Parken lan egin zuen, Enigma makinarekin zifratutako mezu alemanak deszifratzen. 1952an bere homosexualitateagatik kondenatu zuten, orduan Erresuma Batuan delitua baitzen, eta 1954an zianuroz pozoituta hil zen; ikerketa ofizialak ondorioztatu zuen bere buruaz beste egin zuela.</p>\n<p><em>Makineria konputazionala eta adimena</em> (1950) artikuluan makinek pentsa dezaketen galdetu zuen, eta galdera hori proba batez ordezkatzea proposatu zuen: imitazio-jokoa, gaur <strong>Turing-en testa</strong> deitua. Webgune honetan agertzen da Descartesekin eztabaida berriro irekitzen duelako, honek ukatu egin baitzuen makina batek hizkuntza guk bezala erabil zezakeenik.</p>",
+  "idea": "Makina batek gizaki batetik bereizi ezin dugun moduan hitz egin badezake, arrazoiak ditugu pentsatzen duela esateko: hori da Turingen testaren ideia.",
+  "bio": "<p>Alan Turing Londresen jaio zen 1912an. Cambridgen ikasi zuen matematika, eta 1936an arauei jarraituz edozein kalkulu egiteko gai den makina teoriko bat deskribatu zuen, <strong>Turingen makina</strong>, informatikaren oinarri kontzeptuala. Bigarren Mundu Gerran Bletchley Parken lan egin zuen, Enigma makinarekin zifratutako mezu alemanak deszifratzen. 1952an bere homosexualitateagatik kondenatu zuten, orduan Erresuma Batuan delitua baitzen, eta 1954an zianuroz pozoituta hil zen; ikerketa ofizialak ondorioztatu zuen bere buruaz beste egin zuela.</p>\n<p><em>Makineria konputazionala eta adimena</em> (1950) artikuluan makinek pentsa dezaketen galdetu zuen, eta galdera hori proba batez ordezkatzea proposatu zuen: imitazio-jokoa, gaur <strong>Turingen testa</strong> deitua. Webgune honetan agertzen da Descartesekin eztabaida berriro irekitzen duelako, honek ukatu egin baitzuen makina batek hizkuntza guk bezala erabil zezakeenik.</p>",
   "obras": [
    "Zenbaki konputagarriez (1936)",
    "Makineria konputazionala eta adimena (1950)"
@@ -4789,7 +4809,7 @@ const BIOGRAFIAS = {
   "place": "Poznań (Polonia)",
   "role": "soziologo eta filosofo poloniarra",
   "idea": "Modernitate likidoan bizi gara: loturak, instituzioak eta identitateak jada ez dira sendoak, prekarioak eta aldakorrak baizik, eta herritarra kontsumitzaile bihurtzen da.",
-  "bio": "<p>Zygmunt Bauman Poznańen jaio zen, familia judu batean. 1939an, inbasio naziaren aurrean, familiarekin Sobietar Batasunera ihes egin zuen, eta han sortutako armada poloniarrean borrokatu zen. Gerraren ondoren soziologia-irakasle izan zen Varsoviako Unibertsitatean, baina 1968an kanporatu egin zuten erregimen komunistaren kanpaina antisemita batean. Israeletik igaro ondoren, 1971tik aurrera Leedseko Unibertsitatean (Erresuma Batua) irakatsi zuen. 2010ean Komunikazio eta Giza Zientzietako Asturiasko Printzea saria jaso zuen.</p>\n<p>Baumanek modernitate sendoa (instituzio egonkorrak, bizitza osorako lanak eta proiektu iraunkorrak zituena) eta gaur egungo <strong>modernitate likidoa</strong> bereizten ditu. Likidoek beren forma gordetzen ez duten bezala, gaur egun enpleguak, bikoteak, komunitateak eta identitateak hauskorrak eta aldakorrak dira. Gizarteak jada ez gaitu batez ere ekoizle edo herritar gisa tratatzen, <strong>kontsumitzaile</strong> gisa baizik, eta askatasuna produktuen artean aukeratzearekin nahasten da. Kontsumitu ezin duena eta merkatuarentzat erabilgarria ez dena <strong>giza hondakin</strong> gisa geratzen da: soberan dauden pertsonak, hala nola iraupen luzeko langabeak edo errefuxiatuak.</p>\n<p>Lehenago, <em>Modernitatea eta Holokaustoa</em> (1989) lanean, aztertua zuen nola burokraziak eta arrazionaltasun teknikoak genozidioa ahalbidetu zuten, Adornok eta Horkheimerrek arrazoi instrumentalari egindako kritikaren eta Hannah Arendten gogoetaren ildotik. Kontsumo-gizarteari buruzko bere diagnostikoak Byung-Chul Han bezalako egileekin egiten du solas.</p>",
+  "bio": "<p>Zygmunt Bauman Poznańen jaio zen, familia judu batean. 1939an, inbasio naziaren aurrean, familiarekin Sobietar Batasunera ihes egin zuen, eta han sortutako armada poloniarrean borrokatu zen. Gerraren ondoren soziologia-irakasle izan zen Varsoviako Unibertsitatean, baina 1968an kanporatu egin zuten erregimen komunistaren kanpaina antisemita batean. Israeletik igaro ondoren, 1971tik aurrera Leedseko Unibertsitatean (Erresuma Batua) irakatsi zuen. 2010ean Komunikazio eta Giza Zientzietako Asturiasko Printzea saria jaso zuen.</p>\n<p>Baumanek modernitate sendoa (instituzio egonkorrak, bizitza osorako lanak eta proiektu iraunkorrak zituena) eta gaur egungo <strong>modernitate likidoa</strong> bereizten ditu. Likidoek beren forma gordetzen ez duten bezala, gaur egun enpleguak, bikoteak, komunitateak eta identitateak hauskorrak eta aldakorrak dira. Gizarteak jada ez gaitu batez ere ekoizle edo herritar gisa tratatzen, <strong>kontsumitzaile</strong> gisa baizik, eta askatasuna produktuen artean aukeratzearekin nahasten da. Kontsumitu ezin duena eta merkatuarentzat erabilgarria ez dena <strong>giza hondakin</strong> gisa geratzen da: sobran dauden pertsonak, hala nola iraupen luzeko langabeak edo errefuxiatuak.</p>\n<p>Lehenago, <em>Modernitatea eta Holokaustoa</em> (1989) lanean, aztertua zuen nola burokraziak eta arrazionaltasun teknikoak genozidioa ahalbidetu zuten, Adornok eta Horkheimerrek arrazoi instrumentalari egindako kritikaren eta Hannah Arendten gogoetaren ildotik. Kontsumo-gizarteari buruzko bere diagnostikoak Byung-Chul Han bezalako egileekin egiten du solas.</p>",
   "obras": [
    "Modernitatea eta Holokaustoa (1989)",
    "Modernitate likidoa (2000)",

@@ -3056,7 +3056,7 @@ const PISTAS = [
   "unidad": "fil-metafisica",
   "materia": "Filosofia 1. · Metafisika",
   "titulo": "Makina batek pentsa dezake?",
-  "lede": "Turing-en testa eta gela txinatarra. Eskatu behar dituzun pistak bakarrik.",
+  "lede": "Turingen testa eta gela txinatarra. Eskatu behar dituzun pistak bakarrik.",
   "ciclos": [
    {
     "fase": "1. fasea · Berreskuratzea",
@@ -3069,10 +3069,10 @@ const PISTAS = [
      "Lurreratzeko: «pentsatzea» definitzen zaila da, eta ezin dugu beste gogo baten barrura begiratu. Ezta beste pertsona batenera ere.",
      "Turingek proposatu zuen «pentsatzen al du?» galdera egiazta daitekeen beste batekin ordeztea: zer egiten du makinak gurekin hitz egiten duenean?",
      "Proba: norbaitek idatziz hitz egiten du makina batekin eta pertsona batekin, zein den zein jakin gabe. Bereiztea lortzen ez badu, makinak proba gainditu du.",
-     "<strong>Turing-en testa</strong> da (1950): elkarrizketagatik makina bat pertsona batetik bereizten ez badugu, ez genuke adimena ukatzeko arrazoirik."
+     "<strong>Turingen testa</strong> da (1950): elkarrizketagatik makina bat pertsona batetik bereizten ez badugu, ez genuke adimena ukatzeko arrazoirik."
     ],
     "comprobacion": {
-     "pregunta": "Zertan datza Turing-en testa?",
+     "pregunta": "Zertan datza Turingen testa?",
      "opciones": [
       [
        "Idatziz hitz eginez makina bat pertsona batetik bereizten den egiaztatzean.",
@@ -3141,7 +3141,7 @@ const PISTAS = [
      },
      {
       "etiqueta": "Definizioa eta azalpena",
-      "titulo": "Turing-en testa",
+      "titulo": "Turingen testa",
       "definicion": [
        "Alan Turingek 1950ean proposatu zuen, «Computing Machinery and Intelligence» artikuluan.",
        "«Pentsa al dezake makina batek?» galdera proba batekin ordezten du: idatziz hitz egitean pertsona batetik bereizten ez badugu, ez dugu adimena ukatzeko arrazoirik.",
@@ -3150,7 +3150,7 @@ const PISTAS = [
       "comprobacion": {
        "boton": "Ulermena egiaztatu",
        "etiqueta": "Azken egiaztapena",
-       "pregunta": "Zeri begiratzen dio Turing-en testak?",
+       "pregunta": "Zeri begiratzen dio Turingen testak?",
        "opciones": [
         [
          "Makinak hitz egitean egiten duenari.",
@@ -3186,7 +3186,7 @@ const PISTAS = [
      "Imajinatu ulertzen ez duzun hizkuntza bateko mezuei ezin hobeto erantzuten diezula, eskuliburu bati jarraituz bakarrik. Ulertzen al duzu hizkuntza hori?"
     ],
     "pistas": [
-     "Lurreratzeko: Turing-en testak kanpotik bakarrik begiratzen du. John Searlek galdetzen du zer gertatzen den barruan: ulermena dago, ala ikurrak erabiltzea bakarrik?",
+     "Lurreratzeko: Turingen testak kanpotik bakarrik begiratzen du. John Searlek galdetzen du zer gertatzen den barruan: ulermena dago, ala ikurrak erabiltzea bakarrik?",
      "Haren kasua (1980): gela batean itxita zaude, eskuliburu batekin; sartzen diren ikur txinatarren arabera zein ikur itzuli behar dituzun esaten dizu. Zuk ez dakizu txineraz.",
      "Kanpotik txinera ulertzen duzula irudituko du, zure erantzunak zuzenak direlako. Baina zuk ikurrak haien <em>formagatik</em> bakarrik erabiltzen dituzu, zer esan nahi duten jakin gabe.",
      "Searleren ondorioa: ikurrak arauen arabera erabiltzea (<strong>sintaxia</strong>) ez da nahikoa haien esanahia ulertzeko (<strong>semantika</strong>). Makina batek testa gaindi lezake ezer ulertu gabe."
@@ -3209,7 +3209,7 @@ const PISTAS = [
        "Alderantziz: kasuan erantzunak ezin hobeak dira. Arazoa da ulermenik dagoen."
       ],
       [
-       "Turing-en testa zailegia dela.",
+       "Turingen testa zailegia dela.",
        false,
        "Searleren ustez testa uler gabe gaindi liteke: arazoa ez da zailtasuna."
       ]
@@ -3341,7 +3341,7 @@ const PISTAS = [
    "titulo": "Orain eztabaida dezakezu makina batek pentsatzen duen",
    "parrafos": [
     "Turingek jokabidearen arabera epaitzea proposatu zuen: makina pertsona batetik bereizten ez badugu, ez dago adimena ukatzeko arrazoirik. Searlek gela txinatarrarekin objektatu zuen ikurrak erabiltzea ez dela haiek ulertzea. Erantzunik ezagunenak dio txinera ulertuko lukeena sistema osoa dela (pertsona, eskuliburua eta gela), eta hala ere geratuko litzateke Chalmersek 1995ean kontzientziaren arazo zaila deitu ziona.",
-    "Pentsatzeko: gaur egungo txatbot batek gaindituko luke Turing-en testa? Eta gaindituko balu, konbentzituko zintuzke esaten duena ulertzen duela?",
+    "Pentsatzeko: gaur egungo txatbot batek gaindituko luke Turingen testa? Eta gaindituko balu, konbentzituko zintuzke esaten duena ulertzen duela?",
     "AA aztergai gisa metafisikako gaiko <a href=\"#teoria/fil-metafisica/5\">«Gogoa eta gorputza gaur: pentsa dezake adimen artifizial batek?»</a> atalean duzu."
    ]
   }
