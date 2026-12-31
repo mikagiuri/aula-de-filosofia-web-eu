@@ -5453,7 +5453,7 @@ const QUIZZES = {
    {
     "q": "Popperren arabera, zer gertatzen zaio bera gezurtatzeko saiakera asko gainditu dituen teoria bati?",
     "o": [
-     "Zientifikoa izateari uzten dio, jada ez delako faltsagarria",
+     "Zientifikoa izateari uzten dio, jada ez delako ezeztagarria",
      "Aldatu ezin den paradigma bihurtzen da",
      "Behin betiko egiazkotzat frogatuta geratzen da",
      "Eutsi egin dio, baina ez dago frogatuta"

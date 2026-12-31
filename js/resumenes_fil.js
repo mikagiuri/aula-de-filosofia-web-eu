@@ -762,7 +762,7 @@ const RESUMENES_FIL = [
       "a": "Galileo"
      },
      {
-      "t": "Faltsabilitatea",
+      "t": "Ezeztagarritasuna*",
       "d": "teoria bat ez da egiazkotzat frogatzen, ezeztapenei eusten die; egia ideia erregulatzaile bat da, zeinera hurbiltzen den",
       "a": "Karl Popper"
      },

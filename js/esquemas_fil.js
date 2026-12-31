@@ -623,7 +623,7 @@ const ESQUEMAS_FIL = {
     },
     {
      "rel": "Popperren arabera, honen bidez egiten du aurrera",
-     "t": "Faltsabilitatea",
+     "t": "Ezeztagarritasuna*",
      "k": true,
      "a": "Popper",
      "d": "Teoria bat zientifikoa da hura gezurta dezakeen esperimentu bat pentsa badaiteke.",
@@ -659,7 +659,7 @@ const ESQUEMAS_FIL = {
     {
      "de": "Metodo induktiboa",
      "rel": "ez du inoiz erabat frogatzen: hortik dator",
-     "a": "Faltsabilitatea"
+     "a": "Ezeztagarritasuna*"
     }
    ],
    "idea": "Zientziak ez du behin betiko egiarik lortzen: hipotesiak proposatzen ditu, probatzen ditu eta esparruz aldatzen da anomaliak metatzen direnean."
