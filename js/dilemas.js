@@ -131,7 +131,7 @@ const DILEMAS = [
    "Zer egiten duzu bi aditu elkarren kontra daudenean? Ba al dago irizpiderik, atseginen zaizuna aukeratzea ez dena?"
   ],
   "ysi": "Eta ikerketak zuk jada sinetsi nahi zenuena esango balu? Humek ohartarazi zuen arrazoia «pasioen esklaboa» dela: ebidentzian fidatzen zara, ala komeni zaizun ebidentzian?",
-  "dato": "1847an, Ignaz Semmelweisek datuekin frogatu zuen eskuak garbitzeak erditzen ziren emakumeen heriotzak % 18tik % 2ra murrizten zituela. Ospe handiko medikuek hamarkadetan baztertu zuten: ebidentziak haien esperientzia kontraesaten zuen."
+  "dato": "1847an, Ignaz Semmelweisek eskuak kare kloratuarekin garbitzeko agindu zien bere aretoko medikuei. 1844an, amen % 8,2 hil ziren erditze-ondoko sukarrak jota; 1848an, % 1,27. Ospe handiko medikuek hamarkadetan baztertu zuten: ebidentziak haien esperientzia kontraesaten zuen."
  },
  {
   "subject": "fil",
@@ -176,7 +176,7 @@ const DILEMAS = [
    "unidad": "fil-t2"
   },
   "preguntas": [
-   "Zure zelulak ia erabat berritzen dira urte gutxiro. Dilema hori jada igaro duzu konturatu gabe?",
+   "Zure gorputzeko zelula asko urte gutxiro berritzen dira, baina zure neurona ia guztiek bizitza osoan irauten dute. Dilema hori, neurri batean, jada igaro duzu konturatu gabe?",
    "Zure garun osoa ordenagailu batean kopiatuko balute zu bizirik zauden bitartean, bietako zein izango litzateke zu? Zergatik ez biak?",
    "Zer gordetzea axola zaizu gehiago: zure oroitzapenak ala zure gorputza? Eta horrek zer esaten dizu zer zarela uste duzunaz?"
   ],

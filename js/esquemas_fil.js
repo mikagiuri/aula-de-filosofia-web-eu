@@ -581,7 +581,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Filosofia · 3. gaia",
   "title": "Zientzia eta bere metodoa",
-  "mermaid": "flowchart TD\n  ci[\"ZIENTZIA\"]:::axis\n  met[\"metodo hipotetiko-deduktiboa\"]:::key\n  h[\"arazoa, hipotesia, kontrastazioa, legea\"]\n  pop[\"Popper: faltsazionismoa\"]:::key\n  p1[\"teoria bat zientifikoa da errefusa badaiteke\"]\n  kuhn[\"Kuhn: paradigmak\"]:::key\n  ku[\"zientzia normala, krisia, iraultza, paradigma berria\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  ci[\"ZIENTZIA\"]:::axis\n  met[\"metodo hipotetiko-deduktiboa\"]:::key\n  h[\"arazoa, hipotesia, kontrastazioa, oraingoz baieztatutako hipotesia\"]\n  pop[\"Popper: faltsazionismoa\"]:::key\n  p1[\"teoria bat zientifikoa da errefusa badaiteke\"]\n  kuhn[\"Kuhn: paradigmak\"]:::key\n  ku[\"zientzia normala, krisia, iraultza, paradigma berria\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "Nola egiten du lan zientziak, eta nola egiten du aurrera?",
    "raiz": "JAKINTZA ZIENTIFIKOA",
@@ -617,7 +617,7 @@ const ESQUEMAS_FIL = {
        "t": "Metodo hipotetiko-deduktiboa",
        "k": true,
        "a": "Galileo",
-       "d": "Arazoa, hipotesia, deduzitutako ondorioak eta egiaztapen esperimentala; baieztatzen badira, lege."
+       "d": "Arazoa, hipotesia, deduzitutako ondorioak eta egiaztapen esperimentala; betetzen badira, hipotesia berretsita, oraingoz."
       }
      ]
     },

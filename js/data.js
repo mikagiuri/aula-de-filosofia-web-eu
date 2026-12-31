@@ -5448,7 +5448,7 @@ const QUIZZES = {
      "Lege gisa onartzen da, inork gezurtatu ez duen bitartean"
     ],
     "a": 0,
-    "fb": "Hipotesia formulatu ondoren, haren ondorioak deduzitzen dira eta esperimentuekin kontrastatzen dira; berresten badira, lege bihurtzen da, eta bestela, beste bat bilatzen da."
+    "fb": "Hipotesia formulatu ondoren, haren ondorioak deduzitzen dira eta esperimentuekin kontrastatzen dira; betetzen badira, hipotesia berretsita geratzen da, oraingoz, eta bestela, zuzendu egiten da edo beste bat bilatzen da."
    },
    {
     "q": "Popperren arabera, zer gertatzen zaio bera gezurtatzeko saiakera asko gainditu dituen teoria bati?",
@@ -7991,7 +7991,7 @@ const QUIZZES = {
     "fb": "Buloak edo fake news-ak abiadura handian zabaltzen diren albiste asmatuak dira, batez ere sare sozialen bidez."
    },
    {
-    "q": "Eszeptikoen arabera, zer lor dezake arrazoiak?",
+    "q": "Karneades eszeptikoaren arabera, zer lor dezake arrazoiak?",
     "o": [
      "Egia absolutu eta aldaezinak",
      "Gutxi-asko probableak diren iritziak",
@@ -7999,7 +7999,7 @@ const QUIZZES = {
      "Elkarrizketaren ondorengo guztien adostasuna"
     ],
     "a": 1,
-    "fb": "Eszeptikoentzat arrazoiak gutxi-asko probableak diren iritziak baino ez ditu lortzen, inoiz ez ziurtasun absoluturik; horregatik proposatzen dute judizioa etetea."
+    "fb": "Karneadesentzat arrazoiak gutxi-asko probableak diren iritziak baino ez ditu lortzen, inoiz ez ziurtasun absoluturik; baina probablea nahikoa da bizitzeko eta jarduteko."
    },
    {
     "q": "Testuaren arabera, ezagutza-mota guztien artean, zeinek lortu du ospe berezia?",

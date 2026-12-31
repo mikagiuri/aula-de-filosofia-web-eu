@@ -1131,7 +1131,6 @@ const BIOGRAFIAS = {
    "fil-montaigne-ensayos"
   ],
   "primeros": [
-   "fil-t2",
    "fil-montaigne-ensayos"
   ]
  },
@@ -1503,9 +1502,9 @@ const BIOGRAFIAS = {
   "place": "Kordoba (al-Andalus)",
   "role": "filosofo, legelari eta mediku andalusiarra",
   "idea": "Egiak ezin dio egiari kontraesanik egin: froga filosofikoa eta errebelazioa bat datoz, nahiz eta bakoitza pertsona mota desberdin bati zuzendu.",
-  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, Mendebaldean Averroes izenez ezaguna, Kordoban jaio zen 1126an. Sevillako eta Kordobako kadi (epailea) izan zen, eta gorte almohadeko medikua. Kalifaren aginduz Aristotelesen lanak iruzkindu zituen, eta horregatik <strong>Iruzkingilea</strong> ezizena eman zioten. 1195 inguruan ospea galdu eta Lucenara erbesteratu zuten; gero birgaitu bazuten ere, Marrakechen hil zen 1198an.</p>\n<p>Averroesek benetako Aristoteles berreskuratu nahi izan zuen, eta filosofia defendatu zuen islamaren aurkakoa zela leporatzen ziotenen aurrean, al-Ghazali kasu. <em>Doktrina erabakigarria</em> lanean esan zuen arrazoiak eta errebelazioak ezin diotela elkarri kontraesanik egin, egia ez baitzaio egiari kontrajartzen. Testu sakratu batek froga batekin talka egiten duela dirudienean, modu alegorikoan interpretatu behar da. Gainera, bereizten zituen frogen bidez konbentzitzen direnak (filosofoak) eta argudio erretoriko edo dialektikoen bidez konbentzitzen direnak. Hortik sortu zen <strong>egia bikoitzaren</strong> teoria, bata fedearentzat eta bestea arrazoiarentzat. Hala ere, formulazio hori haren jarraitzaile latinoei, <strong>averroistei</strong>, zor zaie batez ere, Averroesi berari baino gehiago.</p>\n<p>Haren iruzkinak, latinera itzuliak, erabakigarriak izan ziren Mendebalde kristauak Aristoteles XIII. mendean ezagut zezan. Tomas Akinokoak arretaz irakurri zuen, nahiz eta haren tesi batzuk baztertu, hala nola gizateria osoarentzako adimen bakarrarena.</p>",
+  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, Mendebaldean Averroes izenez ezaguna, Kordoban jaio zen 1126an. Sevillako eta Kordobako kadi (epailea) izan zen, eta gorte almohadeko medikua. Kalifaren aginduz Aristotelesen lanak iruzkindu zituen, eta horregatik <strong>Iruzkingilea</strong> ezizena eman zioten. 1195 inguruan ospea galdu eta Lucenara erbesteratu zuten; gero birgaitu bazuten ere, Marrakechen hil zen 1198an.</p>\n<p>Averroesek benetako Aristoteles berreskuratu nahi izan zuen, eta filosofia defendatu zuen islamaren aurkakoa zela leporatzen ziotenen aurrean, al-Ghazali kasu. <em>Tratatu erabakigarria</em> lanean (<em>Doktrina erabakigarria</em> gisa ere itzulia) esan zuen arrazoiak eta errebelazioak ezin diotela elkarri kontraesanik egin, egia ez baitzaio egiari kontrajartzen. Testu sakratu batek froga batekin talka egiten duela dirudienean, modu alegorikoan interpretatu behar da. Gainera, bereizten zituen frogen bidez konbentzitzen direnak (filosofoak) eta argudio erretoriko edo dialektikoen bidez konbentzitzen direnak. Geroago <strong>egia bikoitzaren</strong> teoria egotzi zitzaion, bata fedearentzat eta bestea arrazoiarentzat, baina hark kontrakoa zioen. Haren jarraitzaile latinoei, <strong>averroistei</strong>, Parisko apezpikuak leporatu zien 1277an, eta ez dago jasota haiek ere horrela defendatu zutenik.</p>\n<p>Haren iruzkinak, latinera itzuliak, erabakigarriak izan ziren Mendebalde kristauak Aristoteles XIII. mendean ezagut zezan. Tomas Akinokoak arretaz irakurri zuen, nahiz eta haren tesi batzuk baztertu, hala nola gizateria osoarentzako adimen bakarrarena.</p>",
   "obras": [
-   "Doktrina erabakigarria",
+   "Tratatu erabakigarria",
    "Inkoherentziaren inkoherentzia",
    "Aristotelesi buruzko iruzkinak",
    "Medikuntzaren orokortasunen liburua"
@@ -2776,6 +2775,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2-ampliacion",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -2996,9 +2996,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7"
   ],
-  "primeros": [
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "hamann": {
   "name": "Johann Georg Hamann",
@@ -3052,6 +3050,33 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t6"
   ]
+ },
+ "jacobi": {
+  "name": "Friedrich Heinrich Jacobi",
+  "dates": "1743 – 1819",
+  "born": 1743,
+  "died": 1819,
+  "place": "Düsseldorf (Alemania)",
+  "role": "filosofoa eta eleberrigilea, Ilustrazioaren kritikaria",
+  "idea": "Arrazoia, azkeneraino eramanda, Spinozarengan eta askatasunaren ukapenean amaitzen da; fedearen jauzi batek bakarrik ematen dizkigu Jainkoa eta pertsona askea.",
+  "bio": "<p>Friedrich Heinrich Jacobi Düsseldorfen jaio zen 1743an, merkatari aberats baten semea. Merkataritzarako prestatu zen Frankfurten eta Genevan, non Rousseau ezagutu zuen, eta gero Jülich-Bergeko dukerriko ogasun-funtzionarioa izan zen. Pempelforteko landetxea, Düsseldorf ondoan, idazleen topagunea izan zen. Bi eleberri filosofiko idatzi zituen, <em>Allwill</em> eta <em>Woldemar</em>. Frantziako Iraultzaren armadetatik ihesi, Alemaniako iparraldean kokatu zen eta, 1805etik aurrera, Munichen, non Bavariako Zientzia Akademiako lehendakaria izan zen. Han hil zen 1819an.</p>\n<p>Jacobi Ilustrazioaren kritikari filosofiko handia izan zen. <em>Spinozaren doktrinaz</em> lanean (1785), Mendelssohni zuzendutako gutun moduan idatzia, Lessingekin izandako elkarrizketa kontatu zuen eta defendatu zuen filosofia arrazional oro, koherentea bada, Spinozaren sisteman amaitzen dela: Jainko inpertsonal bat eta askatasunik gabeko mundu bat. Irtenbidea <strong>heriotza-jauzi</strong> bat da <strong>fedearen</strong> aldera, frogatzen ez den ziurtasun zuzen bat. Kant ere kritikatu zuen: aurpegiratu zion «gauza bere baitan» behar zuela bere sisteman sartzeko, baina ezin zuela haren barruan mantendu. Eta Fichteri idatzitako gutun irekian (1799) <strong>nihilismoa</strong> deitu zion dena niara murrizten duen filosofiari.</p>",
+  "obras": [
+   "Woldemar (1779)",
+   "Spinozaren doktrinaz, Moses Mendelssohn jaunari idatzitako gutunetan (1785)",
+   "David Hume fedeaz, edo idealismoa eta errealismoa (1787)",
+   "Fichteri gutuna (1799)"
+  ],
+  "anecdota": "<p>1774ko uztailean, Goethe, <em>Werther</em> argitaratu berri zuela, Rhin ibaian zehar bidaiatzen ari zen eta egun batzuk eman zituen Jacobirekin. Berehala ulertu zuten elkar. Kolonian Jabach familiaren etxe zaharra bisitatu zuten, eta Goethek bere azken baladak errezitatu zizkien lagunei, haien artean «Thuleko erregea». Gau hartan, lotara erretiratuta zeudela, Goethe Jacobiren bila joan zen hizketan jarraitzeko. Berak kontatu zuenez, ilargiaren argia dardaraka zegoen Rhin zabalaren gainean, haiek leiho ondoan solasean ari ziren bitartean. Goethek aitortu zuen Jacobi bera baino askoz aurreratuago zegoela Spinozaren azterketan. Hamaika urte geroago, Spinoza izango zen Jacobik piztutako polemikaren erdigunea.</p>",
+  "fuente": "Goethe, Poesia eta egia, XIV. liburua",
+  "tradicion": false,
+  "block": "ilu",
+  "subjects": [
+   "fil"
+  ],
+  "temas": [
+   "fil-t3"
+  ],
+  "primeros": []
  },
  "paley": {
   "name": "William Paley",
@@ -4126,6 +4151,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3"
   ]
  },
@@ -4203,6 +4229,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
@@ -4380,7 +4407,8 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
-   "fil-t3"
+   "fil-t3",
+   "fil-t5"
   ],
   "primeros": [
    "fil-t2-ampliacion"
@@ -4512,7 +4540,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2-ampliacion"
+   "fil-t2-ampliacion",
+   "fil-metafisica"
   ]
  },
  "sapir": {
@@ -4630,10 +4659,7 @@ const BIOGRAFIAS = {
    "fil-metafisica",
    "fil-t7"
   ],
-  "primeros": [
-   "fil-metafisica",
-   "fil-t7"
-  ]
+  "primeros": []
  },
  "carnap": {
   "name": "Rudolf Carnap",
@@ -4897,6 +4923,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -4906,6 +4933,7 @@ const BIOGRAFIAS = {
    "fil-grandes-preguntas"
   ],
   "primeros": [
+   "fil-t2",
    "fil-t3",
    "fil-t4",
    "fil-t6"
@@ -5000,6 +5028,7 @@ const BIOGRAFIAS = {
    "fil-t2-ciencias",
    "fil-t2-ampliacion",
    "fil-metafisica",
+   "fil-t5",
    "fil-t2-explicar-beauvoir",
    "fil-grandes-preguntas",
    "fil-marxismos"
@@ -5376,6 +5405,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "feyerabend": {
@@ -5507,6 +5539,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "habermas": {
@@ -5973,6 +6008,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2-ampliacion",
+   "fil-metafisica"
+  ],
+  "primeros": [
    "fil-metafisica"
   ]
  }
