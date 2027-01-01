@@ -2904,10 +2904,10 @@ const QUIZZES = {
    {
     "q": "Zer baieztatzen du «natura eta kultura» garela dioen ideiak?",
     "o": [
-     "Geneek soilik determinatzen gaituztela.",
-     "Inguruneak soilik determinatzen gaituela.",
-     "Biologikoa eta ikasitakoa elkarlotzen direla eta biek osatzen gaituztela.",
-     "Kulturak ez duela eraginik gizakiarengan."
+     "Geneek bakarrik determinatzen gaituztela, edonon bizi garela ere.",
+     "Hazten garen inguruneak bakarrik determinatzen gaituela.",
+     "Biologikoa eta ikasitakoa gugan elkarlotzen direla.",
+     "Kulturak ez duela gizakiarengan eraginik, apaindu baino ez duela egiten."
     ],
     "a": 2,
     "fb": "Ez «geneak soilik» ez «ingurunea soilik»: natura eta kultura elkarlotzen dira."
@@ -2915,10 +2915,10 @@ const QUIZZES = {
    {
     "q": "«Gizakiok tximinoarengandik gatoz.» Zuzena al da?",
     "o": [
-     "Bai, gaur egungo txinpantzearengandik zuzenean gatoz.",
-     "Ez: gizakiok eta txinpantzeok arbaso komun bat partekatzen dugu, zeinetatik biok eboluzionatu baikara.",
-     "Bai, baina Europan soilik.",
-     "Ez, espezieak ez direlako aldatzen."
+     "Bai: gaur egungo txinpantzearengandik gatoz, aldatzeari utzi baitzion.",
+     "Ez: gizakiok eta txinpantzeek arbaso komun bat dugu.",
+     "Bai, baina lehen gizakiak bakarrik, ez gaur egungoak.",
+     "Ez: espezieak ez dira aldatzen, beti izan dira berdinak."
     ],
     "a": 1,
     "fb": "Ez gatoz gaur egungo tximinoengandik; haiekin arbaso komun bat partekatzen dugu."
@@ -2926,10 +2926,10 @@ const QUIZZES = {
    {
     "q": "Nork azaldu zuen eboluzioa hautespen naturalaren bidez?",
     "o": [
-     "Platon.",
+     "Aristotelesek, Platonekin batera.",
      "Lamarck bakarrik.",
      "Darwin, Wallacerekin batera.",
-     "Descartes."
+     "Descartesek, Galileorekin batera."
     ],
     "a": 2,
     "fb": "Darwinek eta Wallacek eboluzioa hautespen naturalaren bidez formulatu zuten."
@@ -2937,10 +2937,10 @@ const QUIZZES = {
    {
     "q": "Gizakiari buruzko dualismoak hau dio:…",
     "o": [
-     "gorputza soilik existitzen dela.",
-     "gizakia bi errealitate dela: gorputza (materiala) eta gogoa edo arima (immateriala).",
-     "arima ez dela existitzen.",
-     "gorputza eta gogoa garunaren gauza bera direla."
+     "gorputza bakarrik existitzen dela, eta arima asmakizun bat dela.",
+     "bi errealitate garela: gorputz bat eta gogo edo arima bat.",
+     "arima gorputzaren forma dela eta harekin hiltzen dela.",
+     "gorputza eta gogoa gauza bera direla, bi eratara ikusita."
     ],
     "a": 1,
     "fb": "Dualismoa (Platon, Descartes): gorputz materiala + gogo edo arima immateriala."
@@ -2948,10 +2948,10 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen du monismo materialistak?",
     "o": [
-     "Gorputzetik bereizitako arima hilezkor bat dagoela.",
+     "Gorputzik gabe bizirik jarraitzen duen arima hilezkor bat dagoela.",
      "Gorputza soilik existitzen dela eta gogoa garunaren jarduera dela.",
-     "Errealitatea espirituala soilik dela.",
-     "Gorputza arimaren gartzela dela."
+     "Errealitatea espirituala baino ez dela, eta gorputza, itxura bat.",
+     "Gorputza arimak irten nahi duen kartzela bat dela."
     ],
     "a": 1,
     "fb": "Monismo materialistarentzat gorputza soilik dago: gogoa garun-jarduera da."
@@ -2959,10 +2959,10 @@ const QUIZZES = {
    {
     "q": "Zer da etnozentrismoa?",
     "o": [
-     "Kultura bakoitza bere testuinguruan ulertzea.",
-     "Beste kulturak norberarenetik epaitzea, balioduna bakarra balitz bezala.",
-     "Norberaren kultura baztertzea.",
-     "Giza eboluzioa aztertzea."
+     "Kultura bakoitza bere testuinguruan ulertzea, epaitu gabe.",
+     "Beste kulturak norberarenaren neurriarekin epaitzea.",
+     "Norberaren kultura baztertzea, beheragokoa dela uste izateagatik.",
+     "Etnia bat denboran zehar nola aldatu den aztertzea."
     ],
     "a": 1,
     "fb": "Etnozentrismoa: norberaren kultura gainerako guztien neurritzat hartzea."
@@ -2970,10 +2970,10 @@ const QUIZZES = {
    {
     "q": "Erlatibismo kulturalak hau proposatzen du:…",
     "o": [
-     "kulturak onenetik okerrenera hierarkizatzea.",
-     "kultura bakoitza bere testuinguruan ulertzea, goragokotzat edo beheragokotzat hartu gabe.",
-     "kultura unibertsal bat ezartzea.",
-     "kulturak existitzen direla ukatzea."
+     "kulturak onenetik txarrenera ordenatzea, haien teknikaren arabera.",
+     "kultura bakoitza bere testuinguruan ulertzea, hierarkiarik gabe.",
+     "kultura unibertsal bakar bat herri guztietara zabaltzea.",
+     "kultura batzuen eta besteen artean alderik dagoela ukatzea."
     ],
     "a": 1,
     "fb": "Erlatibismo kulturala: kultura bakoitza bere testuinguruan ulertzea (nahiz eta «dena balio al du?» mugaren galdera planteatzen duen)."
@@ -2981,10 +2981,10 @@ const QUIZZES = {
    {
     "q": "«Teseoren ontziak», ohol guztiak aldatzen zaizkiona, honako arazoa erakusten du:…",
     "o": [
-     "espezieen eboluzioa.",
-     "nortasun pertsonala: zerk egiten nauen «ni» izaten jarraitzea aldaketak gorabehera.",
-     "mitoaren eta logosaren arteko aldea.",
-     "Jainkoaren existentzia."
+     "eboluzioa: nola sortzen diren espezie batzuk beste batzuetatik.",
+     "nortasuna: zerk egiten nauen ni izaten jarraitzea, dena aldatzen bada.",
+     "kontatzen duen mitoaren eta arrazoiak ematen dituen logosaren arteko aldea.",
+     "Jainkoaren existentzia, munduaren eraikitzaile gisa."
     ],
     "a": 1,
     "fb": "Aldaketan zeharreko nortasun pertsonalaren arazo klasikoa da."
@@ -2993,12 +2993,144 @@ const QUIZZES = {
     "q": "Zer alde dago hominizazioaren eta humanizazioaren artean?",
     "o": [
      "Hominizazioa prozesu biologikoa da; humanizazioa, prozesu kulturala.",
-     "Gauza bera dira.",
-     "Humanizazioa biologikoa da.",
-     "Ez dago alderik."
+     "Bat ere ez: prozesu biologiko beraren bi izen dira.",
+     "Hominizazioa prozesu kulturala da; humanizazioa, prozesu biologikoa.",
+     "Hominizazioa pertsona bakoitzari gertatzen zaio; humanizazioa, espezieari."
     ],
     "a": 0,
     "fb": "Hominizazioa biologikoa da eta humanizazioa kulturala."
+   },
+   {
+    "q": "Hiru pertsonak azaltzen dute nondik ateratzen duten gizakiaz diotena. Batek: «Jainkoak errebelatu du». Beste batek: «Argudio honek eusten dio». Beste batek: «Behatuz egiaztatu da». Zein ikuspegi dira, hurrenez hurren?",
+    "o": [
+     "Erlijiosoa, zientifikoa eta filosofikoa.",
+     "Erlijiosoa, filosofikoa eta zientifikoa.",
+     "Filosofikoa, erlijiosoa eta zientifikoa.",
+     "Zientifikoa, filosofikoa eta erlijiosoa."
+    ],
+    "a": 1,
+    "fb": "Ikuspegi erlijiosoa fedean eta errebelazio batean oinarritzen da; filosofikoa, arrazoian eta argudioetan; zientifikoa, behaketan eta esperimentuan."
+   },
+   {
+    "q": "Azterketa bat gainditu ez, eta hau pentsatzen duzu: «Nota jada ez dago nire esku; nola erreakzionatzen dudan, bai». Estoikoen zein ideia da?",
+    "o": [
+     "Betiereko itzulera.",
+     "Jainkoaren grazia.",
+     "Boterearen nahimena.",
+     "Barne-askatasuna."
+    ],
+    "a": 3,
+    "fb": "Estoikoentzat, gure esku dagoenak bakarrik du garrantzia: zer pentsatzen dugun eta nola erreakzionatzen dugun. Hori inork ezin digu kendu."
+   },
+   {
+    "q": "Zer defendatzen du Luterok sola fide esapidearekin?",
+    "o": [
+     "Fedeak salbatzen gaituela, ez obra onek, ezta Elizak ere.",
+     "Fedea eta arrazoia beti egia berera iristen direla.",
+     "Elizak bakarrik irakur eta azal dezakeela Biblia.",
+     "Gizakiak bere burua bakarrik salbatzen duela, Jainkoaren laguntzarik gabe."
+    ],
+    "a": 0,
+    "fb": "Sola fide esapideak «fedea bakarrik» esan nahi du. Luterorentzat, sinestun bakoitza bakarrik dago Jainkoaren aurrean, eta bere kabuz irakurtzen du Biblia."
+   },
+   {
+    "q": "Pico della Mirandolarentzat, gizakiok «erdian» gaude. Zer esan nahi du?",
+    "o": [
+     "Unibertsoaren erdian bizi garela, eta dena gure inguruan biratzen dela.",
+     "Muturrak saihestu behar direla, Aristotelesek irakasten duen bezala.",
+     "Jainkotiarra denerantz igo gaitezkeela, edo animaliena denerantz jaitsi.",
+     "Erdi gorputz eta erdi arima garela, zati berdinetan."
+    ],
+    "a": 2,
+    "fb": "Picorentzat ez gara eginda jaiotzen: guk aukeratzen dugu zer bihurtu. Hor ikusten du humanismoak gizakiaren duintasuna."
+   },
+   {
+    "q": "Spinozaren arabera, zergatik uste dugu askatasunez aukeratzen dugula zer nahi dugun?",
+    "o": [
+     "Gure arima naturaren legeetatik kanpo geratzen delako.",
+     "Gure desirak ezagutzen ditugulako, baina ez haien kausak.",
+     "Betebeharrak aske garela suposatzea eskatzen digulako.",
+     "Jainkoak aske sortu gintuelako, gero epaitu ahal izateko."
+    ],
+    "a": 1,
+    "fb": "Spinozaren determinismoa da: badakigu zer nahi dugun, baina ez zergatik nahi dugun, eta horregatik uste dugu aske garela."
+   },
+   {
+    "q": "Noiz da aske pertsona bat, Spinozaren arabera?",
+    "o": [
+     "Sentitzen duenaren kausak arrazoiaren bidez ulertzen dituenean.",
+     "Une bakoitzean gogoen duena egiten duenean.",
+     "Aukeratzen duenean, inolako kausak bere erabakian eraginik izan gabe.",
+     "Besteengandik jasotako balioekin hausten duenean."
+    ],
+    "a": 0,
+    "fb": "Sentitzen duena zergatik sentitzen duen ulertzen duenak hura jasateari uzten dio, eta bere kabuz jarduten hasten da. Spinozarentzat, kausarik gabe aukeratzea ezinezkoa da."
+   },
+   {
+    "q": "Zergatik ez dira gauza bera Comteren positibismoa eta ateismoa?",
+    "o": [
+     "Errebelazioa onartzen duelako zientzia iristen ez den lekuan.",
+     "Esperimentuen bidez frogatzen duelako Jainkoa existitzen dela.",
+     "Gizartea bakarrik aztertzen duelako, ez natura.",
+     "Jainkoari buruzko galdera alde batera uzten duelako, erantzun gabe."
+    ],
+    "a": 3,
+    "fb": "Positibistarentzat, galdera hori ezin da egiaztatu. Ateoak, aldiz, erantzun egiten dio: Jainkoa ez dela existitzen dio."
+   },
+   {
+    "q": "Norbaitek hau dio: «Beti egon dira aberatsak eta pobreak; naturala da, eta ezin da aldatu». Nola deituko lioke Marxek ideia horri?",
+    "o": [
+     "Alienazioa.",
+     "Ideologia.",
+     "Nihilismoa.",
+     "Panteismoa."
+    ],
+    "a": 1,
+    "fb": "Ideologiak zapalkuntza aldatu ezin den gauza natural gisa erakusten du. Marxentzat, gizartea antolatuta dagoen moduatik sortzen da."
+   },
+   {
+    "q": "Zer esan nahi du Freudentzat nia bere etxeko jabe ez izateak?",
+    "o": [
+     "Gizarteak erabakitzen duela gure ordez non eta nola bizi.",
+     "Gorputza gogoak mugitu ezin duen makina bat dela.",
+     "Konturatzen ez garen desirek mugitzen gaituztela.",
+     "Jainkoak guk baino hobeto ezagutzen dituela gure pentsamenduak."
+    ],
+    "a": 2,
+    "fb": "Freudentzat, gogoaren zatirik handiena inkontzientea da. Kontzientzia eta arrazoia jada ez dira erdigunea, Descartesentzat ziren bezala."
+   },
+   {
+    "q": "Freudek «ilusio» deitzen dio erlijioari. Zer esan nahi du hitz horrekin?",
+    "o": [
+     "Zientziak jada ezeztatu duen akats bat dela.",
+     "Boteretsuek asmatu zutela, hobeto agintzeko.",
+     "Herri guztietan errepikatzen den amets bat dela.",
+     "Babestuta sentitzeko desiratik sortzen dela."
+    ],
+    "a": 3,
+    "fb": "Ilusioa eta akatsa ez dira gauza bera: hitzak sinesmena nondik ateratzen den esaten du, ez faltsua den ala ez."
+   },
+   {
+    "q": "Zer dago gaizki «espezieak mutazioa izan zuen, behar zuelako» esaldian?",
+    "o": [
+     "Mutazioak ausaz gertatzen dira, ez beharragatik.",
+     "Espezieak ez dira aldatzen: beti izan dira berdinak.",
+     "Mutazioek beti egiten dute kalte, inoiz ez dute laguntzen.",
+     "Ezaugarriak ez dira heredatzen: erabiliz lortzen dira."
+    ],
+    "a": 0,
+    "fb": "Mutazioa ausazkoa da. Ausazkoa ez dena hautespen naturala da: bizitzen eta kumeak izaten laguntzen duten aldaketak gehiago zabaltzen dira."
+   },
+   {
+    "q": "«Naturan indartsuenak irabazten du; horregatik, bidezkoa da indartsuenak agintzea.» Zein akats dago hor?",
+    "o": [
+     "Heredatzen dena eta ikasten dena nahasten ditu.",
+     "Gainerako kulturak norberarenetik epaitzen ditu.",
+     "Zer den esatetik zer izan behar duen esatera pasatzen da.",
+     "Uste du animaliek guk bezala erabaki dezaketela."
+    ],
+    "a": 2,
+    "fb": "Zerbait naturala izatea ez da nahikoa ona izateko. Falazia naturalista deitu ohi zaio, eta horretan erortzen da sozialdarwinismoa."
    }
   ]
  },
@@ -3009,10 +3141,10 @@ const QUIZZES = {
    {
     "q": "Arrazionalismoak dio ezagutzaren iturri nagusia hau dela:…",
     "o": [
-     "esperientzia sentigarria.",
-     "arrazoia, eta jaiotzatiko ideiak ere badaude.",
-     "tradizioa.",
-     "errebelazio erlijiosoa."
+     "zentzumenek ematen diguten esperientzia.",
+     "arrazoia, gainera jaiotzatiko ideiak dituena.",
+     "zaharrengandik jasotzen dugun tradizioa.",
+     "testu sakratuek jasotzen duten errebelazioa."
     ],
     "a": 1,
     "fb": "Arrazionalismoa (Descartes): arrazoia da iturri nagusia eta jaiotzatiko ideiak existitzen dira."
@@ -3021,9 +3153,9 @@ const QUIZZES = {
     "q": "Enpirismoaren arabera, gogoa jaiotzean hau da:…",
     "o": [
      "«tabula rasa» bat, esperientziak betetzen doana.",
-     "jaiotzatiko ideien biltegi bat.",
-     "ezer ezagutzeko gai ez dena.",
-     "animalienaren berdina."
+     "gogoratuz joan behar diren jaiotzatiko ideien biltegi bat.",
+     "ezer ezagutzeko gai ez dena, arrazoitzen ikasi arte.",
+     "animalienaren berdina, haiek senak baino ez baitituzte."
     ],
     "a": 0,
     "fb": "Enpirismoa (Locke, Hume): tabula rasa; ezagutza oro esperientziatik dator."
@@ -3031,10 +3163,10 @@ const QUIZZES = {
    {
     "q": "Zer proposatu zuen Kantek (kritizismoa) arrazionalismoaren eta enpirismoaren aurrean?",
     "o": [
-     "Biak erabat baztertzea.",
-     "Esperientziak soilik balio duela.",
-     "Sintesi bat: esperientziaren datuekin eta arrazoiaren egiturekin ezagutzen dugu.",
-     "Arrazoi hutsak soilik balio duela."
+     "Biak erabat baztertzea eta federa itzultzea.",
+     "Esperientziak bakarrik balio duela: arrazoiak ez duela berezko ezer ekartzen.",
+     "Sintesi bat: esperientziak datuak ematen ditu, eta arrazoiak ordenatu egiten ditu.",
+     "Arrazoi hutsak bakarrik balio duela, zentzumenek beti engainatzen gaituztelako."
     ],
     "a": 2,
     "fb": "Kant: ezagutzaren materia esperientziatik dator; forma subjektuak jartzen du."
@@ -3042,10 +3174,10 @@ const QUIZZES = {
    {
     "q": "Zer dira «jaiotzatiko ideiak»?",
     "o": [
-     "Eskolan ikasitako ideiak.",
-     "Arrazoiak jaiotzatik izango lituzkeen ideiak; enpirismoak ukatu egiten ditu.",
-     "Beti faltsuak diren ideiak.",
-     "Zentzumenetatik datozen ideiak."
+     "Eskolako lehen urteetan ikasitako ideiak.",
+     "Arrazoiak jaiotzean jada izango lituzkeen ideiak.",
+     "Esperientziak azkenean zuzentzen dituen ideia faltsuak.",
+     "Zentzumenen bidez iristen zaizkigun ideiak."
     ],
     "a": 1,
     "fb": "Jaiotzatiko ideiak: arrazionalismoak defendatuak, enpirismoak ukatuak."
@@ -3053,10 +3185,10 @@ const QUIZZES = {
    {
     "q": "Zerk bereizten du «egia-ostea»?",
     "o": [
-     "Gertaerek emozioek baino gehiago pisatzen dutela.",
-     "Emozioek eta uste pertsonalek gertaerek baino gehiago pisatzen dutela iritzia osatzean.",
-     "Gezurra jada existitzen ez dela.",
-     "Zientziak beti asmatzen duela."
+     "Gertaerek emozioek eta sinesmenek baino gehiago pisatzen dutela.",
+     "Emozioek eta sinesmenek gertaerek baino gehiago pisatzen dutela.",
+     "Gezurra jada ez dela existitzen, dena egiazta daitekeelako.",
+     "Zientziak beti asmatzen duela, eta inor ez dela hura eztabaidatzera ausartzen."
     ],
     "a": 1,
     "fb": "Egia-ostea: emozioek eta usteek gertaera objektiboek baino gehiago pisatzen dute."
@@ -3064,10 +3196,10 @@ const QUIZZES = {
    {
     "q": "Egia «korrespondentzia» gisa dioenez, egiazkoa da…",
     "o": [
-     "dagoeneko dakidanarekin bat datorrena.",
-     "errealitatearekin, gertaerekin bat datorrena.",
-     "gehiengoak sinesten duena.",
-     "ondo sentiarazten nauena."
+     "nik lehendik nekienarekin bat datorrena.",
+     "gertaerekin bat datorrena.",
+     "jende gehienak sinesten duena.",
+     "praktikan jartzean baliagarria gertatzen dena."
     ],
     "a": 1,
     "fb": "Egia korrespondentzia gisa: baieztatzen denaren eta errealitatearen arteko bat-etortzea."
@@ -3075,10 +3207,10 @@ const QUIZZES = {
    {
     "q": "Zientzian, hipotesi bat hau da:…",
     "o": [
-     "dagoeneko frogatutako lege bat.",
-     "arazo bati emandako behin-behineko erantzun bat, egiaztatu ahal izan behar dena.",
-     "garrantzirik gabeko iritzi bat.",
-     "errebelatutako egia bat."
+     "jada frogatutako lege bat, inork eztabaidatu ezin duena.",
+     "behin-behineko erantzun bat, egiaztatu ahal izan behar dena.",
+     "egiaztatu beharrik ez dagoen iritzi pertsonal bat.",
+     "agintari batek esaten duelako onartzen den egia bat."
     ],
     "a": 1,
     "fb": "Hipotesia: esperientziarekin probatzen den behin-behineko erantzuna."
@@ -3086,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "Popperren arabera, teoria bat zientifikoa da baldin eta…",
     "o": [
-     "inork ezin badu eztabaidatu.",
-     "probatu ahal bada eta, printzipioz, errefusatu (ezeztatu) ahal bada.",
-     "zientzialari askok sinesten badute.",
-     "oso zaharra bada."
+     "hain frogatuta badago, ezen inork ezin baitu eztabaidatu.",
+     "probatu ahal bada eta ezeztatu ahal bada.",
+     "bere garaiko ia zientzialari guztiek onartzen badute.",
+     "gerta daitekeen edozer azaltzen badu."
     ],
     "a": 1,
     "fb": "Ezeztatze-irizpidea (Popper): zientifikoa dena probapean jarri ahal izan behar da eta, printzipioz, errefusatu."
@@ -3098,9 +3230,9 @@ const QUIZZES = {
     "q": "Zer da baieztapen-alborapena?",
     "o": [
      "Gure ideiak baieztatzen dituena bilatzeko eta sinesteko joera.",
-     "Edozein datu onartzea.",
-     "Guztiaz zalantza egitea.",
-     "Sarritan iritziz aldatzea."
+     "Edozein datu onartzea, datorren lekutik datorrela.",
+     "Denaz zalantza egitea, baita ongi frogatuta dagoenaz ere.",
+     "Iritziz aldatzea, kontrako datu berri bat agertzen den bakoitzean."
     ],
     "a": 0,
     "fb": "Baieztapen-alborapenak dagoeneko sinesten duguna indartzen du."
@@ -3230,10 +3362,10 @@ const QUIZZES = {
    {
     "q": "«Gogamen-gorputz arazoak» honetaz galdetzen du…",
     "o": [
-     "nola zaindu gorputza.",
+     "gorputza nola zaindu, gogamenak hobeto funtziona dezan.",
      "fisikoaren (garuna) eta mentalaren (kontzientzia) arteko harremanaz.",
-     "unibertsoaren jatorriaz.",
-     "Jainkoaren existentzia."
+     "garunaren zein atal arduratzen den gorputzaren mugimendu bakoitzaz.",
+     "gizakion gorputza beste animalia batzuenetik datorren."
     ],
     "a": 1,
     "fb": "Materiala eta mentala nola erlazionatzen diren da kontua."
@@ -3241,10 +3373,10 @@ const QUIZZES = {
    {
     "q": "Dualismoak dio gizakia dela…",
     "o": [
-     "gorputza soilik.",
-     "bi errealitate: gorputza (materiala) eta gogamena/arima (immateriala).",
-     "gogamena soilik.",
-     "makina bat."
+     "gorputza bakarrik: gogamena deitzen dioguna garunaren jarduera da.",
+     "bi errealitate desberdin: gorputza eta gogamena edo arima.",
+     "gogamena bakarrik: gorputza hark sortzen duen itxura bat da.",
+     "makina bat, barruan pentsatzen edo sentitzen duen ezer gabe."
     ],
     "a": 1,
     "fb": "Dualismoa (Platon, Descartes): gorputza eta arima/gogamena errealitate bereiziak dira."
@@ -3252,10 +3384,10 @@ const QUIZZES = {
    {
     "q": "Descartesen, gogamena da…",
     "o": [
-     "gorputzaren zati bat.",
-     "«res cogitans», pentsatzen duen gauza, gorputzetik bereizia (res extensa).",
-     "ilusio bat.",
-     "garuna besterik gabe."
+     "gorputzaren beste atal bat, bihotza edo birikak bezala.",
+     "pentsatzen duen gauza bat (res cogitans), gorputzetik bereizia.",
+     "ilusio bat: haren bila hasita, pertzepzio solteak baino ez dira agertzen.",
+     "gorputzaren forma, gorputza hiltzean hiltzen dena."
     ],
     "a": 1,
     "fb": "Descartesek res cogitans (gogamena) res extensatik (gorputza) bereizten du."
@@ -3263,10 +3395,10 @@ const QUIZZES = {
    {
     "q": "Monismo materialistak dio…",
     "o": [
-     "arima soilik existitzen dela.",
+     "arima bakarrik existitzen dela; gorputza haren itxura bat da.",
      "materia soilik existitzen dela; gogamena garunaren jarduera da.",
-     "gogamena eta gorputza mundu bereiziak direla.",
-     "ezer ez dela existitzen."
+     "gogamena eta gorputza elkar ukitzen ez duten bi mundu bereizi direla.",
+     "materia existitzen dela, baina gogamenak hura gabe bizitzen jarrai dezakeela."
     ],
     "a": 1,
     "fb": "Materialismoarentzat ez dago arima bereizirik: mentala garun-jarduera da."
@@ -3274,10 +3406,10 @@ const QUIZZES = {
    {
     "q": "«Makinako mamua» esapideak (Ryle) kritikatzen du…",
     "o": [
-     "materialismoa.",
+     "materialismo modernoa.",
      "gogamen-gorputz dualismoa.",
-     "zientzia.",
-     "enpirismoa."
+     "zientzian jarritako konfiantza.",
+     "Lockeren enpirismoa."
     ],
     "a": 1,
     "fb": "Rylek dualismoa irrigarri uzten du: ez dago gorputza gidatzen duen «ni» immaterialik."
@@ -3286,9 +3418,9 @@ const QUIZZES = {
     "q": "Aristotelesen, gizakia da…",
     "o": [
      "animalia arrazionala eta politikoa (zoon politikon).",
-     "gorputzera eroritako arima bat.",
-     "makina pentsatzaile bat.",
-     "borondate hutsa."
+     "bere kartzela den gorputz batean eroritako arima bat.",
+     "pentsatzen duen eta bere senei obeditzen dien makina bat.",
+     "bere balioak sortzen dituen borondate bat."
     ],
     "a": 0,
     "fb": "Aristoteles: komunitatean soilik gauzatzen den animalia arrazionala (animalia politikoa)."
@@ -3296,10 +3428,10 @@ const QUIZZES = {
    {
     "q": "«Existentzia esentziaren aurretik doa» honako honen tesia da…",
     "o": [
-     "Platon.",
+     "Platonen idealismoarena.",
      "Sartreren existentzialismoarena.",
-     "Descartes.",
-     "kristautasunarena."
+     "Descartesen arrazionalismoarena.",
+     "san Agustinen kristautasunarena."
     ],
     "a": 1,
     "fb": "Sartre: ez dago giza natura finkorik; gure aukerekin egiten gara."
@@ -3307,10 +3439,10 @@ const QUIZZES = {
    {
     "q": "Marxentzat, gizakia definitzen duena da…",
     "o": [
-     "arima hilezkorra.",
-     "lana eta gizarte-harremanak (izaki soziala).",
-     "arrazoi hutsa.",
-     "sena."
+     "Jainkoak eman dion arima hilezkorra.",
+     "lana eta gizarte-harremanak.",
+     "arrazoi hutsa, garai guztietan berdina.",
+     "kontrolatu ezin dituen senak."
     ],
     "a": 1,
     "fb": "Marx: izaki sozialak gara, lanak eta produkzio-harremanek definitzen gaituzte."
@@ -3318,7 +3450,7 @@ const QUIZZES = {
    {
     "q": "«Ez da emakume jaiotzen, egiten da» honako honen esaldia da…",
     "o": [
-     "Nietzscherena.",
+     "Friedrich Nietzscherena.",
      "Simone de Beauvoirrena.",
      "Kantena.",
      "Aristotelesena."
@@ -3329,10 +3461,10 @@ const QUIZZES = {
    {
     "q": "«Teseoren ontziak» honako arazo hau ilustratzen du…",
     "o": [
-     "Jainkoaren existentzia.",
+     "Jainkoaren existentzia eta munduarekin duen harremana.",
      "aldaketaren bidezko identitate pertsonala.",
-     "hizkuntzaren jatorria.",
-     "askatasuna."
+     "hizkuntzaren jatorria giza espeziean.",
+     "askatasuna, guk aukeratu ez ditugun lege batzuen aurrean."
     ],
     "a": 1,
     "fb": "Pieza guztiak aldatzen badira, berbera izaten jarraitzen al du? Identitatearen arazoa da."
@@ -9664,6 +9796,61 @@ const QUIZZES = {
     ],
     "a": 3,
     "fb": "Adorea koldarkeriaren (gabezia) eta zuhurtziagabekeriaren (gehiegikeria) arteko erdibidea da."
+   },
+   {
+    "q": "Zer galdetzen du Nietzschek moralari buruz?",
+    "o": [
+     "Zein arau nahi izan lezakeen mundu guztiak lege unibertsal gisa.",
+     "Zein ekintzak ematen dien zoriontasun gehien pertsona gehienei.",
+     "Nondik datozen balioak eta nori komeni zaizkion.",
+     "Zein den bi muturren arteko erdibidea kasu bakoitzean."
+    ],
+    "a": 2,
+    "fb": "Ez du beste arau bat proposatzen: jasotako moralaz susmoa hartzen du, eta haren jatorria ikertzen. Horregatik deitzen zaio «susmoaren maisu»."
+   },
+   {
+    "q": "Nietzschek deskribatzen duen jaunen moralean, zer esan nahi du «txar» hitzak?",
+    "o": [
+     "Jainkoaren agindu bati men egiten ez diona.",
+     "Behe-mailakoa, ahula, haiek bezalakoa ez dena.",
+     "Pertsona errugabe bati kalte egiten diona.",
+     "Inork lege unibertsal gisa nahi izan ezin duena."
+    ],
+    "a": 1,
+    "fb": "Jaunek «ona» deitzen diote beraiek direnari. «Txarra» haren kontrakoa baino ez da, eta gero dator, ia bidenabar."
+   },
+   {
+    "q": "Norbaitek ez du lortzen talde batean sartzea, eta hau dio: «Hobe. Lehiatzen direnak jende txarra dira». Nietzscheren zein ideia erakusten du?",
+    "o": [
+     "Gaingizakia, balio berriak bere kabuz sortzen dituena.",
+     "Balioen transmutazioa, bizitzari bai esaten diona.",
+     "Jaunen morala, inori begiratu gabe bere burua baieztatzen duena.",
+     "Erresumina, judizio moral bihurtzen dena."
+    ],
+    "a": 3,
+    "fb": "Ez du soilik esaten mahatsak berde daudela, Esoporen azeriak bezala: gaiztoak deitzen die berak izan ezin duena dutenei."
+   },
+   {
+    "q": "Zer esan nahi du Nietzschek «Jainkoa hil da» esaldiarekin?",
+    "o": [
+     "Balioei eusten zien fedeak indarra galdu duela.",
+     "Berak argudioen bidez frogatu duela Jainkoa ez dela existitzen.",
+     "Bere garaiko Elizak jada ez duela apaizik.",
+     "Jada edozer egin dezakegula, inorengan pentsatu gabe."
+    ],
+    "a": 0,
+    "fb": "Ez da Jainkoaren existentziari buruzko froga bat. Balio batzuei zer gertatzen zaien dio, haiei eusten zien fedea desagertzen denean."
+   },
+   {
+    "q": "Zer da nihilismoa Nietzscherentzat?",
+    "o": [
+     "Pertsona aske orok iritsi behar duen helmuga.",
+     "Antzinaroko jaunen morala.",
+     "Balioak sortzeko zeharkatu beharreko krisi bat.",
+     "Argudio onekin zuzentzen den akats logiko bat."
+    ],
+    "a": 2,
+    "fb": "Nihilismoan, badirudi ezerk ez duela ezer balio. Nietzscherentzat krisi bat da, ez helmuga: irtenbidea bizitzari «bai» esaten dioten balioak sortzea da."
    }
   ]
  },
