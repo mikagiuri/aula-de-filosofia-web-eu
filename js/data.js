@@ -1823,8 +1823,8 @@ const QUIZZES = {
     "q": "Zer galdetu zuen Susan Moller Okinek 1999an kulturaniztasunari buruz?",
     "o": [
      "Ea garestiegia ote zen Estatuentzat.",
-     "Ea txarra ote zen emakumeentzat, talde bat aitortzeak haren barruan bizi direnak zapaltzen dituzten ohiturak babes ditzakeelako.",
-     "Ea etorkinei bakarrik aplikatu behar ote zitzaien.",
+     "Ea txarra ote zen aitortutako taldeetako emakumeentzat.",
+     "Ea etorri berri diren etorkinei bakarrik aplikatu behar ote zitzaien.",
      "Ea gutxiengoen hizkuntzek desagertu behar ote zuten."
     ],
     "a": 1,
@@ -1844,9 +1844,9 @@ const QUIZZES = {
    {
     "q": "Zerk bereizten du emozio bat aldarte batetik?",
     "o": [
-     "Emozioa laburra eta bizia da, eta objektu bat du; aldarteak gehiago irauten du, lausoa da, eta ez dakigu beti zergatik den.",
+     "Emozioak objektu bat du; aldarteak gehiago irauten du, eta lausoa da.",
      "Ez dago alderik: sinonimoak dira.",
-     "Emozioak urteak irauten ditu, eta aldarteak, segundoak.",
+     "Emozioak urteak irauten du eta lausoa da; aldarteak, segundo batzuk bakarrik.",
      "Aldarteak beti du objektu argi bat."
     ],
     "a": 0,
@@ -1866,8 +1866,8 @@ const QUIZZES = {
    {
     "q": "Zer eragotzi zion Walter Cannonek Jamesi 1927an?",
     "o": [
-     "Emozio guztiak ikasiak direla.",
-     "Oso antzekoak diren gorputz-aldaketak emozio desberdinekin batera agertzen direla, beldurrarekin eta haserrearekin, adibidez.",
+     "Emozioak ikasi egiten direla: kultura bakoitzak bereak irakasten ditu.",
+     "Emozio desberdinek oso antzeko gorputz-aldaketak dituztela.",
      "Animaliek bakarrik dituztela emozioak.",
      "Emozioak ezin direla hezi."
     ],
@@ -1878,7 +1878,7 @@ const QUIZZES = {
     "q": "Zer defendatu zuen Paul Ekmanek kultura askotako pertsonei aurpegien argazkiak erakutsi ondoren?",
     "o": [
      "Kultura bakoitzak emozio guztiz desberdinak dituela.",
-     "Oinarrizko emozio unibertsal batzuk badirela: poza, tristura, beldurra, haserrea, nazka eta ustekabea.",
+     "Oinarrizko emozio unibertsalak badirela, beldurra, haserrea edo poza adibidez.",
      "Garunak eraikitzen dituela emozioak hizkuntza bakoitzeko kontzeptuekin.",
      "Aurpegiek ez dutela emoziorik adierazten."
     ],
@@ -1888,7 +1888,7 @@ const QUIZZES = {
    {
     "q": "Emozioek balioespenak badituzte, Martha Nussbaumek dioen bezala, zer ondorioztatzen da?",
     "o": [
-     "Inoiz ez dutela huts egiten.",
+     "Inoiz ez dutela huts egiten, inork ezin duelako aukeratu une bakoitzean zer sentitu.",
      "Zuzenak edo okerrak izan daitezkeela, eta zuzendu eta hezi egin daitezkeela.",
      "Ez direla pentsatzen dugunaren menpe.",
      "Helduek bakarrik dituztela."
@@ -1916,8 +1916,8 @@ const QUIZZES = {
    {
     "q": "Loftusen eta Palmerren esperimentuan (1974), zer aldatu zen «talka egin zuten» galdetzean, «elkar ukitu zuten» galdetu beharrean?",
     "o": [
-     "Ezer ez: denek gauza bera gogoratu zuten.",
-     "Abiadura handiagoa kalkulatu zuten, eta bikoitza baino gehiagok «gogoratzen» zituen bideoan ageri ez ziren kristal hautsiak.",
+     "Ezer ez: denek abiadura berbera eta kalte berberak gogoratu zituzten beti.",
+     "Abiadura handiagoa eman zuten, eta jende gehiagok «gogoratu» zituen kristal hautsiak.",
      "Bideoa erabat ahaztu zuten.",
      "Erantzuteari uko egin zioten."
     ],
@@ -1927,8 +1927,8 @@ const QUIZZES = {
    {
     "q": "Zer aztertu zuen Frederic Bartlettek «Mamuen gerra» kontakizunarekin?",
     "o": [
-     "Eskemen bidez gogoratzen dugula: bertsio bakoitza laburragoa zen eta ezagun zitzaienaren antzekoagoa.",
-     "Herri indigenen kontakizunak ezinezkoak direla gogoratzen.",
+     "Eskemekin gogoratzen dugula: kontakizuna ezagun zaigunera hurbiltzen dugu.",
+     "Beste kultura batzuetako kontakizunak ezinezkoak direla gogoratzen.",
      "Oroimena denborarekin hobetzen dela.",
      "Ikasle ingelesek ez dutela irakurtzen."
     ],
@@ -1939,9 +1939,9 @@ const QUIZZES = {
     "q": "Zer defendatzen du errealismo kritikoak pertzepzioaren eta oroimenaren hutsegiteen aurrean?",
     "o": [
      "Ezin dugula ezer ezagutu.",
-     "Errealitatera dugun sarbidea partziala eta zuzengarria dela, eta kanpoko egiaztapena behar dela.",
+     "Errealitatea zati batean ezagutzen dugula, eta kanpotik egiaztatu behar dela.",
      "Nahikoa dela lekukoa oso ziur egotea.",
-     "Oroimena bakarrik dela fidagarria, ez pertzepzioa."
+     "Pertzepzioak engainatu egiten duela, baina oroimenak gertaerak izan ziren bezala gordetzen dituela."
     ],
     "a": 1,
     "fb": "Beste lekuko batzuk, dokumentuak eta tresnak: oroitzapenaren segurtasunak ez du haren zehaztasuna bermatzen."
@@ -1950,9 +1950,9 @@ const QUIZZES = {
     "q": "Zergatik da oximoron bat «gertaera alternatiboak» adierazpena?",
     "o": [
      "Gertaera baten interpretazio alternatiboak egon daitezkeelako, baina ez gertaera alternatiboak.",
-     "Gertaerak existitzen ez direlako.",
-     "Kazetari batek asmatu zuelako.",
-     "Gertaera guztiak faltsuak direlako."
+     "Gertaerak existitzen ez direlako: interpretazioak bakarrik daude, eta denek berdin balio dute.",
+     "Gertaera batek gertaera izateari uzten diolako jende gehienak sinesten ez duenean.",
+     "Gertaerak zientziari dagozkiolako eta alternatibak politikari."
     ],
     "a": 0,
     "fb": "Talde bakoitzak «bere» gertaerak baditu, desadostasunerako oinarri komuna falta da."
@@ -1961,7 +1961,7 @@ const QUIZZES = {
     "q": "Zer ohartarazi zuen Herbert Simonek 1971n informazioari buruz?",
     "o": [
      "Informazio ugariak arreta urria sortzen duela.",
-     "Inoiz ez dagoela informazio nahikorik.",
+     "Inoiz ez dagoela erabaki onak hartzeko adina informazio.",
      "Informazioa beti dela egiazkoa.",
      "Internetek prentsarekin amaituko zuela."
     ],
@@ -1971,8 +1971,8 @@ const QUIZZES = {
    {
     "q": "Harry Frankfurten arabera, zerk bereizten du txarlatana gezurtitik?",
     "o": [
-     "Txarlatanak beti gauza faltsuak esaten dituela.",
-     "Txarlatanari axolagabe zaiola egia; gezurtiak oraindik kontuan hartzen du, ezkutatzeko.",
+     "Txarlatanak beti esaten dituela gauza faltsuak; gezurtiak, batzuetan bakarrik.",
+     "Txarlatanari berdin zaiola egia; gezurtiak ezkutatu egiten du.",
      "Gezurtia arriskutsuagoa dela.",
      "Txarlatanak ez duela jendaurrean hitz egiten."
     ],
@@ -1983,7 +1983,7 @@ const QUIZZES = {
     "q": "Zerk bereizten du iragazki-burbuila bat oihartzun-ganbera batetik?",
     "o": [
      "Burbuila guk eraikitzen dugu; oihartzun-ganbera, algoritmo batek.",
-     "Burbuila algoritmo batek jartzen digu eta ez dakigu zer uzten duen kanpoan; oihartzun-ganbera guk eta gure taldeak eraikitzen dugu.",
+     "Burbuila algoritmo batek jartzen digu; oihartzun-ganbera, gure taldeak.",
      "Gauza bera dira.",
      "Oihartzun-ganbera irratian bakarrik dago."
     ],
@@ -2027,9 +2027,9 @@ const QUIZZES = {
     "q": "Zer deskribatzen du Matilda efektuak, Margaret W. Rossiterrek 1993an izendatu zuenak?",
     "o": [
      "Emakumeen ekarpenei ez zaiela kasurik egiten edo gizonezko lankideei egozten zaizkiela.",
-     "Emakumeek gizonek baino sari gehiago jasotzen dituztela.",
-     "Zientzialari gazteek gehiago argitaratzen dutela.",
-     "Emakumeek nahiago dutela ez ikertu."
+     "Emakume zientzialariek sari gutxiago jasotzen dituztela, gizonek baino gutxiago argitaratzen dutelako.",
+     "Zientzialari gazteek maizago aipatzen dituztela beren maisuen lanak.",
+     "Neskek zientzia-ikasketak gutxiago aukeratzen dituztela, eredurik ez dutelako."
     ],
     "a": 0,
     "fb": "Matilda Joslyn Gage sufragistaren izena darama, 1870ean jada asmakizunekin salatu baitzuen."
@@ -2038,8 +2038,8 @@ const QUIZZES = {
     "q": "Zer erakutsi zuen Moss-Racusinen esperimentuak (2012) «John» eta «Jennifer» izenetako curriculumarekin?",
     "o": [
      "Biak berdin baloratu zituztela.",
-     "«John» gaitasun handiagokotzat jo zutela eta soldata handiagoa eskaini ziotela, curriculuma berdin-berdina izanik.",
-     "Irakasle gizonek bakarrik diskriminatzen zutela.",
+     "«John» gaituagotzat jo zutela, curriculum bera izanik.",
+     "Irakasle gizonezkoek bakarrik baloratu zutela okerrago «Jennifer».",
      "«Jennifer»ek eskaintza gehiago jaso zituela."
     ],
     "a": 1,
@@ -2076,8 +2076,8 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten da ikasketa automatikoa AA sinbolikotik?",
     "o": [
-     "Ikasketa automatikoak eskuz idazten ditu arauak.",
-     "AA sinbolikoak eskuz idazten ditu arauak; ikasketa automatikoak bere parametroak doitzen ditu adibideetatik abiatuta.",
+     "Automatikoak eskuz idatzitako arauak erabiltzen ditu; sinbolikoak adibideetatik ikasten du.",
+     "Sinbolikoak eskuz idatzitako arauak erabiltzen ditu; automatikoak adibideetatik ikasten du.",
      "Gauza bera dira, bi izenekin.",
      "AA sinbolikoak xakean bakarrik jokatzen du."
     ],
@@ -2087,10 +2087,10 @@ const QUIZZES = {
    {
     "q": "Zer da AA ahul edo estu bat?",
     "o": [
-     "Gaizki dabilen AA bat.",
-     "Zeregin zehatz bat ebazten duen sistema bat, batzuetan edozein pertsonak baino hobeto.",
-     "Giza zeregin intelektual oro egiteko gai den AA bat.",
-     "Robot txiki bat."
+     "Datu gutxirekin trebatu delako huts asko egiten duen AA bat.",
+     "Zeregin zehatz bat ebazten duen sistema bat, batzuetan inork baino hobeto.",
+     "Gizakion edozein zeregin intelektual egiteko gai den AA bat, baina motelago.",
+     "Aginduak bete eta datuetatik inoiz ikasten ez duen programa bat."
     ],
     "a": 1,
     "fb": "Aditu gehienen ustez, dagoen AA guztia estua da."
@@ -2098,10 +2098,10 @@ const QUIZZES = {
    {
     "q": "Zeri deitu zion Vernor Vingek «singularitate teknologikoa» (1993)?",
     "o": [
-     "Adimen-leherketa baten ondoren, gure aurreikuspenek balio izateari utziko lioketen puntuari.",
-     "Lehen ordenagailu pertsonalari.",
-     "Programazio-akats bakar bati.",
-     "AAren debekuari."
+     "Adimen-leherketa batek aurreikuspen oro eragotziko lukeen puntuari.",
+     "Ordenagailuak munduko etxe guztietara iritsi ziren egunari.",
+     "Sistema guztiei batera huts eragingo liekeen programazio-akatsari.",
+     "Herrialde guztiek azkenean AA debekatzea adostuko luketen uneari."
     ],
     "a": 0,
     "fb": "I. J. Gooden arrazoibidetik abiatzen zen (1965); Kurzweilek data jarri zion: 2045 inguruan."
@@ -2109,10 +2109,10 @@ const QUIZZES = {
    {
     "q": "Zer argitu nahi du Nick Bostromen klipak egiten dituen AAren adibideak?",
     "o": [
-     "Makinek gizakiak gorrotatzen dituztela.",
-     "Arriskua oso gaitasun handiko AA bat litzatekeela, haren helburuak gureekin bat etorriko ez balira.",
-     "Klipak arriskutsuak direla.",
-     "AAk ezer ezingo duela inoiz fabrikatu."
+     "Makina adimendun batek sortu zuten gizakiak gorrotatuko lituzkeela azkenean.",
+     "Arriskua gureak ez diren helburuak dituen AA oso gai bat litzatekeela.",
+     "Etorkizuneko lantegiek inork behar ez dituen gauzak ekoitziko dituztela.",
+     "AA batek inoiz ez duela eskulan bat ondo egingo giza laguntzarik gabe."
     ],
     "a": 1,
     "fb": "Kontrolaren edo lerrokatzearen arazoa da (Superintelligence, 2014)."
@@ -2126,8 +2126,8 @@ const QUIZZES = {
    {
     "q": "Zer da alborapen kognitibo bat?",
     "o": [
-     "Noizean behingo nahasketa bat.",
-     "Judizioaren desbideratze sistematiko bat, ia guztiok norabide berean eta baldintza berberetan egiten duguna.",
+     "Noizean behingo oharkabetasun bat, bakoitzak bere erara egiten duena.",
+     "Judizioaren desbideratze sistematiko bat, ia guztiona.",
      "Gaizki eraikitako argudio bat.",
      "Buruko gaixotasun bat."
     ],
@@ -2159,10 +2159,10 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira alborapena eta falazia?",
     "o": [
-     "Falazia argudio baten akatsa da; alborapena, berriz, argudiorik egon aurretik jarduten duen adimenaren joera bat.",
+     "Falazia argudioaren akatsa da; alborapena, adimenaren joera bat.",
      "Gauza bera dira.",
      "Alborapena testuan dago, eta falazia hura irakurtzen duenarengan.",
-     "Falazia beti da inkontzientea, eta alborapena, nahita egina."
+     "Falazia beti inkontzientea da; alborapena, nahita egindako engainua."
     ],
     "a": 0,
     "fb": "Laburrean: falazia testuan dago; alborapena, hura idazten edo irakurtzen duenarengan."
@@ -2170,10 +2170,10 @@ const QUIZZES = {
    {
     "q": "Zer erakutsi zuen Peter Wasonek (1960) 2-4-6 segidarekin?",
     "o": [
-     "Ia guztiek beren hipotesia berresten zuten segidak probatzen zituztela, eta ia inork ez hura gezurta zezakeen bat.",
+     "Ia inork ez zuela bere hipotesia gezurtatuko zuen segidarik bilatzen.",
      "Inork ez dakiela biko saltoka batzen.",
      "Araua «zenbaki bikoitiak» zela.",
-     "Matematikak alborapenik gabeak direla."
+     "Matematikan ez dagoela alborapenik: denek aurkitu zuten araua."
     ],
     "a": 0,
     "fb": "Berrespen-alborapena da. Araua «edozein segida gorakor» zen."
@@ -2181,10 +2181,10 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen du Gerd Gigerenzerrek heuristikoei buruz?",
     "o": [
-     "Beti direla irrazionalak.",
-     "Asko beren ingurunean arrazionalak direla: arau azkar eta xumeak, kalkulu korapilatsu batek bezainbeste edo gehiago asmatzen dutenak.",
-     "Erabat ezabatu behar direla.",
-     "Haurrek bakarrik erabiltzen dituztela."
+     "Beti direla irrazionalak eta akatsak egitera bakarrik garamatzatela.",
+     "Asko, beren ingurunean erabilita, arrazionalak direla eta asmatu egiten dutela.",
+     "Ezabatu egin behar direla, eta kalkulu zehatzak jarri haien ordez.",
+     "Haurrek erabiltzen dituztela eta heldutan alde batera uzten direla."
     ],
     "a": 1,
     "fb": "Arazoa agertzen da lasterbidea balio duen eremutik kanpo erabiltzen denean."
@@ -2198,7 +2198,7 @@ const QUIZZES = {
    {
     "q": "Zer erantzuten dio Rosalind Hursthousek bertutearen etikak zer egin ez duela esaten dioen eragozpenari?",
     "o": [
-     "Bertute eta bizio bakoitzak jada ematen duela jarraibide bat, eta beste teoriek ere judizioa behar dutela aplikatzeko.",
+     "Bertute bakoitzak jada jarraibide bat ematen duela: izan zintzoa, ez izan ankerra.",
      "Bertutearen etikak ez duela zer egin esan beharrik.",
      "Nahikoa dela Kanten inperatiboari jarraitzea.",
      "Gehiengoari obeditu behar zaiola."
@@ -2209,10 +2209,10 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen du eragozpen situazionistak bertutearen etikaren aurka?",
     "o": [
-     "Bertuteak kulturaren arabera aldatzen direla.",
+     "Bertuteak kulturaren arabera aldatzen direla, eta batek ere ez duela denentzat balio.",
      "Izaera egonkorra agian ez dela existitzen eta egoerak mugitzen gaituela.",
-     "Bertuteak ez duela jarraibiderik ematen.",
-     "Bertuteek elkarren artean talka egiten dutela."
+     "Bertuteak ez duela jarraibide argirik ematen kasu zailetan erabakitzeko.",
+     "Bertuteek elkarrekin talka egiten dutela eta bat bakarra aukeratu behar dela."
     ],
     "a": 1,
     "fb": "Isenen eta Levinen txanponaren esperimentua (1972) edo Milgramena bezalako esperimentuetan oinarritzen da."
@@ -2220,8 +2220,8 @@ const QUIZZES = {
    {
     "q": "Nola erantzuten dio Martha Nussbaumek bertuteen kultura-erlatibotasunaren eragozpenari?",
     "o": [
-     "Kultura guztiek ohitura berberak dituztela.",
-     "Izenak aldatu arren, kultura guztiek esperientzia berberei aurre egin behar dietela, eta bertutea bakoitzari aurre egiteko modu zuzena dela.",
+     "Kultura guztiek, funtsean, ohitura eta arau berberak dituztela beti.",
+     "Esperientziak komunak direla, eta bertutea haiei ondo aurre egitea dela.",
      "Bertute grekoek bakarrik balio dutela.",
      "Bertutea ez dela existitzen."
     ],
@@ -2231,7 +2231,7 @@ const QUIZZES = {
    {
     "q": "Zer egiaztatu zuten Alice Isenek eta Paula Levinek 1972ko esperimentu batean?",
     "o": [
-     "Telefono-kabina batean txanpon bat aurkitu berri zuenak askoz gehiago laguntzen zuela erorritako paper batzuk biltzen.",
+     "Txanpon bat aurkitzeak ezezagun bati askoz gehiago laguntzea eragiten zuela.",
      "Pertsona bertutetsuek beti laguntzen dutela, gertatzen dena gertatzen dela.",
      "Inork ez diola ezezagun bati laguntzen.",
      "Diruak jendea berekoiago egiten duela."
@@ -2254,7 +2254,7 @@ const QUIZZES = {
     "q": "Zein dira bertute estoikoaren lau aurpegiak?",
     "o": [
      "Jakinduria praktikoa, ausardia, justizia eta neurritasuna.",
-     "Fedea, itxaropena, karitatea eta zuhurtzia.",
+     "Fedea, itxaropena, karitatea eta baita zuhurtzia ere.",
      "Aberastasuna, osasuna, ospea eta boterea.",
      "Plazera, adiskidetasuna, zientzia eta artea."
     ],
@@ -2289,7 +2289,7 @@ const QUIZZES = {
      "Betebeharragatik, eta bere ekintzak balio morala du.",
      "Betebeharraren arabera, baina bere ekintzak ez du balio moralik.",
      "Betebeharraren aurka.",
-     "Joeragatik, eta horregatik du balio moral handiagoa."
+     "Joeragatik, eta horregatik du, hain zuzen, balio moral handiagoa."
     ],
     "a": 1,
     "fb": "Betebeharragatik jokatzeak bakarrik du balio morala, egin behar dena delako."
@@ -2297,8 +2297,8 @@ const QUIZZES = {
    {
     "q": "Zer erakusten du McCloskeyren epailearen kasuak (1957)?",
     "o": [
-     "Errugabea zigortu behar dela bizitzak salbatzeko.",
-     "Betebeharraren arauak egin dezakegunaren mugak direla, ez maximizatu beharreko helburuak.",
+     "Epaile batek errugabea kondenatu behar duela, horrela bizitza gehiago salbatzen badira.",
+     "Betebeharraren arauak mugak direla, ez maximizatu beharreko helburuak.",
      "Epaileek jendetzari obeditu behar diotela.",
      "Justizia ez dela existitzen."
     ],
@@ -2321,7 +2321,7 @@ const QUIZZES = {
     "o": [
      "Haren ondorioetan, kanpotik ikusten baitira.",
      "Egiten den maximan: ez da kanpotik ikusten.",
-     "Besteen iritzian.",
+     "Besteen iritzian, ontzat ematen edo gaitzesten baitute.",
      "Ondo ateratzean."
     ],
     "a": 1,
@@ -2330,8 +2330,8 @@ const QUIZZES = {
    {
     "q": "Zer behar da arazo bat etika aplikatukoa izateko?",
     "o": [
-     "Egunkarian agertzea.",
-     "Arrazoizko desadostasun bat, informatuta dauden eta asmo oneko pertsonen artean, legeari begiratuta konpontzen ez dena.",
+     "Adituek maiz eztabaidatzea eta albisteetan sarri agertzea.",
+     "Arrazoizko desadostasuna egotea, eta legeari begiratzea nahikoa ez izatea.",
      "Legez kanpokoa izatea.",
      "Zientzialariei bakarrik eragitea."
     ],
@@ -2355,7 +2355,7 @@ const QUIZZES = {
      "Gizakiaren bizitzak Lurrean existitzen jarraitu ahal izan dezan jokatzea.",
      "Beti norberaren interesaren arabera jokatzea.",
      "Legeari salbuespenik gabe obeditzea.",
-     "Hazkunde ekonomikoa maximizatzea."
+     "Hazkundea maximizatzea, ondoren etorriko direnei aberastasun gehiago uzteko."
     ],
     "a": 0,
     "fb": "Teknika modernoak oraindik jaio ez direnei kalte egin diezaieke."
@@ -2374,8 +2374,8 @@ const QUIZZES = {
    {
     "q": "Zer ondorioztatzen du Peter Singerrek (1972) urmael batean itotzen ari den haurraren kasutik?",
     "o": [
-     "Hurbil daudenekiko bakarrik ditugula betebeharrak.",
-     "Gure diruaren zati bat ere eman beharko genukeela urruneko haurrak salbatzeko, distantziak ez baitu ezer aldatzen moralki.",
+     "Ikusi eta uki ditzakegunekiko bakarrik ditugula betebeharrak.",
+     "Urruti dauden haurrei ere lagundu beharko geniekeela.",
      "Arropak bizitza batek baino gehiago axola duela.",
      "Pobrezia ez dela arazo morala."
     ],
@@ -2402,10 +2402,10 @@ const QUIZZES = {
    {
     "q": "Zer izendatzen du aberriak?",
     "o": [
-     "Estatuaren erakunde bat.",
+     "Biztanleria bat gobernatzen duten erakundeen multzoa.",
      "Komunitate batekiko lotura afektiboa, leku batekoa izatearen sentipena.",
-     "Mapako lurralde bat.",
-     "Oinarrizko lege bat."
+     "Mapako lurralde bat, beste Estatu batzuek aitortutako mugekin.",
+     "Guztion eskubideak aitortzen dituen oinarrizko legea."
     ],
     "a": 1,
     "fb": "Maila emozionala da, juridikoaz, lurraldekoaz eta kulturalaz bestelakoa."
@@ -2425,7 +2425,7 @@ const QUIZZES = {
     "q": "Zer erakusten du euskal kulturaren kasuak, Frantzia eta Espainiaren arteko mugaren alde banatan?",
     "o": [
      "Kulturaren mugak eta politikarenak ez doazela zertan batera.",
-     "Nazio orok baduela jada bere Estatua.",
+     "Nazio orok bere Estatua lortzen duela azkenean, bere mugekin.",
      "Mugek beti hizkuntzei jarraitzen dietela.",
      "Euskal kultura ez dela existitzen Frantzian."
     ],
@@ -2446,10 +2446,10 @@ const QUIZZES = {
    {
     "q": "Zer esan nahi du «gehiengoa gutxiengoen eskubideekin» esapideak?",
     "o": [
-     "Gutxiengoak gobernatzen duela.",
+     "Talde txikiek txandaka gobernatzen dutela handiekin.",
      "Irabazten duenak gobernatzen duela, baina galtzen duena zapaldu gabe.",
-     "Gehiengoak edozer erabaki dezakeela.",
-     "Ez dela bozkatzen."
+     "Gehiengoak edozer erabaki dezakeela hauteskundeak irabazten baditu.",
+     "Ez dela ezer erabakitzen denak ados egon arte."
     ],
     "a": 1,
     "fb": "Demokrazia liberal bat bereizten duten ezaugarrietako bat da."
@@ -2480,12 +2480,12 @@ const QUIZZES = {
     "q": "Zer aldarrikatzen du Giza Eskubideen Adierazpen Unibertsalaren 1. artikuluak?",
     "o": [
      "Denok libre eta berdin jaiotzen garela duintasunean eta eskubideetan.",
-     "Lan egiteko eskubidea.",
-     "Gerraren debekua.",
-     "Estatu bakoitzaren subiranotasuna."
+     "Pertsona orok lanerako eta bidezko soldatarako eskubidea duela.",
+     "Estatuek betiko uko egiten diotela gerra egiteari.",
+     "Estatu bakoitza subiranoa dela zer eskubide aitortzen dituen erabakitzeko."
     ],
     "a": 0,
-    "fb": "2. artikuluak diskriminazioa debekatzen du."
+    "fb": "Horrela hasten da 1. artikulua: gizaki guztiak aske eta berdin jaiotzen dira duintasunez eta eskubidez. Lana eta bidezko soldata 23. artikuluan daude."
    },
    {
     "q": "Zer jasotzen dute Adierazpenaren 22.etik 27.era bitarteko artikuluek?",
@@ -2502,20 +2502,20 @@ const QUIZZES = {
     "q": "Zergatik ez ditu 1948ko Adierazpenak, berez, Estatuak juridikoki behartzen?",
     "o": [
      "Batzar Nagusiaren ebazpen bat delako, ez itun bat.",
-     "Inork ez zuelako bozkatu.",
-     "1966an iraungi zelako.",
-     "Europan bakarrik delako baliozkoa."
+     "Hainbat herrialdek aurka bozkatu zutelako eta ez zelako onartu.",
+     "Balioa galdu zuelako 1966ko itunak onartu zirenean.",
+     "Idatzi zuten Europako herrialdeetan bakarrik balio duelako."
     ],
     "a": 0,
-    "fb": "Adierazpenak inspiratu egiten du, eta itunek behartu."
+    "fb": "Batzar Nagusiaren ebazpenek gomendatu egiten dute; itunek behartu egiten dituzte berresten dituzten Estatuak. Horregatik onartu ziren 1966ko itunak."
    },
    {
     "q": "Zer onartu zen 1966an, eskubideek berresten zituzten Estatuak behar zitzaten?",
     "o": [
-     "Adierazpen Unibertsal berri bat.",
-     "Bi itun: bata eskubide zibil eta politikoena eta bestea eskubide ekonomiko, sozial eta kulturalena.",
-     "Munduko konstituzio bat.",
-     "Europako auzitegi bat."
+     "Adierazpen Unibertsal berri bat, 1948koa baliogabetu eta ordezten zuena.",
+     "Bi itun: bata zibila eta politikoa; bestea ekonomikoa, soziala eta kulturala.",
+     "Herrialde bakoitzekoen gainetik dagoen munduko konstituzio bat.",
+     "Adierazpena errespetatzen ez duten Estatuak epaitzen dituen auzitegi bat."
     ],
     "a": 1,
     "fb": "Itun horiek bai, Estatuak behartzen dituzten nazioarteko itunak dira."
@@ -2535,7 +2535,7 @@ const QUIZZES = {
     "q": "Zer berretsi zuen Vienako Konferentziak 1993an?",
     "o": [
      "Eskubideak unibertsalak direla, nahiz eta testuinguru bakoitzari erreparatuz aplikatu behar diren.",
-     "Estatu bakoitzak bere eskubideak aukeratzen dituela.",
+     "Estatu bakoitzak aukera dezakeela zer eskubide errespetatu, bere kulturaren eta erlijioaren arabera.",
      "1948ko Adierazpena baliogabetuta geratzen zela.",
      "Eskubide zibilek bakarrik balio dutela."
     ],
@@ -2545,8 +2545,8 @@ const QUIZZES = {
    {
     "q": "Zer galdera filosofiko dago eskubideen unibertsaltasunari buruzko eztabaidaren azpian?",
     "o": [
-     "Zertan oinarritzen diren eskubideak, eta zerbaitek denak behar ditzakeen oinarri partekaturik gabe.",
-     "Zenbat artikulu izan behar dituen adierazpen batek.",
+     "Zertan oinarritzen diren eskubideak, denak behartu ahal izateko.",
+     "Zenbat artikulu izan behar dituen adierazpen batek osoa izateko.",
      "Zein den NBEren hizkuntza ofiziala.",
      "Nork irabazi zuen Bigarren Mundu Gerra."
     ],
@@ -2558,7 +2558,7 @@ const QUIZZES = {
     "o": [
      "Asiar balioak deritzenak eta Estatu bakoitzaren subiranotasuna, zerrenda komun baten aurrean.",
      "Eskubideak lege islamikoaren arabera irakurtzea.",
-     "Eskubideen unibertsaltasuna, ñabardurarik gabe.",
+     "Eskubideen unibertsaltasuna, ñabardurarik gabe eta edozein kulturaren gainetik.",
      "Heriotza-zigorra ezabatzea."
     ],
     "a": 0,
@@ -2567,10 +2567,10 @@ const QUIZZES = {
    {
     "q": "Zer dira gizarte-mugimenduak?",
     "o": [
-     "Parlamentuan ordezkaritza duten alderdi politikoak.",
-     "Jendea erakundeetatik kanpo antolatzea, legeak eta ohiturak aldatzeko.",
-     "Gobernuaren sailak.",
-     "Irabazi-asmorik gabeko enpresak."
+     "Parlamentuan ordezkaritza duten eta lege berriak proposatzen dituzten alderdi politikoak.",
+     "Erakundeetatik kanpo elkartzen den jendea, legeak eta ohiturak aldatzeko.",
+     "Herritarren kexak entzuten dituzten gobernu-sailak.",
+     "Behartsuei zerbitzuak ematen dizkieten irabazi-asmorik gabeko enpresak."
     ],
     "a": 1,
     "fb": "Sufragismoa, eskubide zibilak, ekologismoa, feminismoa, langile-mugimendua."
@@ -2578,10 +2578,10 @@ const QUIZZES = {
    {
     "q": "Zer ezaugarri ditu desobedientzia zibilak?",
     "o": [
-     "Ezkutukoa eta bortitza da, eta norberaren onura bilatzen du.",
+     "Ezkutukoa eta bortitza da, eta desobeditzen duenaren onura bilatzen du.",
      "Publikoa, indarkeriarik gabea eta nahita egina da, eta praktikatzen duenak zigorra onartzen du.",
-     "Gobernuek bakarrik praktikatzen dute.",
-     "Ez bozkatzean datza."
+     "Gobernu batek sinatu dituen itunak betetzeari uko egitea da.",
+     "Botorik ez ematean eta bizitza politikoan parte ez hartzean datza."
     ],
     "a": 1,
     "fb": "Gehiengoaren kontzientziari dei egin nahi dio, bidegabetzat jotzen den lege bat aldatzeko."
@@ -2600,8 +2600,8 @@ const QUIZZES = {
    {
     "q": "Zerk bereizten du desobedientzia zibila delitu arruntetik?",
     "o": [
-     "Ez duela norberaren onura bilatzen, ezta ezkutatzea ere, arau bat printzipio partekatuetara joz aldatzea baizik.",
-     "Ondoriorik ez duela.",
+     "Ez duela norberaren onura bilatzen, arau bat aldatzea baizik.",
+     "Ez duela ondoriorik: legeak ez du protesta egiten duena zigortzen.",
      "Beti garaitzen duela.",
      "Gazteek bakarrik egiten dutela."
     ],
@@ -2629,7 +2629,7 @@ const QUIZZES = {
     "q": "Zertaz arduratzen da estetika?",
     "o": [
      "Artelanak egiteaz.",
-     "Pintura-teknikak irakasteaz.",
+     "Pinturaren, eskulturaren eta musikaren teknikak irakasteaz.",
      "Edertasunaz, arteaz eta esperientzia estetikoaz gogoeta egiteaz.",
      "Lanen prezioa tasatzeaz."
     ],
@@ -2651,9 +2651,9 @@ const QUIZZES = {
     "q": "Zerk bereizten du ederra soilik atsegingarria denetik?",
     "o": [
      "Ederrak apetitu bat asetzen du; atsegingarriak ez.",
-     "Ederra bere baitan kontenplatzen da eta ez du desirarik asetzen; atsegingarriak apetitu bat asetzen du.",
+     "Ederra desirarik ase gabe da gustukoa; atsegingarriak apetitu bat asetzen du.",
      "Ez dago inolako alderik.",
-     "Atsegingarria beti da baliotsuagoa."
+     "Atsegingarriak gehiago balio du, denei gustatzen zaielako; ederra, batzuei bakarrik."
     ],
     "a": 1,
     "fb": "Izozki bat atsegingarria da (desira bat asetzen du); ederrak atsegin ematen du batere asetu gabe."
@@ -2672,7 +2672,7 @@ const QUIZZES = {
    {
     "q": "Kanten arabera, judizio estetikoa «interesgabea» da. Zer esan nahi du?",
     "o": [
-     "Lana batere axola ez zaigula.",
+     "Lana ez zaigula batere axola: behartuta begiratzen diogula.",
      "Gauza kontenplatzen dugula hura eduki edo erabili nahi izan gabe.",
      "Aspergarria dela.",
      "Ez duela inongo emoziorik pizten."
@@ -2686,7 +2686,7 @@ const QUIZZES = {
      "Edertasuna arauekin frogatzen dela, teorema bat bezala.",
      "Besteek eder ikustea nahi dudala, baina ezin dudala arauekin frogatu.",
      "Nire gustu pertsonalak soilik balio duela.",
-     "Edertasuna modaren mende soilik dagoela."
+     "Edertasuna modaren mende dagoela: garai bakoitzak bere gustuak ezartzen dizkie denei."
     ],
     "a": 1,
     "fb": "Adostasuna nahi dugu, baina edertasuna ez da kontzeptu edo arauekin frogatzen."
@@ -2705,10 +2705,10 @@ const QUIZZES = {
    {
     "q": "Teoria instituzionalaren arabera (Danto, Dickie), zerbait artea da…",
     "o": [
-     "Errealitatea ondo imitatzen du.",
-     "Ederra da eta ondo egina dago.",
+     "Errealitatea hain ondo imitatzen du, non egiazkoa dirudien.",
+     "Ederra da, ondo egina dago eta urteetako ofizioa eskatu dio egileari.",
      "«Artearen munduak» (museoek, kritikak, historiak) artetzat aitortzen du.",
-     "Egilearen emozioa adierazten du."
+     "Egileak sentitu zuen emozioa zintzotasunez adierazten du."
     ],
     "a": 2,
     "fb": "Ready-made bezalako lanak azaltzen ditu; bere arriskua: «artea = adituek diotena»."
@@ -2716,8 +2716,8 @@ const QUIZZES = {
    {
     "q": "Zergatik mesfidatzen da Platon arteaz?",
     "o": [
-     "Garestiegia delako.",
-     "Mundu sentigarria imitatzean (Ideien kopia bera dena), kopia baten kopia delako eta egiatik urruntzen duelako.",
+     "Aberatsek bakarrik gozatzen duten luxu garesti bat delako.",
+     "Kopia baten kopia delako eta egiatik urruntzen gaituelako.",
      "Inori atsegin ez zaiolako.",
      "Jainkoena soilik delako."
     ],
@@ -2727,10 +2727,10 @@ const QUIZZES = {
    {
     "q": "Zer da katarsia Aristotelesengan?",
     "o": [
-     "Poeten kondena.",
-     "Errealitatearen kopia perfektua.",
-     "Tragediak eragiten duen emozioen (errukia eta beldurra) araztea edo deskarga.",
-     "Lan baten prezioa."
+     "Poeten kondena, hiritik irten behar baitute.",
+     "Errealitatearen kopia perfektua, begiratzen duena engainatzen duena.",
+     "Tragediak eragiten duen errukiaren eta beldurraren deskarga.",
+     "Obra bat lasai kontenplatzea, ezer sentitu gabe."
     ],
     "a": 2,
     "fb": "Oinazea eta beldurra eszenan ikustean, ikusleak horiek deskargatzen ditu eta arazten da."
@@ -2738,10 +2738,10 @@ const QUIZZES = {
    {
     "q": "Hegelen tesiak artearen «amaieraz» edo «heriotzaz» esan nahi du…",
     "o": [
-     "Artea erabat desagertuko dela.",
-     "Arteak egia adierazteko bide nagusi izateari uzten diola (erlijioa eta filosofia direla).",
-     "Arte modernoa txarra dela.",
-     "Ez dela artista gehiagorik izango."
+     "Artea erabat desagertuko dela eta inork ez duela berriro lanik sortuko.",
+     "Arteak egia adierazteko bide nagusi izateari uzten diola.",
+     "Arte modernoa antzinakoa baino okerragoa dela, edertasuna galdu duelako.",
+     "Arteak hildakoak gogoratzen dituenean bakarrik duela zentzua."
     ],
     "a": 1,
     "fb": "Ez dela desagertzen, baizik eta bere zeregin nagusia galtzen duela."
@@ -2749,8 +2749,8 @@ const QUIZZES = {
    {
     "q": "Walter Benjaminen arabera, lan bat masan erreproduzi daitekeenean (argazkia, zinema, digitala)…",
     "o": [
-     "Bere «aura» irabazten du.",
-     "Bere «aura» (bere izaera bakarra) galtzen du, baina masentzat eskuragarri bihurtzen da.",
+     "«Aura» berri bat irabazten du, kopia bakoitza bakarra delako.",
+     "Bere «aura» galtzen du, baina askoz jende gehiagorengana iristen da.",
      "Gero eta garestiago bihurtzen da.",
      "Irudi izateari uzten dio."
     ],
@@ -2760,9 +2760,9 @@ const QUIZZES = {
    {
     "q": "Duchampen «ready-made»-ak (sinatuta eta erakutsitako pixatoki bat) erakutsi zuen…",
     "o": [
-     "Arteak teknika handia behar duela.",
+     "Arteak maisu handiek bakarrik duten teknika bat behar duela.",
      "Artea edertasunaren bidez definitzen dela.",
-     "Artea jada ez dela trebetasunaren, edertasunaren edo imitazioaren bidez definitzen: galdera eta keinu bihurtzen dela.",
+     "Artea jada ez dela edertasunaren edo trebetasunaren bidez definitzen.",
      "Imitazioa artearen esentzia dela."
     ],
     "a": 2,
@@ -2771,10 +2771,10 @@ const QUIZZES = {
    {
     "q": "Etika/estetika eztabaidan, «autonomismoak» («artea artearengatik») dio…",
     "o": [
-     "Lan baten moralak bere balio artistikoa zehazten duela.",
+     "Lan baten moralak erabakitzen duela zein den haren benetako balio artistikoa.",
      "Arteak bere arauak dituela, moraletik independenteak.",
-     "Arte guztiak propaganda izan behar duela.",
-     "Arteak ez duela inolako baliorik."
+     "Arteak egilearen ideia politikoak transmititu behar dituela.",
+     "Arteak herritarrak hezten dituen neurrian balio duela."
     ],
     "a": 1,
     "fb": "Moralismoaren aurrean, zeinak balio artistikoa moralaren mende jartzen baitu."
@@ -2800,8 +2800,8 @@ const QUIZZES = {
     "q": "Zer esan nahi du «mitotik logosera» igarotzeak?",
     "o": [
      "Arrazoia poeten kontakizunengatik ordezkatzea.",
-     "Mundua jainkoen nahimen apetatsuaz azaltzea.",
-     "Mundua jainkoez azaltzetik kausa naturalez eta arrazoiez azaltzera igarotzea.",
+     "Mundua jainkoen nahimen apetatsuaren bidez azaltzea.",
+     "Mundua jainkoekin azaltzetik arrazoiekin azaltzera igarotzea.",
      "Galderak egiteari uko egitea."
     ],
     "a": 2,
@@ -2821,7 +2821,7 @@ const QUIZZES = {
    {
     "q": "Lehen filosofoetan, zer da physisa?",
     "o": [
-     "Hiriaren legea.",
+     "Hiritarrek beren hirirako adosten duten legea.",
      "Natura osotasun ordenatu gisa (kosmos bat).",
      "Jainko sortzaile bat.",
      "Gehiengoaren iritzia."
@@ -2833,9 +2833,9 @@ const QUIZZES = {
     "q": "Zer bilatzen zuten lehen filosofoek «arkhearekin»?",
     "o": [
      "Gauza guztiak nondik datozen printzipioa edo jatorria.",
-     "Lehen lege idatzia.",
-     "Lehen jainkoaren izena.",
-     "Munduaren amaiera."
+     "Greziako hiriek izan zuten lehen lege idatzia.",
+     "Mundu osoa ezerezetik sortu zuen jainkoaren izena.",
+     "Ezagutzen dugun mundua amaituko den data."
     ],
     "a": 0,
     "fb": "Arkhea: aldi berean jatorria, substratu iraunkorra eta gauzen aldaketen kausa."
@@ -2867,7 +2867,7 @@ const QUIZZES = {
     "o": [
      "Filosofiak esperimentuak erabiltzen ditu eta zientziek ez.",
      "Filosofiak esparru zehatzak aztertzen ditu eta zientziek osotasuna.",
-     "Filosofiak osotasunari buruz eta zientziek jakintzat ematen dituzten aurresupostuei buruz galdetzen du.",
+     "Filosofiak osotasuna eta zientziek jakintzat ematen dutena pentsatzen ditu.",
      "Ez dago inolako alderik."
     ],
     "a": 2,
@@ -2877,9 +2877,9 @@ const QUIZZES = {
     "q": "Zer da harridura filosofiaren sorrerarako?",
     "o": [
      "Begi-bistakoa dirudienaren aurrean harritzeko eta zergatik galdetzeko gaitasuna.",
-     "Jainkoen beldurra.",
-     "Interes falta.",
-     "Obedientzia itsua."
+     "Jainkoenganako beldurra, galderarik egin gabe obeditzera eramaten zuena.",
+     "Dena dagoeneko azaldu duten jakintsuenganako miresmena.",
+     "Asmakizunek eta makina berriek ematen duten ustekabea."
     ],
     "a": 0,
     "fb": "Platonek eta Aristotelesek harridura seinalatzen dute filosofatzearen jatorri gisa."
@@ -2888,9 +2888,9 @@ const QUIZZES = {
     "q": "Zerk bereizten du galdera filosofiko bat zientifiko batetik?",
     "o": [
      "Filosofikoa ez du datu bakar batek ixten eta aldeko zein aurkako arrazoiak onartzen ditu.",
-     "Filosofikoa esperimentu batekin ebazten da.",
-     "Ez dago alderik.",
-     "Zientifikoak ez ditu arrazoiak onartzen."
+     "Filosofikoa esperimentu baten bidez ebazten da; zientifikoa, berriz, arrazoituz bakarrik.",
+     "Filosofikoa gustu-kontua da; zientifikoa, iritzi-kontua.",
+     "Zientifikoak ez du arrazoirik onartzen; filosofikoak sinestea bakarrik eskatzen du."
     ],
     "a": 0,
     "fb": "Galdera filosofikoek azken oinarriak bilatzen dituzte eta eztabaida arrazionala onartzen dute."
@@ -3246,10 +3246,10 @@ const QUIZZES = {
    {
     "q": "Zer da argudio bat?",
     "o": [
-     "Justifikatu gabeko iritzi bat.",
+     "Indarrez defendatzen den iritzi bat, baina arrazoirik eman gabe.",
      "Ondorio bat babesten duten arrazoien multzoa (premisak).",
-     "Galdera erretoriko bat.",
-     "Edozein adibide."
+     "Inork erantzutea espero gabe egiten den galdera bat.",
+     "Azalpen bat hobeto gogoratzen laguntzen duen adibide bat."
     ],
     "a": 1,
     "fb": "Argudiatzea ondorio baten alde arrazoiak (premisak) ematea da."
@@ -3279,8 +3279,8 @@ const QUIZZES = {
    {
     "q": "Indukzioa honetan datza…",
     "o": [
-     "kasu partikularretatik arau orokor batera jotzean, ondorio probablearekin.",
-     "orokorretik partikularrera jotzean, ondorio ziurrarekin.",
+     "kasu partikularretatik arau orokorrera jotzean, ondorio probablearekin.",
+     "orokorretik partikularrera jotzean, guztiz ziurra den ondorioarekin.",
      "esperientzia inoiz ez erabiltzean.",
      "beti faltsua izatean."
     ],
@@ -3290,10 +3290,10 @@ const QUIZZES = {
    {
     "q": "Falazia bat da…",
     "o": [
-     "argudio egiazko bat.",
+     "ideia faltsu batera iristen den baliozko argudio bat.",
      "baliozkoa dirudien baina ez den arrazoibide bat.",
-     "zientzia zehatz bat.",
-     "galdera ireki bat."
+     "kalte egiteko esaten den gezur bat.",
+     "oraindik erantzunik ez duen galdera ireki bat."
     ],
     "a": 1,
     "fb": "Faltsukerriak egiaz justifikatu gabe konbentzitzen du."
@@ -3301,10 +3301,10 @@ const QUIZZES = {
    {
     "q": "Sokratesen «maiotika» honetan datza…",
     "o": [
-     "egia ikasleari inposatzean.",
+     "egia ikasleari azaltzean, hark buruz ikas dezan.",
      "galderak egitean, besteak egia bere kabuz aurki dezan.",
-     "erantzunak memorizatzean.",
-     "diskurtso luzeak idaztean."
+     "maisuaren erantzunak errepikatzean, ondo jakin arte.",
+     "jendea hitzaldi luze eta hunkigarri batekin konbentzitzean."
     ],
     "a": 1,
     "fb": "Maiotika: ideiak «erditzea» elkarrizketaren eta galderen bidez."
@@ -3312,10 +3312,10 @@ const QUIZZES = {
    {
     "q": "Zerk bereizten du logosa mitotik?",
     "o": [
-     "Logosa eztabaidatu gabe onartzen da.",
+     "Logosa tradiziotik dator; mitoa pertsona bakoitzak asmatzen du.",
      "Logosak argudiatu eta proban jartzen du; mitoa eztabaidatu gabe onartzen da.",
-     "Mitoak arrazoia erabiltzen du.",
-     "Ez dago inolako alderik."
+     "Mitoak arrazoiak eta frogak ematen ditu; logosak jainkoen eta heroien istorioak kontatzen ditu.",
+     "Forma bakarrik: mitoa bertsotan doa eta logosa, prosan."
     ],
     "a": 1,
     "fb": "Mitoaren eta logosaren arteko igarobidea: arrazoiekin azaldu, ez jainkoen nahiaren bidez."
@@ -3345,10 +3345,10 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira filosofia eta zientzia?",
     "o": [
-     "Filosofiak esperimentuak egiten ditu eta zientziak ez.",
-     "Zientziak zatiak aztertzen ditu metodo esperimentalarekin; filosofiak osotasunaz eta zentzuaz galdetzen du.",
-     "Gauza bera dira.",
-     "Zientziak ez du arrazoia erabiltzen."
+     "Filosofiak esperimentuak egiten ditu; zientziak kontzeptuei buruz arrazoitu baino ez du egiten.",
+     "Zientziak zatiak aztertzen ditu; filosofiak, osotasuna eta zentzua.",
+     "Zientziak egia bilatzen du; filosofiak, baliagarritasuna bakarrik.",
+     "Zientziak iritziak ematen ditu; filosofiak, frogatutako egiak."
     ],
     "a": 1,
     "fb": "Zientziak eremu zehatzak ikertzen ditu; filosofiak, erradikala eta unibertsala, osotasunaz galdetzen du."
@@ -3478,8 +3478,8 @@ const QUIZZES = {
    {
     "q": "Hipotesi zientifiko bat da…",
     "o": [
-     "dagoeneko frogatutako lege bat.",
-     "arazo bati emandako behin-behineko erantzun bat, egiaztatu ahal izan behar dena.",
+     "jada frogatutako lege bat, inork eztabaidatu ezin duena.",
+     "behin-behineko erantzun bat, egiaztatu ahal izan behar dena.",
      "sinesmen erlijioso bat.",
      "garrantzirik gabeko iritzi bat."
     ],
@@ -3489,10 +3489,10 @@ const QUIZZES = {
    {
     "q": "Popperren arabera, teoria bat zientifikoa da baldin eta…",
     "o": [
-     "inork ez du eztabaidatzen.",
-     "proban jar daiteke eta, printzipioz, errefusatu (ezeztatzea).",
-     "oso zaharra bada.",
-     "askok sinesten dute."
+     "hain frogatuta badago, ezen inork ezin baitu eztabaidatu.",
+     "probatu ahal bada eta ezeztatu ahal bada.",
+     "oso zaharra bada eta inork ez badu aldatu.",
+     "zientzialari gehienek babesten badute."
     ],
     "a": 1,
     "fb": "Ezeztatze-irizpidea: zientifikoak proba jasan behar du eta, printzipioz, errefusagarria izan."
@@ -3547,7 +3547,7 @@ const QUIZZES = {
      "gertaerek emozioek baino gehiago pisatzen duten.",
      "emozioek eta sinesmenek gertaerek baino gehiago pisatzen duten iritzia eratzean.",
      "gezurra desagertzen den.",
-     "zientziak beti asmatzen duen."
+     "zientziak beti asmatzen duen eta inor ez den haren emaitzak eztabaidatzera ausartzen."
     ],
     "a": 1,
     "fb": "Egia-ostean emozioak eta sinesmenak gertaera objektiboak baino gehiago pisatzen dute."
@@ -3556,7 +3556,7 @@ const QUIZZES = {
     "q": "«Berrespen-alborapenak» honetan datza…",
     "o": [
      "jada pentsatzen duguna berresten duena bakarrik bilatzean eta sinestean.",
-     "edozein datu iragazkirik gabe onartzean.",
+     "edozein datu iragazkirik gabe onartzean, datorren lekutik datorrela.",
      "erabat denaz zalantza egitean.",
      "uneoro iritzia aldatzean."
     ],
@@ -3564,12 +3564,12 @@ const QUIZZES = {
     "fb": "Arrazoia ematen digunari erreparatzeko eta kontraesaten duena baztertzeko joera dugu."
    },
    {
-    "q": "«Oihartzun-ganbera» (edo burbuila) da…",
+    "q": "«Oihartzun-ganbera» bat da…",
     "o": [
-     "gela insonorizatu bat.",
-     "gurearen berdina den iritzia bakarrik entzuten dugun ingurunea.",
-     "bozgorailu mota bat.",
-     "sare zientifiko bat."
+     "kazetariek albisteak egiaztatzen dituzten gela bat.",
+     "gurea bezalako iritziak bakarrik entzuten ditugun komunitatea.",
+     "iritzi guztiak berdin eztabaidatzen diren sare bat.",
+     "saiakuntza berak errepikatzen dituzten zientzialarien sare bat."
     ],
     "a": 1,
     "fb": "Oihartzun-ganberan ideia berberak indartzen dira eta kontrakoak ez dira sartzen."
@@ -3579,7 +3579,7 @@ const QUIZZES = {
     "o": [
      "deigarria bada azkar partekatzea.",
      "iturri fidagarriekin egiaztatzea, sinetsi edo zabaldu aurretik.",
-     "«atsegin dut» asko baditu sinestea.",
+     "sinestea, jende askok partekatzen badu eta «gustuko dut» asko baditu.",
      "informazioa beti baztertzea."
     ],
     "a": 1,
@@ -3605,10 +3605,10 @@ const QUIZZES = {
    {
     "q": "Ezagutza zer den, nondik datorren eta egia zer den ikertzen duen adarra deitzen da…",
     "o": [
-     "antropologia.",
-     "epistemologia edo ezagutzaren teoria (gnoseologia).",
-     "filosofia politikoa.",
-     "estetika."
+     "antropologia filosofikoa edo kulturala.",
+     "epistemologia edo gnoseologia.",
+     "filosofia politikoa edo Estatuaren teoria.",
+     "estetika edo artearen filosofia."
     ],
     "a": 1,
     "fb": "Epistemologia edo gnoseologia: ezagutzaren teoria."
@@ -3618,7 +3618,7 @@ const QUIZZES = {
     "o": [
      "Edertasunaz eta arteaz.",
      "Ongiaz eta gaizkiaz, eta nola jokatu behar dugun.",
-     "Arrazoibideen baliozkotasunaz.",
+     "Arrazoibideen baliozkotasunaz eta falaziez.",
      "Existitzen denaz."
     ],
     "a": 1,
@@ -3638,7 +3638,7 @@ const QUIZZES = {
    {
     "q": "Zer aztertzen du estetikak?",
     "o": [
-     "Ezagutza zientifikoa.",
+     "Ezagutza zientifikoa: haren metodoak eta mugak.",
      "Edertasuna eta artea, eta ederrari buruzko gure judizioak.",
      "Jokabide morala.",
      "Argudioen egitura."
@@ -3693,8 +3693,8 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira etika eta filosofia politikoa?",
     "o": [
-     "Ezertan ere ez, berdinak dira.",
-     "Etika ekintzan eta ongian zentratzen da; politika, komunitateko bizitzan (justizia, boterea).",
+     "Ezertan ere ez: biek esaten dute zer lege onartu behar dituen gobernu batek.",
+     "Etikak nola jokatu pentsatzen du; politikak, elkarrekin nola bizi.",
      "Etikak edertasuna aztertzen du.",
      "Politikak arrazoibideak aztertzen ditu."
     ],
@@ -3704,10 +3704,10 @@ const QUIZZES = {
    {
     "q": "Ontologia metafisikaren zatia da, eta aztertzen du…",
     "o": [
-     "artea.",
+     "artea: zer den edertasuna eta zerk egiten duen baliotsu obra bat.",
      "izatea den bezala: zer esan nahi duen «izan» eta zer existitzen den.",
-     "arau moralak.",
-     "falaziak."
+     "arau moralak: zer egin behar dugun eta zergatik behartzen gaituzten.",
+     "falaziak: zergatik diruditen baliozkoak argudio batzuek."
     ],
     "a": 1,
     "fb": "Ontologia: izatearen eta existitzen denaren azterketa."
@@ -3715,10 +3715,10 @@ const QUIZZES = {
    {
     "q": "Zergatik banatzen da filosofia adarretan?",
     "o": [
-     "Filosofo bakoitzak berea asmatzen duelako.",
+     "Filosofo bakoitzak adar propio bat asmatzen duelako, aurrekoak ez errepikatzeko.",
      "Bere objektua oso zabala delako eta adar bakoitza galdera mota batean zentratzen delako.",
-     "Zientziak hala eskatzen duelako.",
-     "Horrela gainditzea errazagoa delako."
+     "Zientziak gaiak kendu dizkiolako eta zati solteak bakarrik geratu direlako.",
+     "Adar bakoitzak historiako garai desberdin bateko galderei erantzuten dielako."
     ],
     "a": 1,
     "fb": "Objektua hain zabala denez, filosofia diziplinetan antolatzen da galdera motaren arabera."
@@ -3733,9 +3733,9 @@ const QUIZZES = {
     "q": "Zer alde dago etikaren eta moralaren artean?",
     "o": [
      "Sinonimo zehatzak dira.",
-     "Morala komunitate baten arau bizituak dira; etikak haiei buruz hausnartzen du filosofikoki.",
-     "Etika erlijiosoa da eta morala zientifikoa.",
-     "Morala kolektiboa da eta etika indibiduala."
+     "Morala bizi diren arauak dira; etikak haiei buruz hausnartzen du.",
+     "Etika arau erlijiosoak dira; morala, zientziatik datozenak.",
+     "Moralak ohiturak aztertzen ditu; etikak betetzera behartzen du."
     ],
     "a": 1,
     "fb": "Morala benetako arau eta balioen multzoa da; etika, berriz, zer egin behar dugun eta zergatik hausnartzeko arrazoizko gogoeta da."
@@ -3743,8 +3743,8 @@ const QUIZZES = {
    {
     "q": "Etika FORMAL bat, Kantena bezalakoa, honela bereizten da…",
     "o": [
-     "Bilatu beharreko ongi zehatza zein den esatea.",
-     "Betebeharraren forma ematea (araua unibertsalizagarria izatea) edukirik finkatu gabe.",
+     "Bilatu beharreko ongi zehatza zein den esatea, zoriontasuna adibidez.",
+     "Betebeharraren forma ematea (unibertsalizagarria izatea), edukirik finkatu gabe.",
      "Morala plazerean oinarritzea.",
      "Ekintza bakoitzaren ondorioak neurtzea."
     ],
@@ -3754,10 +3754,10 @@ const QUIZZES = {
    {
     "q": "Aristotelesentzat, zoriontasuna (eudaimonia) honela lortzen da…",
     "o": [
-     "Berehalako plazerak metatuz.",
-     "Betebeharra betebeharragatik betez.",
+     "Une bakoitzeko plazera bilatuz, biharkoan pentsatu gabe.",
+     "Betebeharra betebeharragatik betez, horrek zorigaiztoko egiten bagaitu ere.",
      "Bertutea garatuz, erdibide gisa, bizitzan zehar.",
-     "Emozio oro saihestuz."
+     "Emozio guztiak itzaliz, ezerk eragin ez diezagun."
     ],
     "a": 2,
     "fb": "Eudaimonia bertutearen bidez lortutako bizitza ona da, arrazoiak gidatutako erdibide gisa ulertua."
@@ -3776,7 +3776,7 @@ const QUIZZES = {
    {
     "q": "Kanten inperatibo kategorikoak agintzen du…",
     "o": [
-     "Beti plazer handiena bilatzea.",
+     "Beti jende gehienari zoriontasun handiena emango dion ekintza bilatzea.",
      "Gizateria beti helburu gisa tratatzea, inoiz ez soilik baliabide gisa.",
      "Aginteari obeditzea.",
      "Une bakoitzean sentitzen duzunaren arabera jokatzea."
@@ -3787,7 +3787,7 @@ const QUIZZES = {
    {
     "q": "Humeren emotibismo moralak dioenez…",
     "o": [
-     "Morala arrazoimen hutsetik ondorioztatzen da.",
+     "Morala arrazoimen hutsetik ondorioztatzen da, sentimenduak kontuan hartu gabe.",
      "Judizio moralek onespen- edo gaitzespen-sentimenduak adierazten dituzte.",
      "Ongia objektiboa eta neurgarria da.",
      "Erlijioak baino ezin du morala oinarritu."
@@ -3978,7 +3978,7 @@ const QUIZZES = {
      "Alderdi politikoak interesatzen zaizkiola.",
      "Gizartean derrigortuta bakarrik bizi dela.",
      "Komunitatean (polisean) bizita burutzen dela pertsona gisa.",
-     "Politika asmakizun modernoa dela."
+     "Politika agintzen dutenei bakarrik balio dien asmakizun bat dela."
     ],
     "a": 2,
     "fb": "Zoon politikon: bizitza komuna (polisa) naturala da eta pertsona egiten gaitu."
@@ -3986,7 +3986,7 @@ const QUIZZES = {
    {
     "q": "Kontraktualisten arabera, nondik ateratzen du Estatuak bere boterea?",
     "o": [
-     "Naturatik, Aristotelesengan bezala.",
+     "Giza naturatik, soziala baita, Aristotelesengan bezala.",
      "Norbanakoen arteko itun edo gizarte-kontratu batetik.",
      "Indar militarretik bakarrik.",
      "Tradizio erlijiosotik."
@@ -3997,10 +3997,10 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen du Hobbesek?",
     "o": [
-     "Bakea bermatu eta «guztien guztien aurkako gerra» saihestuko duen subirano absolutua.",
-     "Botere-banaketa eta matxinatzeko eskubidea.",
-     "Herri-subiranotasun zuzena.",
-     "Estatua ezeztatzea."
+     "«Guztien guztien aurkako gerra» saihestuko duen subirano absolutua.",
+     "Botere-banaketa eta erregearen aurka matxinatzeko eskubidea.",
+     "Hiritar guztien gobernu zuzena, batzarrean.",
+     "Estaturik gabeko bizitza, gizakia ona delako."
     ],
     "a": 0,
     "fb": "Segurtasunik ezaren beldurrez, denek Leviatanari ematen diote boterea."
@@ -4008,10 +4008,10 @@ const QUIZZES = {
    {
     "q": "Zer ekartzen du Lockek Hobbesen aurrean?",
     "o": [
-     "Are botere absolutuagoa.",
+     "Are botere absolutuagoa, hura mugatuko duen banaketarik eta eskubiderik gabe.",
      "Eskubide naturalak, botere-banaketa eta boterearen mugak (Estatu liberala).",
-     "Borondate orokorra.",
-     "Filosofoen gobernua."
+     "Borondate orokorra, denak ongi komuna bilatzera behartzen dituena.",
+     "Filosofoen gobernua, haiek baitira ongia ezagutzen dutenak."
     ],
     "a": 1,
     "fb": "Locke: itun mugatua eta adostasunezkoa; liberalismoaren sustraia."
@@ -4021,7 +4021,7 @@ const QUIZZES = {
     "o": [
      "Legeak hiritarrei ezkutatzeko.",
      "Arau justuak aukeratzeko, gizartean zer leku izango duzun jakin gabe.",
-     "Desberdintasuna natural gisa defendatzeko.",
+     "Desberdintasuna naturala dela eta inork ezin duela zuzendu defendatzeko.",
      "Demokrazia ezabatzeko."
     ],
     "a": 1,
@@ -4041,8 +4041,8 @@ const QUIZZES = {
    {
     "q": "Zer da «zuzenbide-estatua»?",
     "o": [
-     "Gobernua ere legearen mende dagoen eta eskubideak bermatzen dituen Estatua.",
-     "Diru gehien duenak agintzen duen Estatua.",
+     "Gobernua ere legearen mende dagoen Estatua.",
+     "Gobernuak legea komeni zaionean egin eta aldatzen duen Estatua.",
      "Legerik gabeko Estatua.",
      "Militarrek gobernatutako Estatua."
     ],
@@ -4058,10 +4058,10 @@ const QUIZZES = {
    {
     "q": "Zer adierazten du «mitotik logosera» igarotzeak?",
     "o": [
-     "Istorioak kontatzeari uzten zaiola.",
-     "Erlijioa erabat desagertzen dela.",
+     "Istorioak kontatzeari uzten zaiola eta liburuak idazten hasten dela jendea.",
+     "Erlijioa erabat desagertzen dela, eta zientziak hartzen duela haren lekua.",
      "Mundua jainkoen bidez azaltzetik haren kausak arrazoiaren bidez bilatzera igarotzen dela.",
-     "Filosofia Erroman jaiotzen dela."
+     "Hirian poetek apaizen lekua hartzen dutela."
     ],
     "a": 2,
     "fb": "Logosak (arrazoiak) mitoa ordezten du natura azaltzeko modu gisa: filosofia jaiotzen da."
@@ -4070,9 +4070,9 @@ const QUIZZES = {
     "q": "Zer bilatzen zuten presokratikoek «arkhearekin»?",
     "o": [
      "Dena sortzen den printzipioa edo lehen errealitatea.",
-     "Jainkoen izena.",
-     "Politikaren arauak.",
-     "Zoriontsu izateko modua."
+     "Mundua lehen aldiz ordenatu zuen jainkoaren izena.",
+     "Ondo gobernatutako hiriek jarraitu beharreko arauak.",
+     "Pertsonak zoriontsu egiten dituen bizimodua."
     ],
     "a": 0,
     "fb": "Arkhea physisaren (naturaren) jatorrizko printzipioa da."
@@ -4102,10 +4102,10 @@ const QUIZZES = {
    {
     "q": "Zer kritikatzen du Xenofanes Kolofongoak?",
     "o": [
-     "Arrazoiaren erabilera.",
-     "Uraren existentzia.",
+     "Arrazoia fenomeno naturalak azaltzeko erabiltzea.",
+     "Dena uretik datorrelako ideia, Talesek zioen bezala.",
      "Jainko antropomorfoak, gizakien irudira eginak.",
-     "Geometria."
+     "Pitagorikoek egiten zuten zenbakien azterketa."
     ],
     "a": 2,
     "fb": "«Zaldiek jainkoak izango balituzte, zaldiak lirateke»: gure irudiko jainkoen kritika."
@@ -4114,9 +4114,9 @@ const QUIZZES = {
     "q": "Parmenides Eleakoaren arabera, aldaketa…",
     "o": [
      "Zentzumenen ilusioa da: izatea bakarra eta higiezina da.",
-     "Errealitate bakarra da.",
-     "Zenbakiak azaltzen du.",
-     "Airearen mende dago."
+     "Errealitate bakarra da: inor ez da bi aldiz ibai berean bainatzen.",
+     "Zenbakien eta haien proportzioen bidez azaltzen da.",
+     "Atomoak elkartzen eta banatzen direnean gertatzen da."
     ],
     "a": 0,
     "fb": "Parmenidesentzat «izatea bada eta ez-izatea ez da»: errealitatea bakarra, betierekoa eta higiezina da."
@@ -4124,9 +4124,9 @@ const QUIZZES = {
    {
     "q": "Zergatik deitzen zaie «fisiko» presokratikoei?",
     "o": [
-     "Laborategiko esperimentuak egiten zituztelako.",
-     "Atletak zirelako.",
-     "Bertsotan idazten zutelako.",
+     "Beren teoriak probatzeko laborategiko esperimentuak egiten zituztelako.",
+     "Gorputza arima adina zaintzen zutelako, greziar onek bezala.",
+     "Eskuekin uki daitekeena bakarrik existitzen dela uste zutelako.",
      "Physis (natura) aztertzen dutelako, haren printzipioa bilatuz."
     ],
     "a": 3,
@@ -4141,10 +4141,10 @@ const QUIZZES = {
    {
     "q": "Zerk kezkatzen ditu batez ere eskola helenistikoak?",
     "o": [
-     "Atomoaren egiturak.",
-     "Estatu idealaren antolaketak.",
+     "Zer materiaz egina dagoen mundua eta nola ordenatu zen.",
+     "Jakintsuenek gobernatutako Estatu ideal bat nola antolatu.",
      "Mundu ezegonkor batean zoriontasuna eta lasaitasuna nola lortu.",
-     "Unibertsoaren jatorriak."
+     "Nola frogatu arrazoiaz Jainkoak sortu duela mundua."
     ],
     "a": 2,
     "fb": "Alexandroren ondoren, filosofia ondo eta asaldurarik gabe nola bizi aztertzera bideratzen da."
@@ -4153,9 +4153,9 @@ const QUIZZES = {
     "q": "Epikurorentzat, zoriontasuna hau da…",
     "o": [
      "Plazer lasaia eta minik eta asaldurarik eza (ataraxia).",
-     "Boterea eta aberastasuna.",
-     "Judizio oro etetea.",
-     "Patua betetzea."
+     "Desira guztiak betetzeko aukera ematen duten boterea eta aberastasuna.",
+     "Judizio oro etetea, ezin delako ezer ziurtasunez jakin.",
+     "Patuak bakoitzari eman dion papera betetzea."
     ],
     "a": 0,
     "fb": "Epikureismoa: plazer neurtua, desio natural eta beharrezkoak soilik asetzea."
@@ -4163,9 +4163,9 @@ const QUIZZES = {
    {
     "q": "Zer defendatzen dute estoikoek (Zenon, Seneka)?",
     "o": [
-     "Ahalik eta plazer handiena bilatzea.",
-     "Guztiaz zalantza egitea.",
-     "Gizarteko bizitzari uko egitea.",
+     "Plazer lasaia bilatzea eta lagunekin lorategi batera erretiratzea.",
+     "Denaz zalantza egitea eta inoiz ezer ez baieztatzea, lasai bizitzeko.",
+     "Gizarte-arauei uko egitea eta kalean bizitzea, Diogenesek bezala.",
      "Arrazoiaren arabera bizitzea eta gure esku ez dagoena lasai onartzea."
     ],
     "a": 3,
@@ -4175,8 +4175,8 @@ const QUIZZES = {
     "q": "Zinikoen (Diogenes) «autarkia» hau da…",
     "o": [
      "Bakar baten gobernua.",
-     "Norbera bere buruaz aski izatea, naturaren arabera bizita, luxurik eta konbentziorik gabe.",
-     "Judizioaren etetea.",
+     "Norbera bere buruaz aski izatea, luxurik eta konbentziorik gabe.",
+     "Zalantzazkoa den guztiaren aurrean judizioa etetea.",
      "Jainkoen beldurra."
     ],
     "a": 1,
@@ -4185,9 +4185,9 @@ const QUIZZES = {
    {
     "q": "Zer proposatzen dute eszeptikoek (Pirron)?",
     "o": [
-     "Egia osoa dagoeneko ezagutzen dugula.",
+     "Munduaren arrazoiak markatzen duen patua lasai onartzea.",
      "Borondate orokorraren arabera bizitzea.",
-     "Judizioa etetea (epokhe), ezertaz ziur egon ezin garelako, lasaitasuna lortzeko.",
+     "Judizioa etetea (epokhe), lasaitasuna lortzeko.",
      "Zenbakia gurtzea."
     ],
     "a": 2,
@@ -7683,7 +7683,7 @@ const QUIZZES = {
      "Azaroko hirugarren ostegunean"
     ],
     "a": 3,
-    "fb": "UNESCOk 2008an aldarrikatu zuen Filosofiaren Munduko Eguna, azaroko hirugarren ostegunean ospatzen dena, filosofia «askatasunaren eta elkartasunaren eskola» dela iritzita."
+    "fb": "UNESCOk 2005ean aldarrikatu zuen Filosofiaren Munduko Eguna, azaroko hirugarren ostegunean ospatzen dena, filosofia «askatasunaren eta elkartasunaren eskola» dela iritzita."
    },
    {
     "q": "Pentsamendu mitikoa «indeterminista edo arbitrarioa» izateak esan nahi du…",
@@ -8020,7 +8020,7 @@ const QUIZZES = {
     "q": "Zer kritika egin zion Kantek metafisikari Arrazoimen hutsaren kritika lanean (1781)?",
     "o": [
      "Arrazoiak bakarrik, inolako esperientziarik gabe, ezagut dezakeela ziurtasunez Jainkoa",
-     "Esperientzian eman daitekeena baino ez dugula ezagutzen; beraz, arimari, osotasun gisa hartutako munduari edo Jainkoari buruz ezin da ezagutza zientifikorik izan",
+     "Esperientzian eman daitekeenaz bakarrik izan daitekeela ezagutza zientifikoa",
      "Baieztapen metafisikoak zentzurik gabeak direla, ez baitira esperientziarekin egiaztatzen, ezta egia logikoak ere",
      "Metafisika alferrikakoa dela, fisikak dagoeneko erantzun baitie haren galdera guztiei"
     ],
@@ -8033,7 +8033,7 @@ const QUIZZES = {
      "Zentzumenek erakusten dutelako dena etengabe aldatzen dela",
      "Gauza sentigarriak Ideien kopia akastunak direlako",
      "Munduaren ordena kontrarioen arteko etengabeko tentsioa delako",
-     "Aldatzeak ez-izatetik izatera igarotzea esan nahi duelako, eta ez-izatea ezin delako pentsatu ere egin"
+     "Aldatzeak ez-izate bat eskatzen duelako, eta ez-izatea ezin delako pentsatu"
     ],
     "a": 3,
     "fb": "Parmenidesen ustez, dena da, eta ez-dena ez da. Aldatzeak eta mugitzeak «ez-izate» bat dakartenez, izatea bakarra, betierekoa, higiezina eta aldaezina da. Arrazoiak eta zentzumenek talka egiten dutenean, arrazoiak agintzen du."
@@ -8154,7 +8154,7 @@ const QUIZZES = {
      "Garunak kalkuluak nola egiten dituen azaltzea",
      "Turingen testa gaindituko duen makina bat eraikitzea",
      "Gogoa substantzia ez-fisikoa dela frogatzea",
-     "Zergatik dagoen esperientzia subjektiboa azaltzea, gorria ikustean sentitzen dena"
+     "Esperientzia subjektiboa zergatik dagoen azaltzea"
     ],
     "a": 3,
     "fb": "Makina batek proba guztiak gaindituko balitu ere, azaltzeko geratuko litzateke zergatik dagoen esperientzia subjektiboa: gorria ikustean sentitzen dena. Chalmersek horrela deitu zion 1995ean."
@@ -8173,7 +8173,7 @@ const QUIZZES = {
    {
     "q": "Zertan bereizten dira Newton eta Leibniz denboraren ideian?",
     "o": [
-     "Newtonentzat, denbora absolutua da eta guztientzat berdin igarotzen da; Leibnizentzat, erlatiboa da: gauzak gertatzen diren ordena",
+     "Newtonentzat, denbora absolutua da; Leibnizentzat, gertaeren ordena da",
      "Newtonentzat, oraina bakarrik existitzen da; Leibnizentzat, iragana eta etorkizuna ere bai",
      "Newtonentzat, denbora behatzailearen araberakoa da; Leibnizentzat, erloju unibertsala da",
      "Ez dira bereizten: biek uste zuten denbora ilusio bat dela"
@@ -8186,7 +8186,7 @@ const QUIZZES = {
     "o": [
      "Askeak garela, derrigortu gabe jokatzen dugun bitartean",
      "Etorkizuna gure erabakien menpe baino ez dagoela",
-     "Gertatzen den guztia aurrekoaren eta naturaren legeen ondorio beharrezkoa dela",
+     "Gertatzen den guztia aurrekoaren emaitza beharrezkoa dela",
      "Badirela aurrekoetatik nahitaez ondorioztatzen ez diren gertaerak"
     ],
     "a": 2,
@@ -8196,7 +8196,7 @@ const QUIZZES = {
     "q": "Fisika kuantikoak probabilitate-terminoetan baino aurreikusi ezin diren prozesuak deskribatzen baditu, frogatuta geratzen al da askeak garela?",
     "o": [
      "Ez, fisika kuantikoak determinismo gogorra frogatzen duelako",
-     "Ez: zerbait zoriz gertatzeak ez du askea bihurtzen; partikulen arteko zozketa baten menpe legokeen erabakia ez litzateke zureagoa izango",
+     "Ez: zerbait zoriz gertatzeak ez du erabaki aske bihurtzen",
      "Bai: zoria badago, gure erabakiak askeak dira",
      "Bai, indeterminismoak eta libertarismoak gauza bera esan nahi dutelako"
     ],
@@ -8220,7 +8220,7 @@ const QUIZZES = {
      "Naturaren ordenatik, erloju batenetik bezala",
      "Munduan ikusten dugun kausen katetik",
      "Zoriontasun infinitua irabazteko sinestea komeni denetik",
-     "Jainkoaren kontzeptutik soilik: ezer handiagorik pentsa ezin daitekeen hori"
+     "Jainkoaren kontzeptutik soilik: pentsa daitekeen handienetik"
     ],
     "a": 3,
     "fb": "Argudio ontologikoa kontzeptutik soilik abiatzen da: izaki hori pentsamenduan bakarrik existituko balitz, zerbait handiagoa pentsa genezake. Gaunilonek uharterik perfektuenarekin erantzun zion, eta Kantek objekzio hau egin zuen: existentzia ez da kontzeptu bati gehitzen zaion propietatea."
@@ -8250,9 +8250,9 @@ const QUIZZES = {
    {
     "q": "Zer planteatzen du gaizkiaren arazoak?",
     "o": [
-     "Jainkoarengan sinestea komeni dela, frogatu ezin bada ere",
+     "Jainkoarengan sinestea komeni dela, haren existentzia ezin bada ere frogatu",
      "Mundu ordenatu batetik diseinatzaile bat ondorioztatzen dela",
-     "Jainkoa ahalguztiduna, dena dakiena eta guztiz ona bada, ez dela ulertzen zergatik dagoen errugabeen sufrimendua",
+     "Ez dela ulertzen Jainko on eta ahalguztidun batek gaizkia nola onartzen duen",
      "Gaizkia giza askatasunaren prezioa dela"
     ],
     "a": 2,
@@ -8262,9 +8262,9 @@ const QUIZZES = {
     "q": "Zer nahi du Pascalen apustuak?",
     "o": [
      "Jainkoa existitzen dela frogatu haren kontzeptutik abiatuta",
-     "Jainkoa existitzen den ezin dugula jakin frogatu",
+     "Ezin dugula ziurtasunez jakin Jainkoa existitzen den frogatzea",
      "Naturaren ordena azaldu",
-     "Sinestea komeni dela erakutsi: Jainkoa existitzen bada, zoriontasun infinitua irabazten da, eta existitzen ez bada, gutxi galtzen da"
+     "Sinestea komeni dela erakustea: asko irabazten da, eta gutxi galtzen"
     ],
     "a": 3,
     "fb": "Pascalek ez du frogatu nahi Jainkoa existitzen denik, sinestea komeni dela baizik. Kritikariek diote kalkulu bera baliagarria litzatekeela sari infinituak agintzen dituen edozein jainkorentzat, eta galdetzen dute ea sinets daitekeen komenigarria delako."
@@ -8274,7 +8274,7 @@ const QUIZZES = {
     "o": [
      "Agnostizismoak dio Jainkoa existitzen dela; fideismoak, ez dela existitzen",
      "Fideismoak dio ezin dugula jakin; agnostizismoak, Jainkoarengana fedearen bidez iristen dela",
-     "Agnostizismoak dio ezin dugula jakin Jainkoa existitzen den; fideismoak, Jainkoarengana fedearen bidez iristen dela, ez arrazoiaren bidez",
+     "Agnostizismoak dio ezin dugula jakin Jainkorik dagoen; fideismoak, fedearen bidez iristen dela",
      "Gauza bera dira: biek ukatzen dute Jainkoa existitzen dela"
     ],
     "a": 2,
@@ -8559,10 +8559,10 @@ const QUIZZES = {
    {
     "q": "Zer alde dago «Sokrates ∈ gizakiak» eta «gizakiak ⊆ hilkorrak» artean?",
     "o": [
-     "Batere ez: biek «da» esaten dute.",
-     "Lehena banako batek klase batekiko duen kidetasuna da; bigarrena, klase bat beste baten barruan egotea (inklusioa).",
-     "Lehena inklusioa da, eta bigarrena, kidetasuna.",
-     "Biak dira kidetasuna."
+     "Batere ez: bi esaldietan gauza bat bestearen berdina dela esaten da.",
+     "Lehena klase bateko kidetasuna da; bigarrena, beste klase baten barruko inklusioa.",
+     "Lehena klase baten inklusioa da; bigarrena, banako baten kidetasuna.",
+     "Lehenak izen propio bati buruz dihardu; bigarrenak, bi banakori buruz."
     ],
     "a": 1,
     "fb": "Inklusioa kateatu egiten da (gizakiak ⊆ hilkorrak ⊆ izaki bizidunak); kidetasuna ez: Sokrates gizakien klaseko kide da, baina ez da espezie bat."
@@ -8603,8 +8603,8 @@ const QUIZZES = {
    {
     "q": "Euler diagramen zer eragozpen konpondu zuen Vennek?",
     "o": [
-     "Eulerrek ezin zituen bi klase baino gehiago marraztu.",
-     "Eulerrekin jakin behar da klaseak nola dauden kokatuta; jakiten ez bada, marrazki bat baino gehiago behar dira.",
+     "Eulerrek ezin zituen bi klase baino gehiago marraztu diagrama berean.",
+     "Eulerrekin aldez aurretik jakin behar da klaseak nola dauden kokatuta.",
      "Eulerrek karratuak erabiltzen zituen, zirkuluen ordez.",
      "Eulerren diagramek ez zuten balio silogismorako."
     ],
@@ -8625,10 +8625,10 @@ const QUIZZES = {
    {
     "q": "Darapti silogismoa (M guztiak P dira; M guztiak S dira; beraz, S batzuk P dira)…",
     "o": [
-     "Baliozkoa da edozein logikatan.",
-     "Ez da baliozkoa bakar batean ere.",
-     "Baliozkoa da Aristotelesentzat, baina ez gaur egungo logikarentzat, M-rik ez badago.",
-     "M-rik ez badago bakarrik da baliozkoa."
+     "Baliozkoa da edozein logikatan, premisak unibertsalak direlako.",
+     "Ez da inoiz baliozkoa, ondorioa partikularra delako.",
+     "Baliozkoa da Aristotelesentzat; gaur egungo logikan, M-ren bat badago bakarrik.",
+     "Baliozkoa da gaur egungo logikan, baina ez zen Aristotelesentzat."
     ],
     "a": 2,
     "fb": "Bi premisa unibertsalek ez dute ✕-rik jartzen Venn diagraman. Gutxienez M bat badagoela gehitu behar da, ondorioa ager dadin."
@@ -9883,9 +9883,9 @@ const QUIZZES = {
    {
     "q": "Zertan zetzan Carol Gilliganek Kohlbergi egindako objekzioa?",
     "o": [
-     "Kohlbergek heldutasuna justiziaren neurriaz bakarrik neurtzen zuela eta zaintzaren ahotsa kanpoan uzten zuela",
+     "Heldutasuna justiziarekin bakarrik neurtzen zuela eta zaintza ahazten zuela",
      "Estadioak ez direla ordenan egiten",
-     "Heinzen dilema errazegia zela",
+     "Heinzen dilema errazegia zela heldutasuna neurtzeko",
      "Morala ezin dela zientifikoki aztertu"
     ],
     "a": 0,
@@ -9928,7 +9928,7 @@ const QUIZZES = {
     "q": "Ikaskide batek dio: «Cortinaren gutxienekoen etika moral epel bat da, esfortzu gutxikoa, gutxirekin konformatzekoa». Zer ulertu du gaizki?",
     "o": [
      "Gutxienekoak benetan hautazkoak direla",
-     "«Gutxienekoak» hedadurari dagokiola (guztiek partekatzen dutena), ez exijentzia-maila baxu bati",
+     "«Gutxienekoak» guztiena dena dela, ez exijentzia apal bat",
      "Gutxienekoak pertsona bakoitzak bere kabuz proposatzen dituela",
      "Gutxienekoak eta gehienekoak gauza bera direla"
     ],
@@ -9940,7 +9940,7 @@ const QUIZZES = {
     "o": [
      "Gizarte osoari inposatutako erlijio baten morala",
      "Guztiak zoriontasunaren ideia bera partekatzera behartzen dituen kode bat",
-     "Gizarte plural baten moral komuna: balio eta eskubide partekatuak, sinesmenak inposatu gabe",
+     "Gizarte plural baten moral komuna, sinesmenak inposatu gabe",
      "Inori ez gogaitarazteko edozein balio izateari uko egitea"
     ],
     "a": 2,
@@ -9950,7 +9950,7 @@ const QUIZZES = {
     "q": "Etika dialogikoaren arabera (Apel eta Habermas), noiz da bidezkoa arau bat?",
     "o": [
      "Gehiengoak ematen duenean, nahiz eta ukitutako batzuek onartu ez",
-     "Ukitutako guztiek berdintasunezko elkarrizketa baten ondoren onar lezaketenean, engainurik eta hertsapenik gabe",
+     "Ukitutako guztiek berdintasunezko elkarrizketa baten ondoren onar lezaketenean",
      "Gehienentzat plazer handiena sortzen duenean",
      "Pertsona bakoitzak bere kabuz ongi iruditzen zaiona erabakitzen duenean"
     ],
